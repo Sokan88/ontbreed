@@ -1,0 +1,50 @@
+# NOTICE — third-party data and knowledge sources
+
+This repository ships **code** (MIT) and a **knowledge pack** (`pack_publish/`, CC BY 4.0).
+It does **not** ship the local SQLite database (`data/ontbreed.sqlite`) or the downloaded
+raw source files. They are rebuilt by the user with `scripts/` from the official sources
+below, each governed by its own terms. You are responsible for complying with those terms
+when you build and use the database.
+
+| Source | Used for | Terms / attribution |
+|---|---|---|
+| GDR (Genome Database for Rosaceae) — GDDH13 v1.1 apple genome, QTL/GWAS records, markers | gene models, QTL, markers | GDR data usage terms; cite GDR and the GDDH13 genome paper (Daccord et al. 2017) |
+| Ensembl Plants / Ensembl Compara (BioMart) | orthologs (apple ↔ peach ↔ Arabidopsis) | Ensembl data is freely available; cite Ensembl Plants release used |
+| STRING v12.0/v12.5 (taxid 3750 *Malus domestica*) | protein functional associations | STRING is released under **CC BY 4.0**; cite Szklarczyk et al. |
+| Europe PMC | literature metadata/abstracts | Europe PMC terms; abstracts remain under their publishers' terms; only short excerpts/quotes are surfaced |
+| Genesys / FAO WIEWS / EURISCO (MCPD passport) | germplasm passport | Genesys terms; cite holding institutes |
+| Howard et al. 2021, *Horticulture Research* — apple breeding material pedigree | pedigree (502 rows) | Open-access article (CC BY 4.0); cite the paper |
+| **KEGG** | pathway membership (gene_kegg / kegg_pathway) | **KEGG is NOT redistributed here.** KEGG data may be downloaded only by users who accept KEGG's own academic-use terms; commercial use requires a KEGG license. |
+| Apple ontology / trait vocabulary (CO_370 references) | trait terms | cite Crop Ontology |
+
+## Knowledge pack (`pack_publish/`)
+CC BY 4.0 — you may share and adapt with attribution to the OntBreeding project. It is a
+**curated distillation**, not a verbatim copy of the sources: every entry carries
+`evidence_refs`; entries whose evidence is still a placeholder are marked and must not be
+cited as scientific conclusions.
+
+### Rights boundary inside the knowledge pack
+The CC BY 4.0 above covers the project's own curation, definitions, structure and cross-links.
+Some entries also embed **short quotations** from third-party textbooks/lectures/papers, kept as
+`evidence_refs` with a source locator and grade for **quotation/citation in research**. Those quoted
+fragments remain under their original publishers' terms and are **not relicensed** by this project's
+CC BY 4.0; they are provided for attribution/quotation only. Do not extract and redistribute a
+third-party quotation as if it were CC BY 4.0. Rights in such quotations belong to the publisher,
+not to this project.
+
+## Scientific-status disclaimer
+Relationships carry `semantic_status` (e.g. `orthology_not_identity`,
+`association_not_causation`, `functional_association_not_physical_interaction`,
+`annotation_not_function`, `candidate_interval_overlap_not_causal`,
+`cooccurrence_not_claim`). These statuses are part of the data contract: an edge marked
+`*_not_*` is a **candidate/clue**, never a verified causal claim.
+
+## Data-Complete default dataset
+Jung, Michaela; Muranty, Hélène (2021), *Phenology, productivity, fruit size, outer fruit, inner fruit, and vigor traits in an apple reference population*, Recherche Data Gouv, V2, [DOI 10.15454/VARJYJ](https://doi.org/10.15454/VARJYJ). Publisher declares Etalab Open License 2.0; see [official terms](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0). The original publisher file is automatically fetched and checked against the published MD5 and recorded SHA256; the default workflow derives scoped tree-year statistics, not genetic effects. The INRAE dataset is retained as an optional independent adapter; no INRAE bytes are included. This does not change any rights of the historical datasets or graphs.
+
+## Zenodo REFPOP offline default dataset (separate from software MIT license)
+Phenotypic, weather, soil, and imputed genomic data for the apple REFPOP (2024), Jung et al., Zenodo record 14191209, https://doi.org/10.5281/zenodo.14191209 (full contributor list at record); supporting paper https://doi.org/10.1093/hr/uhae319. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Rights corroborated by NLM Dataset Catalog https://datasetcatalog.nlm.nih.gov/dataset?q=0002190402. The three original XLSX files are unmodified; local hashes match archived source ledger, not a fresh publisher API receipt. No SNP files, private audit notes, or historical restricted datasets included. Maintainer review before public release.
+
+Full dataset creators (European Commission CORDIS project results, https://cordis.europa.eu/project/id/847585/results): Jung, Michaela; Quesada-Traver, Carles; Roth, Morgane; Aranzana, Maria Jose; Muranty, Hélène; Rymenants, Marijn; Guerra, Walter; Holzknecht, Elias; Pradas, Nicole; Lozano, Lidia; Didelot, Frédérique; Laurens, François; Yates, Steven; Studer, Bruno; Broggini, Giovanni AL; Patocchi, Andrea.
+
+RC4 data pack: default_genotype/ includes unmodified SNPs_final_2022.bed/.bim/.fam from Zenodo record 14191209, DOI 10.5281/zenodo.14191209 (CC BY 4.0). See default_genotype/ATTRIBUTION.json for full attribution, exact file hashes and provenance. Software MIT does not replace data license. No third-party redistributable rights are inferred for other private historical assets.

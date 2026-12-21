@@ -1,0 +1,235 @@
+- id: breed:Concept
+  label_zh: 概念
+  label_en: Concept
+  parent: null
+  definition: 本体内一切可被命名的实体之总类。
+- id: breed:Entity
+  label_zh: 实体
+  label_en: Entity
+  parent: breed:Concept
+  definition: 在育种实践中客观存在、可被指认的对象。
+- id: breed:Organism
+  label_zh: 植物体
+  label_en: Organism
+  parent: breed:Entity
+  definition: 一株完整的植物个体。
+- id: breed:Cultivar
+  label_zh: 品种
+  label_en: Cultivar
+  parent: breed:Organism
+  definition: 经人工选育、性状稳定、可繁殖推广的栽培群体。
+  note: 与「种质 accessions」区分：品种是已审定/推广的类别，种质是遗传资源单位。
+- id: breed:Germplasm
+  label_zh: 种质
+  label_en: Germplasm
+  parent: breed:Entity
+  definition: 携带特定遗传组成的繁殖材料单位（种子、无性系、花粉、愈伤组织等）。
+- id: breed:Population
+  label_zh: 群体
+  label_en: Population
+  parent: breed:Entity
+  definition: 由若干个体组成的、具有统计意义的集合（分离群体、RIL、DH 群体等）。
+- id: breed:Gene
+  label_zh: 基因
+  label_en: Gene
+  parent: breed:Entity
+  definition: 控制性状的遗传单位。
+  note: 本体只存「基因—性状—育种途径」的关系，具体序列/表达走数据面（RiceAtlas MCP）， 通过 mapsToGene 桥接，避免两套 ID 混用。
+- id: breed:Trait
+  label_zh: 性状
+  label_en: Trait
+  parent: breed:Entity
+  definition: 可观测、可度量的生物学特征。
+  note: 建议对齐 TO（Plant Trait Ontology）与平台 trait_id。
+- id: breed:Parent
+  label_zh: 亲本
+  label_en: Parent
+  parent: breed:Entity
+  definition: 参与杂交、回交或组配的个体/品系。
+  note: 亲本是一个「角色」而非独立物种；同一材料在不同组合中可扮演不同角色。
+- id: breed:Generation
+  label_zh: 世代
+  label_en: Generation
+  parent: breed:Concept
+  definition: 有性繁殖/回交进程中的代数标记（P、F1、F2、BC1、BCn、RIL、DH 等）。
+- id: breed:Facility
+  label_zh: 设施与条件
+  label_en: Facility
+  parent: breed:Entity
+  definition: 育种所需的物理条件（温室、网室、光照培养箱、诱变源、组培室等）。
+- id: breed:Evidence
+  label_zh: 证据
+  label_en: Evidence
+  parent: breed:Concept
+  definition: 支撑某条知识断言的来源（教材章节、文献、试验数据）。
+- id: breed:Process
+  label_zh: 过程
+  label_en: Process
+  parent: breed:Concept
+  definition: 有输入、有步骤、有产出的活动。
+- id: breed:BreedingMethod
+  label_zh: 育种途径
+  label_en: Breeding Method
+  parent: breed:Process
+  definition: 一套成体系的、以产生新品种/新种质为目标的遗传改良路线。
+  note: 区分「途径」(method) 与「技术/工具」(technique)。MAS、基因编辑是技术，可服务多个途径。
+- id: breed:Technique
+  label_zh: 育种技术
+  label_en: Technique
+  parent: breed:Process
+  definition: 可被多个育种途径复用的操作手段（分子标记、组培、辐射处理、嫁接等）。
+- id: breed:Step
+  label_zh: 步骤
+  label_en: Step
+  parent: breed:Process
+  definition: 育种途径中的一个原子操作，是思维链推理的基本节点。
+- id: breed:DecisionRule
+  label_zh: 决策规则
+  label_en: Decision Rule
+  parent: breed:Concept
+  definition: 「在什么条件下选哪条途径/哪组参数」的可执行判断。
+- id: breed:Outcome
+  label_zh: 产物
+  label_en: Outcome
+  parent: breed:Entity
+  definition: 某步骤或途径的产出物（F1 种子、DH 系、突变体、嫁接苗、品种）。
+- id: breed:Role
+  label_zh: 角色
+  label_en: Role
+  parent: breed:Concept
+  definition: 材料在特定过程中承担的功能位。
+- id: breed:FemaleParent
+  label_zh: 母本
+  label_en: Female Parent
+  parent: breed:Role
+  definition: 提供雌配子（去雄后接受花粉）的一方。
+- id: breed:MaleParent
+  label_zh: 父本
+  label_en: Male Parent
+  parent: breed:Role
+  definition: 提供花粉的一方。
+- id: breed:RecurrentParent
+  label_zh: 轮回亲本
+  label_en: Recurrent Parent
+  parent: breed:Role
+  definition: 回交中反复使用、用于恢复背景基因组的亲本。
+- id: breed:DonorParent
+  label_zh: 供体亲本
+  label_en: Donor Parent
+  parent: breed:Role
+  definition: 回交中提供目标基因/性状的一方。
+- id: breed:Constraint
+  label_zh: 约束
+  label_en: Constraint
+  parent: breed:Concept
+  definition: 限制某途径可行性的条件（繁殖方式、亲和性、基因型依赖、法规等）。
+- id: breed:FailureMode
+  label_zh: 失败模式
+  label_en: Failure Mode
+  parent: breed:Concept
+  definition: 该途径典型的风险与失败原因。
+- id: breed:ReproductiveSystem
+  label_zh: 繁殖方式
+  label_en: Reproductive System
+  parent: breed:Concept
+  definition: 自花授粉 / 异花授粉 / 常异花授粉 / 无性繁殖。是选择育种途径的首要判别条件。
+- id: breed:Domain
+  label_zh: 领域
+  label_en: Domain
+  parent: breed:Concept
+  definition: 育种知识的一个应用领域（如果蔬育种、水稻育种、林木育种），是发散式扩展的起点。
+  note: 领域不是途径，也不是性状；它组织「这个领域关心哪些途径/性状/约束」。
+- id: breed:Crop
+  label_zh: 作物
+  label_en: Crop
+  parent: breed:Organism
+  definition: 具有共同育种体系与栽培目标的作物单元（苹果、梨、桃…），是规则作用域的锚点。
+- id: breed:CropGroup
+  label_zh: 作物组
+  label_en: Crop Group
+  parent: breed:Concept
+  definition: 农艺分组（仁果/核果/柑橘/热带/浆果/坚果/小杂果），用于跨作物的规则作用域。
+- id: breed:Task
+  label_zh: 育种任务
+  label_en: Breeding Task
+  parent: breed:Concept
+  definition: 一次育种工作的目标类型（品种选育/砧木选育/种质创新/繁殖推广/品种维持）。
+  note: 任务决定「什么算育种」；嫁接在繁殖推广中是技术，在品种选育中不是变异来源。
+- id: breed:Dataset
+  label_zh: 数据集
+  label_en: Dataset
+  parent: breed:Entity
+  definition: 外部的表型/基因型/模型结果集合，本体只存指针与用法约束（action_level）。
+  note: 不把测量值写进本体；数值以数据面/科学契约为准。
+- id: breed:Standard
+  label_zh: 外部标准
+  label_en: External Standard
+  parent: breed:Concept
+  definition: 外部术语体系（CO_370、PBO、TO、PO、PECO、BrAPI），只对齐不复制。
+- id: breed:Mapping
+  label_zh: 语义映射
+  label_en: Semantic Mapping
+  parent: breed:Concept
+  definition: 本体性状 ↔ 数据字段 ↔ 外部标准术语的对应关系，带单位/方法/量表/可比性判定。
+- id: breed:MolecularEntity
+  label_zh: 分子实体
+  label_en: Molecular Entity
+  parent: breed:Entity
+  definition: 基因、变异、转录本、蛋白、代谢物等分子层实体之总类。
+  note: 分子实体本身是词汇，不等于「已证明的因果关系」；关系必须带证据等级。
+- id: breed:Variant
+  label_zh: 变异
+  label_en: Variant
+  parent: breed:MolecularEntity
+  definition: 相对于参考基因组的具体序列改变（SNP、indel、结构变异等），必须绑定参考组装版本与坐标。
+- id: breed:Allele
+  label_zh: 等位基因
+  label_en: Allele
+  parent: breed:MolecularEntity
+  definition: 同一基因位点上的不同序列状态；基因型由两个等位基因组合而成。
+- id: breed:QTL
+  label_zh: 数量性状位点
+  label_en: Quantitative Trait Locus
+  parent: breed:MolecularEntity
+  definition: 统计上与数量性状关联的染色体区段；是区间假设，不等于已克隆的因果基因。
+- id: breed:Haplotype
+  label_zh: 单倍型
+  label_en: Haplotype
+  parent: breed:MolecularEntity
+  definition: 同一染色体上若干相邻位点的等位基因组合；可作标记，但需在目标群体验证。
+- id: breed:Transcript
+  label_zh: 转录本
+  label_en: Transcript
+  parent: breed:MolecularEntity
+  definition: 基因转录产生的 RNA 分子（含可变剪接异构体）。
+- id: breed:Protein
+  label_zh: 蛋白质
+  label_en: Protein
+  parent: breed:MolecularEntity
+  definition: 由转录本翻译得到的多肽/蛋白，可承担酶、转运、调控等功能。
+- id: breed:Metabolite
+  label_zh: 代谢物
+  label_en: Metabolite
+  parent: breed:MolecularEntity
+  definition: 代谢途径中的小分子化合物（糖、有机酸、氨基酸等）；与「含量指标」和「测量方法」分开。
+- id: breed:Pathway
+  label_zh: 代谢/信号途径
+  label_en: Pathway
+  parent: breed:MolecularEntity
+  definition: 一组有方向的生化反应或调控关系；可包含多个基因产物与代谢物。
+- id: breed:EvidenceType
+  label_zh: 证据类型
+  label_en: Evidence Type
+  parent: breed:Concept
+  definition: 支持某条分子—性状断言的证据类别（GWAS/QTL/表达相关/同源推断/功能验证/标记验证）。
+  note: 证据类型决定结论强度；`associated_with` 不能自动传递为 `causes`。
+- id: breed:Association
+  label_zh: 关联断言
+  label_en: Association
+  parent: breed:Concept
+  definition: 「分子实体—性状」之间的统计/表达/功能关联，必须带证据类型、群体、环境与适用边界。
+- id: breed:Environment
+  label_zh: 环境
+  label_en: Environment
+  parent: breed:Entity
+  definition: 影响表型表达的年份、地点、栽培与气候条件；PECO/MIAPPE 对齐。

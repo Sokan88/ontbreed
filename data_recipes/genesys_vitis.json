@@ -1,0 +1,35 @@
+{
+  "resource_id": "genesys_vitis",
+  "version": "Genesys_passport_2024-06-21",
+  "source": {
+    "file_name": "genesys_passport_genus_vitis.tsv",
+    "expected_sha256": "5334492b43a93a51bddd0554c7e1aa6ed65ebef21d09ad1ef61fb54cabee6fb9",
+    "bytes": 15318197,
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain"
+  },
+  "parser": "genesys_passport_tsv",
+  "tables": [
+    "genesys_vitis"
+  ],
+  "assembly": {
+    "taxon": "Vitis"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "genesys_vitis": 56420
+    }
+  },
+  "semantic_status": "accession_passport_not_phenotype",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "No redistribution. User must supply the exact source file and a typed local-research permission record."
+}

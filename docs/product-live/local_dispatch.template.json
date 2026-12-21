@@ -1,0 +1,23 @@
+{
+  "schema": "ontbreed.b5b.local-dispatch/1",
+  "enabled": false,
+  "approved_by": "",
+  "approval_ref": "",
+  "basis": "",
+  "local_invocation_rights_reviewed": false,
+  "resource": "phenotype_apple_bundle",
+  "operation": "T01_SOURCE_SCOPED_MATERIAL_SCREEN",
+  "execution_context": "USER_OPERATED_LOCAL_SUBPROCESS",
+  "host_database_mount": false,
+  "service_provision": "DENY",
+  "redistribute": "DENY",
+  "external_model_transfer": "DENY",
+  "result_destination": "OPERATOR_PRIVATE_FILE_ONLY",
+  "genotype_lookup_allowed": false,
+  "genotype_approval_ref": null,
+  "phenotype_source": "",
+  "phenotype_license": "",
+  "phenotype_pin": "",
+  "db": null,
+  "output_dir": ""
+}

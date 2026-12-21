@@ -1,0 +1,306 @@
+standards:
+- id: std:CO_370
+  name: Crop Ontology — Apple (Malus domestica) Trait Ontology
+  prefix: CO_370
+  url: https://cropontology.org/ontology/CO_370
+  api: https://cropontology.org/brapi/v1/variables/CO_370?pageSize=1000
+  version: '1.1'
+  retrieved_at: '2026-10-28'
+  role: 苹果性状/观测变量（Trait-Method-Scale 三元组）
+  align: trait-mapping
+  status: verified
+  n_variables: 53
+  notes: 每个 Variable 内嵌 Trait/Method/Scale；已实测 CO_370:0001011 页面（Sugar_Obser_count
+    → 0001012 / 0001013 / 0001014 °Brix）。果重性状确认缺失。
+  terms:
+  - id: CO_370:0001011
+    kind: variable
+    label: Sugar_Obser_count
+    unit: °Brix
+    trait: trait:fruit-ssc
+    url: https://cropontology.org/term/CO_370:0001011
+  - id: CO_370:0001012
+    kind: trait
+    label: Fruit sugar content
+    trait: trait:fruit-ssc
+  - id: CO_370:0001013
+    kind: method
+    label: Sugar - measurement with electronic refractometer
+    trait: trait:fruit-ssc
+  - id: CO_370:0001014
+    kind: scale
+    label: °Brix
+    unit: °Brix
+    trait: trait:fruit-ssc
+  - id: CO_370:0000988
+    kind: variable
+    label: Acidity_Measu_Ph
+    unit: g/L MA
+    trait: trait:fruit-ta
+  - id: CO_370:0000989
+    kind: trait
+    label: Apple acidity standard
+    trait: trait:fruit-ta
+  - id: CO_370:0000990
+    kind: method
+    label: Acidity average - estimation
+    trait: trait:fruit-ta
+  - id: CO_370:0000991
+    kind: scale
+    label: g/L MA
+    unit: g/L
+    trait: trait:fruit-ta
+  - id: CO_370:0001008
+    kind: variable
+    label: Acidity_Obser_count
+    trait: trait:fruit-ta
+  - id: CO_370:0001009
+    kind: trait
+    label: Fruit acidity
+    trait: trait:fruit-ta
+  - id: CO_370:0001010
+    kind: method
+    label: null
+    trait: trait:fruit-ta
+  - id: null
+    kind: trait
+    label: fruit weight
+    trait: trait:fruit-weight
+    status: absent
+    note: 全量扫描确认 CO_370 无果重性状；只有果径分级计数与株产 kg
+- id: std:PBO
+  name: Plant Breeding Ontology
+  prefix: PBO
+  url: https://bioportal.bioontology.org/ontologies/PBO
+  mirror: https://inrae.agroportal.eu/ontologies/PBO
+  version: null
+  retrieved_at: '2026-10-28'
+  role: 育种过程、亲本、后代、选择等术语
+  align: concept-alignment
+  status: partial
+  notes: BioPortal 返回 403，改用 AgroPortal submission 4 源文件核对（2272 个类，status=beta，2024-08-28，无版本串）。PBO
+    的 purl IRI 不可解引用。
+  terms:
+  - id: PBO_0001912
+    kind: class
+    label: cross
+  - id: PBO_0000006
+    kind: class
+    label: backcross
+  - id: PBO_0000083
+    kind: class
+    label: backcross breeding
+  - id: PBO_0000020
+    kind: class
+    label: F1
+  - id: PBO_0000065
+    kind: class
+    label: progeny
+  - id: PBO_0002096
+    kind: class
+    label: selection
+  - id: PBO_0000061
+    kind: class
+    label: plant breeding
+  - id: PBO_0000013
+    kind: class
+    label: cultivar
+  - id: PBO_0000062
+    kind: class
+    label: plant variety
+  - id: PBO_0002274
+    kind: class
+    label: seed parent
+  - id: PBO_0002275
+    kind: class
+    label: pollen parent
+- id: std:TO
+  name: Planteome Trait Ontology
+  prefix: TO
+  url: https://bioportal.bioontology.org/ontologies/TO
+  home: https://planteome.org/
+  version: releases/2026-01-14
+  retrieved_at: '2026-10-28'
+  role: 跨作物性状术语
+  align: trait-mapping
+  status: partial
+  notes: 确认缺失（不是没搜到）：TO 无 °Brix/可溶性固形物术语，也无 titratable acidity 术语。只有 TO:0000340 总可溶性糖（不等于
+    SSC）与已废弃的 TO:0020088。
+  terms:
+  - id: TO:0000340
+    kind: class
+    label: total soluble sugar content
+    trait: trait:fruit-sugar
+    note: 与 SSC 不等价
+  - id: TO:0020088
+    kind: class
+    label: total water soluble content
+    status: obsolete
+    note: 同义 total dissolved solids content，已废弃
+  - id: TO:0002728
+    kind: class
+    label: fruit quality trait
+  - id: TO:0002746
+    kind: class
+    label: fruit weight
+    trait: trait:fruit-weight
+- id: std:PO
+  name: Plant Ontology
+  prefix: PO
+  url: https://bioportal.bioontology.org/ontologies/PO
+  version: releases/2026-01-09
+  retrieved_at: '2026-10-28'
+  role: 植物结构/发育阶段（果实、花药、种子等）
+  align: structure-alignment
+  status: partial
+  terms:
+  - id: PO:0009001
+    kind: class
+    label: fruit
+- id: std:PECO
+  name: Plant Experimental Conditions Ontology
+  prefix: PECO
+  url: https://bioportal.bioontology.org/ontologies/PECO
+  version: releases/2025-12-02
+  retrieved_at: '2026-10-28'
+  role: 生长条件/处理（田间、温室、年份、地点）
+  align: environment-alignment
+  status: partial
+  terms:
+  - id: PECO:0007256
+    kind: class
+    label: field study
+  - id: PECO:0007248
+    kind: class
+    label: greenhouse study
+  - id: PECO:0007269
+    kind: class
+    label: growth chamber study
+- id: std:BrAPI
+  name: Breeding API
+  prefix: BrAPI
+  url: https://brapi.org/specification
+  version: '2.1'
+  retrieved_at: '2026-10-28'
+  role: 种质/试验/观测变量的数据交换接口
+  align: data-interface
+  status: verified
+  notes: V2.1（2022-07-01）。trait 模型 = ObservationVariable（Trait+Method+Scale 三元组），观测通过
+    observationVariableDbId 关联；核心调用 /germplasm、/studies、/variables、/observations、/crosses、/breedingmethods。
+- id: std:SO
+  name: Sequence Ontology
+  prefix: SO
+  url: http://www.sequenceontology.org/
+  version: null
+  retrieved_at: '2026-10-28'
+  role: 基因、转录本、变异、调控序列等序列要素
+  align: molecular-alignment
+  status: partial
+  notes: 已核对 3 个 term（OLS4，2026-10-28）；其余 ID 未核，molecular.jsonl 仍只写本地 ID。
+  terms:
+  - id: SO:0000694
+    kind: class
+    label: SNP
+    looks: single nucleotide polymorphism
+    source: https://www.ebi.ac.uk/ols4/ontologies/so/terms?short_form=SO_0000694
+  - id: SO:0000771
+    kind: class
+    label: QTL
+    looks: quantitative trait locus
+    source: https://www.ebi.ac.uk/ols4/ontologies/so/terms?short_form=SO_0000771
+  - id: SO:0000704
+    kind: class
+    label: gene
+    source: https://www.ebi.ac.uk/ols4/ontologies/so/terms?short_form=SO_0000704
+- id: std:GO
+  name: Gene Ontology
+  prefix: GO
+  url: https://geneontology.org/docs/ontology-documentation/
+  version: null
+  retrieved_at: '2026-10-28'
+  role: 生物过程、分子功能、细胞组分
+  align: molecular-alignment
+  status: partial
+  notes: 已核对 3 个 term（OLS4，2026-10-28）；GO 术语与"有证据支持的 GO 注释"仍严格分开。
+  terms:
+  - id: GO:0015770
+    kind: class
+    label: sucrose transport
+    source: https://www.ebi.ac.uk/ols4/ontologies/go/terms?short_form=GO_0015770
+  - id: GO:0005975
+    kind: class
+    label: carbohydrate metabolic process
+    source: https://www.ebi.ac.uk/ols4/ontologies/go/terms?short_form=GO_0005975
+  - id: GO:0005985
+    kind: class
+    label: sucrose metabolic process
+    source: https://www.ebi.ac.uk/ols4/ontologies/go/terms?short_form=GO_0005985
+- id: std:ChEBI
+  name: Chemical Entities of Biological Interest
+  prefix: CHEBI
+  url: https://www.ebi.ac.uk/chebi/about
+  version: null
+  retrieved_at: '2026-10-28'
+  role: 葡萄糖、果糖、蔗糖、苹果酸、山梨醇等化合物
+  align: metabolite-alignment
+  status: partial
+  notes: 已核对 3 个化合物（OLS4，2026-10-28）；化合物实体 ≠ 测量方法 ≠ 含量指标。
+  terms:
+  - id: CHEBI:17234
+    kind: class
+    label: glucose
+    source: https://www.ebi.ac.uk/ols4/ontologies/chebi/terms?short_form=CHEBI_17234
+  - id: CHEBI:28757
+    kind: class
+    label: fructose
+    source: https://www.ebi.ac.uk/ols4/ontologies/chebi/terms?short_form=CHEBI_28757
+  - id: CHEBI:17992
+    kind: class
+    label: sucrose
+    source: https://www.ebi.ac.uk/ols4/ontologies/chebi/terms?short_form=CHEBI_17992
+- id: std:ECO
+  name: Evidence & Conclusion Ontology
+  prefix: ECO
+  url: https://obofoundry.org/ontology/eco
+  version: null
+  retrieved_at: '2026-10-28'
+  role: 实验、计算预测、人工文献整理等证据类型
+  align: evidence-alignment
+  status: partial
+  notes: 已核对 3 个证据类型（OLS4，2026-10-28）；本地六级仍保留，后续逐项映射。
+  terms:
+  - id: ECO:0000006
+    kind: class
+    label: experimental evidence
+    source: https://www.ebi.ac.uk/ols4/ontologies/eco/terms?short_form=ECO_0000006
+  - id: ECO:0007672
+    kind: class
+    label: computational evidence
+    source: https://www.ebi.ac.uk/ols4/ontologies/eco/terms?short_form=ECO_0007672
+  - id: ECO:0000218
+    kind: class
+    label: manual assertion
+    source: https://www.ebi.ac.uk/ols4/ontologies/eco/terms?short_form=ECO_0000218
+- id: std:MIAPPE
+  name: Minimum Information About a Plant Phenotyping Experiment
+  prefix: MIAPPE
+  url: https://github.com/MIAPPE/MIAPPE
+  version: null
+  retrieved_at: '2026-10-28'
+  role: 表型实验设计、环境、样本与观测元信息
+  align: experiment-alignment
+  status: partial
+  notes: MIAPPE 是规范而非 OLS 本体；未查到正式 term ID，按章节名对齐，ID 留 null（不编造）。
+  terms:
+  - id: null
+    kind: section
+    label: experiment
+    note: MIAPPE 规范章节
+  - id: null
+    kind: section
+    label: observation_unit
+    note: MIAPPE 规范章节
+  - id: null
+    kind: section
+    label: trait
+    note: MIAPPE 规范章节；与 CO/TO 配合

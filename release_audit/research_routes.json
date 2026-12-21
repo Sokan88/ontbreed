@@ -1,0 +1,331 @@
+{
+  "generated_at": "2026-12-11T10:56:31+0800",
+  "source": "breeding_runtime/data/research_graph.json#routes",
+  "expected": 19,
+  "actual": 19,
+  "ids": [
+    "acid",
+    "firm",
+    "sugar",
+    "color",
+    "nutrition",
+    "aroma",
+    "pear",
+    "scab",
+    "fire",
+    "cold",
+    "dormancy",
+    "root",
+    "crack",
+    "fertility",
+    "seedless",
+    "size",
+    "chandler",
+    "peachdata",
+    "mab"
+  ],
+  "routes": [
+    {
+      "id": "acid",
+      "title": "苹果酸度：遗传基础与Ma1剪接",
+      "group": "品质",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 26,
+      "links": 34,
+      "gaps": 3,
+      "source_ids": [
+        "PMC11165477",
+        "PMC6997694"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "firm",
+      "title": "苹果硬度：PG1与果实软化",
+      "group": "品质",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 19,
+      "links": 23,
+      "gaps": 2,
+      "source_ids": [
+        "PMC10096972",
+        "PMC2892147",
+        "PMC3509026",
+        "PMC12077169"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "sugar",
+      "title": "苹果糖：山梨醇运输与代谢",
+      "group": "品质",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 21,
+      "links": 24,
+      "gaps": 2,
+      "source_ids": [
+        "PMC2719124",
+        "PMC6269491",
+        "PMC8369641"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "color",
+      "title": "果皮着色：苹果与李独立证据",
+      "group": "品质",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 20,
+      "links": 24,
+      "gaps": 2,
+      "source_ids": [
+        "PMC10059968",
+        "PMC1630764",
+        "PMC7721342",
+        "PMC9995890"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "nutrition",
+      "title": "苹果营养处理与品质",
+      "group": "品质",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 15,
+      "links": 17,
+      "gaps": 2,
+      "source_ids": [
+        "PMC6310881",
+        "PMC9995890"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "aroma",
+      "title": "桃香气：PpAAT1与γ-癸内酯",
+      "group": "品质",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 14,
+      "links": 19,
+      "gaps": 2,
+      "source_ids": [
+        "PMC7140946"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "pear",
+      "title": "梨石细胞：木质化调控",
+      "group": "品质",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 10,
+      "links": 12,
+      "gaps": 1,
+      "source_ids": [
+        "PMC12782895"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "scab",
+      "title": "苹果黑星病：抗性来源与功能",
+      "group": "抗病",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 15,
+      "links": 19,
+      "gaps": 2,
+      "source_ids": [
+        "PMC10755186",
+        "PMC12405375",
+        "PMC321776",
+        "SCAB2019",
+        "VINQUEST:32525450"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "fire",
+      "title": "苹果火疫病：抗性基因与材料",
+      "group": "抗病",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 16,
+      "links": 19,
+      "gaps": 2,
+      "source_ids": [
+        "PMC11339025",
+        "PMC12405375",
+        "PMC4666654",
+        "PMC6929320"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "cold",
+      "title": "苹果低温与干旱：生理响应",
+      "group": "抗逆",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 10,
+      "links": 11,
+      "gaps": 2,
+      "source_ids": [
+        "PMC10315272"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "dormancy",
+      "title": "桃需冷量：PpDAM6原生与异源实验",
+      "group": "物候",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 19,
+      "links": 28,
+      "gaps": 3,
+      "source_ids": [
+        "PMC10469376",
+        "PMC11284153",
+        "PMC4861029"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "root",
+      "title": "苹果砧木矮化：群体与分子研究",
+      "group": "树体",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 20,
+      "links": 26,
+      "gaps": 3,
+      "source_ids": [
+        "PMC11069427",
+        "PMC4580296",
+        "PMC4595989"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "crack",
+      "title": "裂果：水分过程与处理",
+      "group": "品质",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 12,
+      "links": 13,
+      "gaps": 1,
+      "source_ids": [
+        "PMC12411216",
+        "PMC6588568"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "fertility",
+      "title": "自交不亲和：花粉与分子研究",
+      "group": "繁殖",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 15,
+      "links": 18,
+      "gaps": 2,
+      "source_ids": [
+        "PMC11871771",
+        "PMC6790362",
+        "PMC7723103",
+        "PMC8620888",
+        "PMC12775039"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "seedless",
+      "title": "葡萄无籽性遗传研究",
+      "group": "繁殖",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 10,
+      "links": 10,
+      "gaps": 1,
+      "source_ids": [
+        "PMC6053000",
+        "PMC7074311"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "size",
+      "title": "苹果果形：REFPOP遗传定位",
+      "group": "品质",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 15,
+      "links": 16,
+      "gaps": 1,
+      "source_ids": [
+        "PMC10901474",
+        "PMC7510285",
+        "PMC7603508"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "chandler",
+      "title": "草莓Chandler：杂交育成与实测性状",
+      "group": "繁殖",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 16,
+      "links": 22,
+      "gaps": 3,
+      "source_ids": [
+        "GRIN:PI660777",
+        "PMC13239484"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "peachdata",
+      "title": "桃Red Haven：种质与品质观测",
+      "group": "品质",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 17,
+      "links": 22,
+      "gaps": 3,
+      "source_ids": [
+        "GRIN:PI673774",
+        "PMC7510285",
+        "PMC12203414"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    },
+    {
+      "id": "mab",
+      "title": "真实育种应用：苹果与桃标记辅助育种试点",
+      "group": "综合",
+      "status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+      "nodes": 21,
+      "links": 21,
+      "gaps": 3,
+      "source_ids": [
+        "PMC5830435",
+        "PMC12077169",
+        "PMC7510285",
+        "PMC8369641"
+      ],
+      "dossier_present": true,
+      "loaded_in_graph": true
+    }
+  ],
+  "note": "19 research paths are a different category from 12 breeding methods and 5 eligibility routes"
+}

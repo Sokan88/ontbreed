@@ -1,0 +1,59 @@
+{
+  "doi": "10.5281/zenodo.14191209",
+  "attribution": "Phenotypic, weather, soil, and imputed genomic data for the apple REFPOP (2024), Jung et al., Zenodo record 14191209; full contributor attribution at https://doi.org/10.5281/zenodo.14191209",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "rights_evidence": "https://datasetcatalog.nlm.nih.gov/dataset?q=0002190402",
+  "paper": "https://doi.org/10.1093/hr/uhae319",
+  "verification": "HISTORICAL_LOCAL_LEDGER_MATCH; NLM_CATALOG_LICENSE_CORROBORATED; LIVE_ZENODO_API_NOT_VERIFIED",
+  "files": {
+    "SNPs_final_2022.bed": {
+      "bytes": 40634029,
+      "md5": "9477d96da1c4c2a1052a227d6de10b95",
+      "sha256": "0e8a548dde0e269486514555533f91f7612d8f05bc7d0d6b0fbf6c9940e4e841"
+    },
+    "SNPs_final_2022.bim": {
+      "bytes": 9152231,
+      "md5": "54a428c46cfc23f590a8914125757194",
+      "sha256": "485d4d923da3f1fe36380fd1d3ade783b7bf51c80de79c6730e875bbad1d71b0"
+    },
+    "SNPs_final_2022.fam": {
+      "bytes": 11818,
+      "md5": "0145b8e0582c846b0080cf76c06c9610",
+      "sha256": "cc0959ef6b62c208e69b8eb9896dc150872f6fa83c331dc4a66950ff0afe765a"
+    }
+  },
+  "scope": "three unmodified imputed PLINK publisher files; exact source identifier links only",
+  "creators": [
+    "Jung, Michaela",
+    "Quesada-Traver, Carles",
+    "Roth, Morgane",
+    "Aranzana, Maria Jose",
+    "Muranty, Hélène",
+    "Rymenants, Marijn",
+    "Guerra, Walter",
+    "Holzknecht, Elias",
+    "Pradas, Nicole",
+    "Lozano, Lidia",
+    "Didelot, Frédérique",
+    "Laurens, François",
+    "Yates, Steven",
+    "Studer, Bruno",
+    "Broggini, Giovanni AL",
+    "Patocchi, Andrea"
+  ],
+  "creator_source": "https://cordis.europa.eu/project/id/847585/results",
+  "modifications": "Original three PLINK files unmodified; local index and derived statistics created on installation.",
+  "record_id": 14191209,
+  "schema": "ontbreed.dc.refpop.plink/1",
+  "pack_version": "refpop-zenodo-14191209-plink-v1",
+  "resource_id": "dc_refpop_plink_14191209",
+  "bundle_sha256": "417d144668754a5ac726593261946c7d66171c2bb9e110dda1a8ac917d3d2319",
+  "phenotype_bundle_sha256": "82a1cb36e2b03b9d002e82c85040c5324da46ecbc1527ed1d52c96f483ffa2cd",
+  "call_counts": {
+    "A1_A1": 13010405,
+    "MISSING": 0,
+    "A1_A2": 51520195,
+    "A2_A2": 97399026
+  }
+}

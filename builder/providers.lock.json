@@ -1,0 +1,12 @@
+{
+  "lock_version": "2026-12-10",
+  "providers": [],
+  "_comment": "每个 provider: name, file, record_kind(object|link), source(user_provided|url), url?, sha256?, license_status(OPEN|RESTRICTED|USER_GRANTED|UNVERIFIED)。空列表 = 无数据库模式。禁止把开发者本机数据库写入此处。",
+  "deny_paths": [],
+  "license_policy": {
+    "OPEN": "允许获取与再分发（须在 LICENSE_DATA.md 记录具体许可）",
+    "USER_GRANTED": "用户自备且已确认本地使用许可",
+    "RESTRICTED": "仅在 --allow-restricted 且用户已获授权时获取，默认拒绝",
+    "UNVERIFIED": "可获取但标记未核验，不得对外再分发"
+  }
+}

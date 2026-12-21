@@ -1,0 +1,10 @@
+// Software-only tests. No real DSH provider or source data is used.
+import test from 'node:test';import assert from 'node:assert/strict';import {EventEmitter} from 'node:events';
+import {serveProductLive,permitted,rememberCompleted} from '../workbench_runtime/product_live.mjs';
+import {localGate} from '../workbench_runtime/p7b5b_dispatch.mjs';
+const req=()=>({method:'POST',socket:{remoteAddress:'127.0.0.1'},headers:{host:'127.0.0.1:9999','content-type':'application/json','x-ontbreeding-local-task':'v1','x-ontbreeding-local-display':'v1'}});
+class Res extends EventEmitter{setHeader(){}end(s){this.body=JSON.parse(s);}}
+test('real gate rejects unsigned local request',async()=>{let r=new Res();await serveProductLive(req(),r,{op:'scopes'},false,'unused',localGate);assert.equal(r.statusCode,403)});
+test('rejects forwarded and wrong origin',async()=>{for(const headers of [{forwarded:'for=127.0.0.1'},{origin:'https://not-local.invalid'}]){let q=req();Object.assign(q.headers,headers);let r=new Res();await serveProductLive(q,r,{op:'scopes'},true,'unused',localGate);assert.equal(r.statusCode,403)}});
+test('new header and separate display authorization required',async()=>{let q=req();delete q.headers['x-ontbreeding-local-display'];let r=new Res();await serveProductLive(q,r,{op:'scopes'},true,'unused',localGate);assert.equal(r.statusCode,403);r=new Res();await serveProductLive(req(),r,{op:'scopes'},true,'unused',localGate);assert.equal(r.statusCode,403)});
+test('only exact request and current successful job',()=>{const old=process.env.ONTBREED_B5B_LOCAL_CONFIG_SHA256;try{process.env.ONTBREED_B5B_LOCAL_CONFIG_SHA256='a'.repeat(64);const j='b'.repeat(32),b={op:'report',job_id:j,offset:0,limit:50};assert.equal(permitted(b),false);rememberCompleted(j);assert.equal(permitted(b),true);assert.equal(permitted({...b,path:'../../secret'}),false);assert.equal(permitted({...b,limit:101}),false);process.env.ONTBREED_B5B_LOCAL_CONFIG_SHA256='c'.repeat(64);assert.equal(permitted(b),false)}finally{if(old===undefined)delete process.env.ONTBREED_B5B_LOCAL_CONFIG_SHA256;else process.env.ONTBREED_B5B_LOCAL_CONFIG_SHA256=old}});

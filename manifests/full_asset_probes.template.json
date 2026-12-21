@@ -1,0 +1,7 @@
+[
+  {"op":"qtl","id":"REPLACE_WITH_ACTUAL_QTL_ID"},
+  {"op":"marker","id":"REPLACE_WITH_ACTUAL_MARKER_ID"},
+  {"op":"sequence","id":"REPLACE_WITH_ACTUAL_GENE_ID","kind":"cds"},
+  {"op":"annotations","id":"REPLACE_WITH_ACTUAL_GENE_ID"},
+  {"op":"literature","query":"REPLACE_WITH_ACTUAL_QUERY","pmcid":"PMC0"}
+]

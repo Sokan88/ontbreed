@@ -1,0 +1,21 @@
+{
+  "schema": "ontbreed.data-complete.default/1",
+  "pack_version": "refpop-2.0-dc1",
+  "resource_id": "dc_refpop_tree_v2",
+  "doi": "10.15454/VARJYJ",
+  "dataset_version": "2.0",
+  "title": "Phenology, productivity, fruit size, outer fruit, inner fruit, and vigor traits in an apple reference population",
+  "attribution": "Jung, Michaela; Muranty, Hélène (2021), Recherche Data Gouv, V2, doi:10.15454/VARJYJ",
+  "landing": "https://doi.org/10.15454/VARJYJ",
+  "catalog_origin": "https://entrepot.recherche.data.gouv.fr",
+  "filename": "REFPOP_Phenotypic_data_3years_non_adjusted_reduced_traits_paper_2_reduced_M1.txt",
+  "published_md5": "2d4fbcf6790204e4daf5daa7017900c5",
+  "expected_sha256": null,
+  "license_name": "Etalab Open License 2.0",
+  "license_url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2-0",
+  "rights_evidence": "https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi%3A10.15454%2FVARJYJ",
+  "task": "DC_APPLE_REFPOP_OBSERVED_SSC_SCREEN",
+  "policy": "Local-only default task; no raw data publication by this package; no external model transfer. Original historical graph/data not substituted.",
+  "core_compatibility": "dc-screen/1",
+  "minimum_core": "3.0.0-rc.2"
+}

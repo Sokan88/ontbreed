@@ -1,0 +1,5 @@
+{
+  "schema":"ontbreed.full-asset.plan/1",
+  "resources":[{"resource_id":"gddh13_annotation","source":"REPLACE_WITH_ACTUAL_SOURCE_PATH","license_record":"REPLACE_WITH_EXISTING_REVIEW_RECORD","license_sha256":"REPLACE_WITH_ACTUAL_SHA256","recipe_sha256":"REPLACE_WITH_ACTUAL_SHA256"}],
+  "graph":null
+}

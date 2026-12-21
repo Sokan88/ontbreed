@@ -1,0 +1,11 @@
+{
+  "_instructions": "Copy this file, fill every field truthfully, and pass it with --license-record. This is a local-research attestation, not a written licence review. It cannot grant redistribution, service provision or external model transfer.",
+  "resource_id": "REPLACE_WITH_RESOURCE_ID",
+  "accepted_by": "REPLACE_WITH_PERSON_OR_ORG",
+  "accepted_at": "2026-01-01T00:00:00+0000",
+  "basis": "user_has_legal_access_for_local_research_only",
+  "local_research": true,
+  "redistribute": "DENY",
+  "terms_reference": "REPLACE_WITH_TERMS_URL_OR_LOCAL_DOCUMENT_AND_ACCESS_DATE",
+  "status": "USER_ATTESTED"
+}

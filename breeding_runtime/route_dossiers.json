@@ -1,0 +1,970 @@
+{
+  "acid": {
+    "route_id": "acid",
+    "application_question": "在目标材料中验证酸度差异与标记可用性",
+    "application_checks": [
+      "TA测定与苹果酸定量分别登记",
+      "确认Ma位点、CAPS1455与生产基因ID/组装的真实对应",
+      "匹配同一材料的基因型、发育期和果实观测，评估效应及反例"
+    ],
+    "production_binding_candidates": [
+      "gene",
+      "transcript",
+      "qtl",
+      "marker",
+      "phenotype",
+      "genesys_malus"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [],
+    "source_coverage": [
+      {
+        "source_id": "PMC11165477",
+        "local_xml_available": true,
+        "basis": "local_JATS_primary_study"
+      },
+      {
+        "source_id": "PMC6997694",
+        "local_xml_available": false,
+        "basis": "primary_study"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0158",
+      "E0160",
+      "E0162",
+      "E0164",
+      "E0166",
+      "E0168",
+      "ma:panel",
+      "ma:marker",
+      "ma:transport",
+      "ma:accum",
+      "ma:phen",
+      "ma:acid",
+      "enrich:ma-beta",
+      "enrich:ma-ratio"
+    ],
+    "gaps": [
+      "本地材料的基因型与TA匹配待核",
+      "标记在目标群体的选择效用未验证",
+      "苹果酸、TA、pH不可等同"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "firm": {
+    "route_id": "firm",
+    "application_question": "以目标采收及贮藏阶段评价硬度",
+    "application_checks": [
+      "确认穿刺/压缩等测定方法、单位及贮藏时间",
+      "分别核对苹果PG1与草莓PG1-6A1的标记、群体",
+      "不得将转基因或启动子报告结果直接当作育种效用"
+    ],
+    "production_binding_candidates": [
+      "gene",
+      "qtl",
+      "marker",
+      "phenotype"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [
+      "table:PMC12077169:TB1",
+      "table:PMC12077169:TB2",
+      "table:PMC12077169:TB3"
+    ],
+    "source_coverage": [
+      {
+        "source_id": "PMC10096972",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      },
+      {
+        "source_id": "PMC2892147",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      },
+      {
+        "source_id": "PMC3509026",
+        "local_xml_available": true,
+        "basis": "local_JATS_primary_study"
+      },
+      {
+        "source_id": "PMC12077169",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0171",
+      "E0173",
+      "E0252",
+      "E0276",
+      "firm:biochem",
+      "firm:interpret",
+      "enrich:strawberry-marker"
+    ],
+    "gaps": [
+      "未证明这些实验具有相同材料身份",
+      "启动子活性不能代替后代选择效用"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "sugar": {
+    "route_id": "sugar",
+    "application_question": "在同一群体中研究不同糖组分而非单独SSC",
+    "application_checks": [
+      "分开蔗糖、果糖、葡萄糖、山梨醇浓度及SSC",
+      "确认梨关联与苹果源库实验的物种和材料范围",
+      "匹配目标家系真实分型与糖测量"
+    ],
+    "production_binding_candidates": [
+      "gene",
+      "qtl",
+      "phenotype",
+      "genesys_pyrus",
+      "genesys_malus"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [
+      "table:PMC8369641:Tab1",
+      "table:PMC8369641:Tab2",
+      "table:PMC8369641:Tab3",
+      "table:PMC8369641:Tab5",
+      "table:PMC6269491:Tab1"
+    ],
+    "source_coverage": [
+      {
+        "source_id": "PMC2719124",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      },
+      {
+        "source_id": "PMC6269491",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      },
+      {
+        "source_id": "PMC8369641",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0198",
+      "E0200",
+      "E0202",
+      "E0273",
+      "enrich:a6pr-leaf",
+      "enrich:pear-qtl"
+    ],
+    "gaps": [
+      "糖组分不等于SSC",
+      "缺少目标群体遗传效应"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "color": {
+    "route_id": "color",
+    "application_question": "区分果皮、果肉和发育阶段的着色遗传评价",
+    "application_checks": [
+      "分别测色、定量花青苷及组织",
+      "李芽变、苹果表达及草莓等位型分开",
+      "核查材料身份、光环境、成熟度与目标标记效用"
+    ],
+    "production_binding_candidates": [
+      "gene",
+      "qtl",
+      "marker",
+      "phenotype"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [
+      "table:PMC9995890:T1",
+      "table:PMC9995890:T2",
+      "table:PMC9995890:T3",
+      "table:PMC10059968:plants-12-01357-t001"
+    ],
+    "source_coverage": [
+      {
+        "source_id": "PMC10059968",
+        "local_xml_available": true,
+        "basis": "local_JATS_primary_study"
+      },
+      {
+        "source_id": "PMC1630764",
+        "local_xml_available": false,
+        "basis": "external_primary_study_discovery"
+      },
+      {
+        "source_id": "PMC7721342",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      },
+      {
+        "source_id": "PMC9995890",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0148",
+      "E0150",
+      "E0186",
+      "E0214",
+      "E0285",
+      "enrich:plum-tissue"
+    ],
+    "gaps": [
+      "苹果、李、草莓不能合并为同一机制",
+      "酶活相关性不是因果"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "nutrition": {
+    "route_id": "nutrition",
+    "application_question": "明确环境营养与遗传效应的区别",
+    "application_checks": [
+      "核对营养剂量、试验年份、处理组和对照",
+      "按变量分别对照光合、糖酸及生化指标",
+      "只有跨基因型设计才能检验遗传差异及互作"
+    ],
+    "production_binding_candidates": [
+      "phenotype",
+      "gene"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [
+      "table:PMC9995890:T1",
+      "table:PMC9995890:T2",
+      "table:PMC9995890:T3"
+    ],
+    "source_coverage": [
+      {
+        "source_id": "PMC6310881",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      },
+      {
+        "source_id": "PMC9995890",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0205",
+      "E0208",
+      "E0211",
+      "enrich:mg-sugar-transcripts"
+    ],
+    "gaps": [
+      "栽培处理不是可遗传效应",
+      "不同研究处理不得合并"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "aroma": {
+    "route_id": "aroma",
+    "application_question": "用挥发物定量与品种比较定位育种目标",
+    "application_checks": [
+      "记录Fenghuayulu/Achutao真实材料身份",
+      "保留单一γ-癸内酯指标与完整挥发物谱差异",
+      "需目标群体中分型和香气测量验证"
+    ],
+    "production_binding_candidates": [
+      "genesys_prunus",
+      "qtl",
+      "marker",
+      "phenotype"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [],
+    "source_coverage": [
+      {
+        "source_id": "PMC7140946",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0288",
+      "NET0174",
+      "NET0175",
+      "NET0176",
+      "aroma:biochem1",
+      "aroma:biochem2",
+      "aroma:biochem3",
+      "enrich:peach-aat-assay"
+    ],
+    "gaps": [
+      "论文材料未与种质登录号对齐",
+      "一种挥发物不能代表全部香气"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "pear": {
+    "route_id": "pear",
+    "application_question": "石细胞及木质化指标用于品质评价",
+    "application_checks": [
+      "明确石细胞含量、大小和木质素测量",
+      "验证PbrMADS1及PbrMYB169基因身份与目标材料",
+      "不由沉默实验单独推出口感或标记性能"
+    ],
+    "production_binding_candidates": [
+      "genesys_pyrus",
+      "qtl",
+      "marker",
+      "phenotype"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [],
+    "source_coverage": [
+      {
+        "source_id": "PMC12782895",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0297",
+      "pear:gwas",
+      "pear:complex",
+      "enrich:pear-dual-silencing"
+    ],
+    "gaps": [
+      "缺少育种群体效用和实际材料观测连接"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "scab": {
+    "route_id": "scab",
+    "application_question": "根据目标病原和抗性持久性评价资源",
+    "application_checks": [
+      "核实种质、Rvi位点与具体标记",
+      "记录病原分离物、接种及田间评价",
+      "核查抗性突破、多基因聚合研究及品质背景"
+    ],
+    "production_binding_candidates": [
+      "genesys_malus",
+      "germplasm",
+      "qtl",
+      "marker",
+      "phenotype",
+      "pedigree"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [],
+    "source_coverage": [
+      {
+        "source_id": "PMC10755186",
+        "local_xml_available": false,
+        "basis": "primary_study"
+      },
+      {
+        "source_id": "PMC12405375",
+        "local_xml_available": false,
+        "basis": "primary_study"
+      },
+      {
+        "source_id": "PMC321776",
+        "local_xml_available": false,
+        "basis": "external_primary_study_discovery"
+      },
+      {
+        "source_id": "SCAB2019",
+        "local_xml_available": false,
+        "basis": "primary_study"
+      },
+      {
+        "source_id": "VINQUEST:32525450",
+        "local_xml_available": false,
+        "basis": "external_original_or_monitoring_report"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0184",
+      "scab:src:donor",
+      "scab:src:gene",
+      "scab:src:exp",
+      "scab:src:marker",
+      "scab:pri:donor",
+      "scab:pri:product",
+      "scab:pri:locus",
+      "scab:break:donor",
+      "enrich:vinquest-pyramid"
+    ],
+    "gaps": [
+      "目标病原分离物及抗性持久性待核",
+      "不自动推荐杂交组合"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "fire": {
+    "route_id": "fire",
+    "application_question": "评价抗性导入的育种材料与性状代价",
+    "application_checks": [
+      "核对LIFT真实供体及高级选择系身份",
+      "区分抗性基因、异源实验和砧木相关性",
+      "核查目标群体抗性表型、果重及可用标记"
+    ],
+    "production_binding_candidates": [
+      "genesys_malus",
+      "germplasm",
+      "qtl",
+      "marker",
+      "phenotype",
+      "pedigree"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [],
+    "source_coverage": [
+      {
+        "source_id": "PMC11339025",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      },
+      {
+        "source_id": "PMC12405375",
+        "local_xml_available": false,
+        "basis": "primary_study"
+      },
+      {
+        "source_id": "PMC4666654",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      },
+      {
+        "source_id": "PMC6929320",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0270",
+      "E0243",
+      "E0246",
+      "fire:lift:input",
+      "fire:lift:output",
+      "fire:lift:obs",
+      "enrich:fire-root-correlation"
+    ],
+    "gaps": [
+      "异源烟草实验不是苹果验证",
+      "根系相关性不是抗性因果"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "cold": {
+    "route_id": "cold",
+    "application_question": "按胁迫类型、程度和材料评价耐受",
+    "application_checks": [
+      "核对4°C/缺水/联合胁迫及观察阶段",
+      "区别低温耐受、抗冻、休眠与需冷量",
+      "需目标材料实测的环境适应性和遗传效应"
+    ],
+    "production_binding_candidates": [
+      "genesys_malus",
+      "gene",
+      "phenotype",
+      "qtl"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [],
+    "source_coverage": [
+      {
+        "source_id": "PMC10315272",
+        "local_xml_available": true,
+        "basis": "local_JATS_primary_study"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0153",
+      "E0155",
+      "enrich:stress-design"
+    ],
+    "gaps": [
+      "4°C等处理不能外推为抗冻",
+      "不能等同需冷量"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "dormancy": {
+    "route_id": "dormancy",
+    "application_question": "研究目标气候下的休眠解除和萌芽",
+    "application_checks": [
+      "明确需冷量测定模型及冷量单位",
+      "桃PpDAM6与苹果MdDAM4实验不合并",
+      "核对物候表型、群体及标记在目标环境的表现"
+    ],
+    "production_binding_candidates": [
+      "genesys_prunus",
+      "genesys_malus",
+      "qtl",
+      "marker",
+      "phenotype"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [
+      "table:PMC4861029:T1",
+      "table:PMC4861029:T2",
+      "table:PMC4861029:T3"
+    ],
+    "source_coverage": [
+      {
+        "source_id": "PMC10469376",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      },
+      {
+        "source_id": "PMC11284153",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      },
+      {
+        "source_id": "PMC4861029",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      }
+    ],
+    "evidence_link_ids": [
+      "NET0157",
+      "NET0158",
+      "NET0159",
+      "NET0160",
+      "NET0161",
+      "E0217",
+      "E0219",
+      "enrich:dam4-growth"
+    ],
+    "gaps": [
+      "桃与苹果实验必须分别解释",
+      "需冷量不是抗冻性",
+      "不同基因不合并"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "root": {
+    "route_id": "root",
+    "application_question": "以实际砧穗组合评价矮化选择",
+    "application_checks": [
+      "区分砧木与接穗、年龄及栽培环境",
+      "核查Dw1、MdARF3及组装、实际群体身份",
+      "以组合表现验证侧根机制的育种效用"
+    ],
+    "production_binding_candidates": [
+      "gene",
+      "germplasm",
+      "qtl",
+      "marker",
+      "phenotype",
+      "pedigree"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [],
+    "source_coverage": [
+      {
+        "source_id": "PMC11069427",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      },
+      {
+        "source_id": "PMC4580296",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      },
+      {
+        "source_id": "PMC4595989",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0258",
+      "E0222",
+      "E0225",
+      "E0228",
+      "E0261",
+      "root:reg1",
+      "root:reg2",
+      "root:reg3",
+      "enrich:arf3-lbd",
+      "enrich:arf3-timing"
+    ],
+    "gaps": [
+      "Dw1与MdARF3不自动等同",
+      "梨共线性不等于苹果因果",
+      "目标砧穗组合待验证"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "crack": {
+    "route_id": "crack",
+    "application_question": "比较裂果观测与水分、成熟生理",
+    "application_checks": [
+      "记录裂果定义、降水/水浸及果实成熟度",
+      "区分甜樱桃离体实验与苹果田间处理",
+      "遗传耐裂与处理效果不能互换"
+    ],
+    "production_binding_candidates": [
+      "genesys_prunus",
+      "genesys_malus",
+      "phenotype",
+      "qtl"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [
+      "table:PMC12411216:T1",
+      "table:PMC12411216:T2"
+    ],
+    "source_coverage": [
+      {
+        "source_id": "PMC12411216",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      },
+      {
+        "source_id": "PMC6588568",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0267",
+      "E0240",
+      "enrich:crack-quality"
+    ],
+    "gaps": [
+      "甜樱桃离体实验不可直接解释苹果处理效应"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "fertility": {
+    "route_id": "fertility",
+    "application_question": "亲本配组前核查S分型及授粉条件",
+    "application_checks": [
+      "核查亲本真实登录号、S等位基因及倍性",
+      "核对花期、花粉活力和种属特异亲和机制",
+      "未测材料不输出兼容或不兼容判断"
+    ],
+    "production_binding_candidates": [
+      "germplasm",
+      "genesys_malus",
+      "genesys_prunus",
+      "marker",
+      "pedigree"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [
+      "table:PMC12775039:Tab2"
+    ],
+    "source_coverage": [
+      {
+        "source_id": "PMC11871771",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      },
+      {
+        "source_id": "PMC6790362",
+        "local_xml_available": true,
+        "basis": "local_JATS_primary_study"
+      },
+      {
+        "source_id": "PMC7723103",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      },
+      {
+        "source_id": "PMC8620888",
+        "local_xml_available": true,
+        "basis": "local_JATS_primary_study"
+      },
+      {
+        "source_id": "PMC12775039",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0176",
+      "E0182",
+      "E0279",
+      "E0294",
+      "enrich:sgenotyping"
+    ],
+    "gaps": [
+      "无具体亲本S基因型不能判定组合",
+      "不同物种机制不得直接合并"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "seedless": {
+    "route_id": "seedless",
+    "application_question": "区分败育型无籽及单性结实并评价标记",
+    "application_checks": [
+      "明确种子痕迹/种子重测量和群体",
+      "核查VviAGL11标记、等位型与来源研究",
+      "验证目标家系中的标记效用与背景差异"
+    ],
+    "production_binding_candidates": [
+      "genesys_vitis",
+      "qtl",
+      "marker",
+      "phenotype"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [],
+    "source_coverage": [
+      {
+        "source_id": "PMC6053000",
+        "local_xml_available": false,
+        "basis": "external_primary_study_summary"
+      },
+      {
+        "source_id": "PMC7074311",
+        "local_xml_available": false,
+        "basis": "external_original_or_monitoring_report"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0282",
+      "enrich:grape-resequence",
+      "enrich:grape-marker"
+    ],
+    "gaps": [
+      "目标群体验证及其他无籽机制待核"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "size": {
+    "route_id": "size",
+    "application_question": "用实际形态变量及目标群体验证候选区间",
+    "application_checks": [
+      "确认果重、长度、宽度、形态指数的定义",
+      "确认REFPOP标记、组装、候选ID与局部注释",
+      "候选OFP命名冲突需原文及基因组版本审查"
+    ],
+    "production_binding_candidates": [
+      "gene",
+      "qtl",
+      "marker",
+      "phenotype",
+      "genesys_malus"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [
+      "table:PMC7510285:Tab1",
+      "table:PMC7510285:Tab3",
+      "table:PMC7603508:Tab1"
+    ],
+    "source_coverage": [
+      {
+        "source_id": "PMC10901474",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      },
+      {
+        "source_id": "PMC7510285",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      },
+      {
+        "source_id": "PMC7603508",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      }
+    ],
+    "evidence_link_ids": [
+      "E0231",
+      "E0234",
+      "enrich:refpop-hap",
+      "enrich:refpop-expr"
+    ],
+    "gaps": [
+      "候选不等于功能验证"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "chandler": {
+    "route_id": "chandler",
+    "application_question": "追溯草莓实际育成及后代评价",
+    "application_checks": [
+      "按PI 660777核对登录记录",
+      "亲本名称不直接映射库存或实验样本",
+      "仅比较同变量与可比试验的表型，机制缺口保持"
+    ],
+    "production_binding_candidates": [
+      "germplasm",
+      "genesys_fragaria",
+      "pedigree",
+      "phenotype"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [
+      "table:PMC13239484:fsn371949-tbl-0001",
+      "table:PMC13239484:fsn371949-tbl-0002"
+    ],
+    "source_coverage": [
+      {
+        "source_id": "GRIN:PI660777",
+        "local_xml_available": false,
+        "basis": "database_record"
+      },
+      {
+        "source_id": "PMC13239484",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      }
+    ],
+    "evidence_link_ids": [
+      "NET0165",
+      "NET0166",
+      "NET0167",
+      "NET0168",
+      "NET0169",
+      "NET0024",
+      "NET0025",
+      "NET0170",
+      "NET0171"
+    ],
+    "gaps": [
+      "亲本名称尚未解析为独立登录号",
+      "SSC观测不等于糖组成测定",
+      "没有连接到该材料的分子机制证据"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "peachdata": {
+    "route_id": "peachdata",
+    "application_question": "核对Red Haven与其他材料的真实品质记录",
+    "application_checks": [
+      "PI 673774与库存号、试验、原始变量逐项核查",
+      "先核实TA单位及BRIX定义、样本、年份",
+      "遗传定位研究与登录材料不得仅凭名称合并"
+    ],
+    "production_binding_candidates": [
+      "genesys_prunus",
+      "germplasm",
+      "phenotype",
+      "qtl",
+      "marker"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [
+      "table:PMC12203414:fsn370501-tbl-0002",
+      "table:PMC12203414:fsn370501-tbl-0003",
+      "table:PMC7510285:Tab1",
+      "table:PMC7510285:Tab3"
+    ],
+    "source_coverage": [
+      {
+        "source_id": "GRIN:PI673774",
+        "local_xml_available": false,
+        "basis": "database_record"
+      },
+      {
+        "source_id": "PMC7510285",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      },
+      {
+        "source_id": "PMC12203414",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      }
+    ],
+    "evidence_link_ids": [
+      "NET0045",
+      "NET0048",
+      "NET0051",
+      "NET0054",
+      "NET0057",
+      "NET0060",
+      "enrich:peach-map"
+    ],
+    "gaps": [
+      "数据库原值单位须核实",
+      "未连接该材料的基因型及机制",
+      "单次试验不代表稳定遗传表现"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  },
+  "mab": {
+    "route_id": "mab",
+    "application_question": "复核真实标记辅助育种试点及选择效率",
+    "application_checks": [
+      "记录目标家系、标记、筛选人数、实际表型及对照",
+      "区分预测品质、初筛条件与收获时实际测量",
+      "苹果抗性聚合与桃D位点独立分析"
+    ],
+    "production_binding_candidates": [
+      "germplasm",
+      "qtl",
+      "marker",
+      "phenotype",
+      "pedigree"
+    ],
+    "binding_status": "OWNER_REVIEW_REQUIRED_NOT_EXECUTED",
+    "table_ids": [
+      "table:PMC12077169:TB1",
+      "table:PMC12077169:TB2",
+      "table:PMC12077169:TB3",
+      "table:PMC7510285:Tab1",
+      "table:PMC7510285:Tab3",
+      "table:PMC8369641:Tab1",
+      "table:PMC8369641:Tab2",
+      "table:PMC8369641:Tab3",
+      "table:PMC8369641:Tab5"
+    ],
+    "source_coverage": [
+      {
+        "source_id": "PMC5830435",
+        "local_xml_available": false,
+        "basis": "project_research_report"
+      },
+      {
+        "source_id": "PMC12077169",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      },
+      {
+        "source_id": "PMC7510285",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      },
+      {
+        "source_id": "PMC8369641",
+        "local_xml_available": true,
+        "basis": "local_JATS_source"
+      }
+    ],
+    "evidence_link_ids": [
+      "mab:source:apple",
+      "mab:source:peach",
+      "enrich:mab-validation"
+    ],
+    "gaps": [
+      "潜在品质需真实果实表型验证",
+      "具体标记ID、目标家系及可用遗传信息需核查",
+      "不将桃D位点与苹果Ma1等同"
+    ],
+    "scientific_status": "RESEARCH_ROUTE_NOT_CAUSAL_PROOF",
+    "review_note": "每个证据独立限定；研究链及表格导航不能作为因果前提。未完成目标群体验证时不推荐具体方案。"
+  }
+}

@@ -1,0 +1,1672 @@
+{
+  "generated_at": "2026-12-11T10:16:44+0800",
+  "source": "index.js + client.js + mcp/ontbreed_mcp.py + action_registry.py + pack_publish",
+  "summary": {
+    "routes": 48,
+    "agent_tools": 26,
+    "mcp_tools": 23,
+    "scientific_actions": 14,
+    "frontend_pages": 5,
+    "procedures": 3,
+    "rules": 1,
+    "features_total": 151,
+    "research_routes_methods": 12,
+    "eligible_routes": 5,
+    "rule_entries": 36,
+    "expected_routes_note": "已纠正：19 条科研路径与 12 methods/techniques、5 条 eligibility routes、3 个 procedure 是不同体系；19 条已从 research_graph.json 实际读取",
+    "research_paths_expected": 19,
+    "research_paths_actual": 19,
+    "research_paths_status": "PASS_SOURCE_REGISTRY",
+    "breeding_methods": 12,
+    "eligibility_routes": 0,
+    "route_like_total": null
+  },
+  "features": [
+    {
+      "id": "route:/network_ui",
+      "kind": "http_route",
+      "entry": "GET/POST /network_ui",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "runtime_data_loader"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "ENDPOINT_TESTED",
+      "unresolved_dependencies": [],
+      "embedded_data": false,
+      "data_source": "live_runtime_api"
+    },
+    {
+      "id": "route:/breeding_ui",
+      "kind": "http_route",
+      "entry": "GET/POST /breeding_ui",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "runtime_data_loader"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "ENDPOINT_TESTED",
+      "unresolved_dependencies": [],
+      "embedded_data": false,
+      "data_source": "live_runtime_api"
+    },
+    {
+      "id": "route:/",
+      "kind": "http_route",
+      "entry": "GET/POST /",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/health",
+      "kind": "http_route",
+      "entry": "GET/POST /health",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "ENDPOINT_TESTED"
+    },
+    {
+      "id": "route:/meta",
+      "kind": "http_route",
+      "entry": "GET/POST /meta",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/graph",
+      "kind": "http_route",
+      "entry": "GET/POST /graph",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/hierarchy",
+      "kind": "http_route",
+      "entry": "GET/POST /hierarchy",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/subgraph",
+      "kind": "http_route",
+      "entry": "GET/POST /subgraph",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/node",
+      "kind": "http_route",
+      "entry": "GET/POST /node",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/search",
+      "kind": "http_route",
+      "entry": "GET/POST /search",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/term",
+      "kind": "http_route",
+      "entry": "GET/POST /term",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/coverage",
+      "kind": "http_route",
+      "entry": "GET/POST /coverage",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/rules",
+      "kind": "http_route",
+      "entry": "GET/POST /rules",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/procedures",
+      "kind": "http_route",
+      "entry": "GET/POST /procedures",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/evidence",
+      "kind": "http_route",
+      "entry": "GET/POST /evidence",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/datasets",
+      "kind": "http_route",
+      "entry": "GET/POST /datasets",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/assets",
+      "kind": "http_route",
+      "entry": "GET/POST /assets",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/papers",
+      "kind": "http_route",
+      "entry": "GET/POST /papers",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/q",
+      "kind": "http_route",
+      "entry": "GET/POST /q",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/resolve",
+      "kind": "http_route",
+      "entry": "GET/POST /resolve",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/entity",
+      "kind": "http_route",
+      "entry": "GET/POST /entity",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/entity_graph",
+      "kind": "http_route",
+      "entry": "GET/POST /entity_graph",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/associations",
+      "kind": "http_route",
+      "entry": "GET/POST /associations",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/traits",
+      "kind": "http_route",
+      "entry": "GET/POST /traits",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/region_candidates",
+      "kind": "http_route",
+      "entry": "GET/POST /region_candidates",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gddh13_gene",
+        "gdr_marker",
+        "gdr_qtl"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/paths",
+      "kind": "http_route",
+      "entry": "GET/POST /paths",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/gene_network",
+      "kind": "http_route",
+      "entry": "GET/POST /gene_network",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gddh13_gene",
+        "gene_domain",
+        "gene_kegg",
+        "gdr_marker",
+        "gdr_qtl",
+        "literature_doc"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/trait_overview",
+      "kind": "http_route",
+      "entry": "GET/POST /trait_overview",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/mappings",
+      "kind": "http_route",
+      "entry": "GET/POST /mappings",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/annotations",
+      "kind": "http_route",
+      "entry": "GET/POST /annotations",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gene_domain",
+        "gene_kegg",
+        "ipr_go"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/pathways",
+      "kind": "http_route",
+      "entry": "GET/POST /pathways",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "kegg_pathway",
+        "gene_kegg"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/literature",
+      "kind": "http_route",
+      "entry": "GET/POST /literature",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "literature_doc"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/orthologs",
+      "kind": "http_route",
+      "entry": "GET/POST /orthologs",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "ortholog",
+        "ensembl_bridge"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/relations",
+      "kind": "http_route",
+      "entry": "GET/POST /relations",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/graph_overview",
+      "kind": "http_route",
+      "entry": "GET/POST /graph_overview",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/ppi",
+      "kind": "http_route",
+      "entry": "GET/POST /ppi",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "protein_interaction"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/phenotype",
+      "kind": "http_route",
+      "entry": "GET/POST /phenotype",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "phenotype"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/research_subgraph",
+      "kind": "http_route",
+      "entry": "GET/POST /research_subgraph",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "phenotype",
+        "gdr_marker",
+        "gdr_qtl",
+        "gddh13_gene",
+        "trait_term"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "ENDPOINT_TESTED"
+    },
+    {
+      "id": "route:/phenotype_actions",
+      "kind": "http_route",
+      "entry": "GET/POST /phenotype_actions",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "phenotype"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "ENDPOINT_TESTED"
+    },
+    {
+      "id": "route:/pedigree",
+      "kind": "http_route",
+      "entry": "GET/POST /pedigree",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "pedigree"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/genotype",
+      "kind": "http_route",
+      "entry": "GET/POST /genotype",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "genotype_call",
+        "genotype_marker",
+        "genotype_source"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/assoc_scan",
+      "kind": "http_route",
+      "entry": "GET/POST /assoc_scan",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "genotype_call",
+        "phenotype"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/enrich",
+      "kind": "http_route",
+      "entry": "GET/POST /enrich",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gene_kegg",
+        "ipr_go"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/expression",
+      "kind": "http_route",
+      "entry": "GET/POST /expression",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "expression"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/workspace",
+      "kind": "http_route",
+      "entry": "GET/POST /workspace",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "expression",
+        "gene_kegg",
+        "ipr_go"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/fulltext_search",
+      "kind": "http_route",
+      "entry": "GET/POST /fulltext_search",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "literature_fulltext"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/claims",
+      "kind": "http_route",
+      "entry": "GET/POST /claims",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "literature_fulltext"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "route:/trait_terms",
+      "kind": "http_route",
+      "entry": "GET/POST /trait_terms",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_find_germplasm",
+      "kind": "agent_tool",
+      "entry": "ont_find_germplasm",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gdr_germplasm"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_get_accession",
+      "kind": "agent_tool",
+      "entry": "ont_get_accession",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "genesys_malus"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_find_gene",
+      "kind": "agent_tool",
+      "entry": "ont_find_gene",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gddh13_gene",
+        "gddh13_mrna"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_find_marker",
+      "kind": "agent_tool",
+      "entry": "ont_find_marker",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gdr_marker"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_find_qtl",
+      "kind": "agent_tool",
+      "entry": "ont_find_qtl",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gdr_qtl"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_get_sequence",
+      "kind": "agent_tool",
+      "entry": "ont_get_sequence",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gddh13_mrna"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_aggregate_records",
+      "kind": "agent_tool",
+      "entry": "ont_aggregate_records",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gdr_germplasm",
+        "gdr_qtl",
+        "gdr_marker"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_related_records",
+      "kind": "agent_tool",
+      "entry": "ont_related_records",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gdr_marker",
+        "gdr_qtl"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_inspect_mapping",
+      "kind": "agent_tool",
+      "entry": "ont_inspect_mapping",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_resolve",
+      "kind": "agent_tool",
+      "entry": "ont_resolve",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_entity",
+      "kind": "agent_tool",
+      "entry": "ont_entity",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_relations",
+      "kind": "agent_tool",
+      "entry": "ont_relations",
+      "implementation": "index.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_entity_graph",
+      "kind": "agent_tool",
+      "entry": "ont_entity_graph",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gddh13_gene",
+        "gdr_marker",
+        "gdr_qtl"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_region_candidates",
+      "kind": "agent_tool",
+      "entry": "ont_region_candidates",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gddh13_gene",
+        "gdr_marker",
+        "gdr_qtl"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_paths",
+      "kind": "agent_tool",
+      "entry": "ont_paths",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gddh13_gene",
+        "gdr_qtl"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_fulltext_search",
+      "kind": "agent_tool",
+      "entry": "ont_fulltext_search",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "literature_fulltext"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_claims",
+      "kind": "agent_tool",
+      "entry": "ont_claims",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "literature_fulltext"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_annotations",
+      "kind": "agent_tool",
+      "entry": "ont_annotations",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gene_domain",
+        "gene_kegg",
+        "ipr_go"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_pathways",
+      "kind": "agent_tool",
+      "entry": "ont_pathways",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "kegg_pathway",
+        "gene_kegg"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_literature",
+      "kind": "agent_tool",
+      "entry": "ont_literature",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "literature_doc"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_gene_network",
+      "kind": "agent_tool",
+      "entry": "ont_gene_network",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gddh13_gene",
+        "gdr_qtl",
+        "gdr_marker"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_genotype",
+      "kind": "agent_tool",
+      "entry": "ont_genotype",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "genotype_call"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_assoc_scan",
+      "kind": "agent_tool",
+      "entry": "ont_assoc_scan",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "genotype_call",
+        "phenotype"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_enrich",
+      "kind": "agent_tool",
+      "entry": "ont_enrich",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "gene_kegg",
+        "ipr_go"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_expression",
+      "kind": "agent_tool",
+      "entry": "ont_expression",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "expression"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "tool:ont_workspace",
+      "kind": "agent_tool",
+      "entry": "ont_workspace",
+      "implementation": "index.js",
+      "data_dependencies": [
+        "expression"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_stats",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_stats",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_task",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_task",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_check_answer",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_check_answer",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_search_papers",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_search_papers",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_read_paper",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_read_paper",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_search",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_search",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_get",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_get",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_neighbors",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_neighbors",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_path",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_path",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_plan",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_plan",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_advise",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_advise",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_gate",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_gate",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_coverage",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_coverage",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_trait_map",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_trait_map",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_compare",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_compare",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_assess_comparability",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_assess_comparability",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_ground",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_ground",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_route_eligible",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_route_eligible",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_execute_procedure",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_execute_procedure",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_breed_plan",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_breed_plan",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_context",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_context",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_evidence",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_evidence",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "mcp_tool:ont_validate",
+      "kind": "mcp_tool",
+      "entry": "mcp__ontbreed__ont_validate",
+      "implementation": "mcp/ontbreed_mcp.py",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "action:assess_backcross_applicability",
+      "kind": "scientific_action",
+      "entry": "assess_backcross_applicability",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "phenotype",
+        "gdr_germplasm",
+        "gdr_marker",
+        "gdr_qtl"
+      ],
+      "required_conditions": [
+        "material_identity",
+        "target_population",
+        "phenotype_comparability",
+        "marker_utility",
+        "assembly_compatibility"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "action:assess_material_suitability",
+      "kind": "scientific_action",
+      "entry": "assess_material_suitability",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "phenotype",
+        "gdr_germplasm"
+      ],
+      "required_conditions": [
+        "material_identity",
+        "target_population",
+        "phenotype_comparability"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "action:retrieve_trait_records",
+      "kind": "scientific_action",
+      "entry": "retrieve_trait_records",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "phenotype"
+      ],
+      "required_conditions": [
+        "target_population",
+        "phenotype_comparability"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "action:compare_measurements",
+      "kind": "scientific_action",
+      "entry": "compare_measurements",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "phenotype"
+      ],
+      "required_conditions": [
+        "phenotype_comparability"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "action:locate_candidates",
+      "kind": "scientific_action",
+      "entry": "locate_candidates",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "gddh13_gene",
+        "gdr_marker"
+      ],
+      "required_conditions": [
+        "assembly_compatibility"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "action:evaluate_marker_utility",
+      "kind": "scientific_action",
+      "entry": "evaluate_marker_utility",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "gdr_marker",
+        "genotype_call"
+      ],
+      "required_conditions": [
+        "marker_utility",
+        "target_population"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "action:investigate_identity",
+      "kind": "scientific_action",
+      "entry": "investigate_identity",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "gdr_germplasm",
+        "genesys_malus"
+      ],
+      "required_conditions": [
+        "material_identity"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "action:assess_research_lead",
+      "kind": "scientific_action",
+      "entry": "assess_research_lead",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "pack_publish"
+      ],
+      "required_conditions": [
+        "research_lead_gate"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "action:retrieve_trait_estimates",
+      "kind": "scientific_action",
+      "entry": "retrieve_trait_estimates",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "phenotype"
+      ],
+      "required_conditions": [
+        "target_population",
+        "trait_definition",
+        "source_scope"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "LOCAL_DB_TESTED"
+    },
+    {
+      "id": "action:resolve_study_material",
+      "kind": "scientific_action",
+      "entry": "resolve_study_material",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "phenotype"
+      ],
+      "required_conditions": [
+        "study_scope",
+        "identity_scope"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "LOCAL_DB_TESTED"
+    },
+    {
+      "id": "action:summarize_trait_distribution",
+      "kind": "scientific_action",
+      "entry": "summarize_trait_distribution",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "phenotype"
+      ],
+      "required_conditions": [
+        "target_population",
+        "trait_definition",
+        "estimator_semantics",
+        "unit_status"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "LOCAL_DB_TESTED"
+    },
+    {
+      "id": "action:compare_study_materials",
+      "kind": "scientific_action",
+      "entry": "compare_study_materials",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "phenotype"
+      ],
+      "required_conditions": [
+        "trait_definition",
+        "estimator_semantics",
+        "unit_status",
+        "study_scope",
+        "phenotype_comparability"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "LOCAL_DB_TESTED"
+    },
+    {
+      "id": "action:inspect_material_pedigree",
+      "kind": "scientific_action",
+      "entry": "inspect_material_pedigree",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "pedigree"
+      ],
+      "required_conditions": [
+        "material_identity",
+        "pedigree_scope"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "LOCAL_DB_TESTED"
+    },
+    {
+      "id": "action:assess_breeding_evidence",
+      "kind": "scientific_action",
+      "entry": "assess_breeding_evidence",
+      "implementation": "engine/action_registry.py",
+      "data_dependencies": [
+        "phenotype",
+        "pedigree",
+        "gdr_qtl",
+        "gdr_marker"
+      ],
+      "required_conditions": [
+        "material_identity",
+        "trait_definition",
+        "phenotype_comparability",
+        "genetic_evidence"
+      ],
+      "availability": "IMPLEMENTED",
+      "acceptance": "LOCAL_DB_TESTED"
+    },
+    {
+      "id": "page:research",
+      "kind": "frontend_page",
+      "entry": "科学研究",
+      "implementation": "client.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "page:data",
+      "kind": "frontend_page",
+      "entry": "科研数据",
+      "implementation": "client.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "page:workspace",
+      "kind": "frontend_page",
+      "entry": "列表分析",
+      "implementation": "client.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "page:graph",
+      "kind": "frontend_page",
+      "entry": "知识分类树",
+      "implementation": "client.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "page:scigraph",
+      "kind": "frontend_page",
+      "entry": "育种机制知识网络",
+      "implementation": "client.js",
+      "data_dependencies": [],
+      "availability": "IMPLEMENTED",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "procedure:proc__hybridization",
+      "kind": "breeding_procedure",
+      "entry": "proc__hybridization",
+      "implementation": "pack_publish/procedures",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "FROZEN_96_EVAL"
+    },
+    {
+      "id": "procedure:proc__hybridization-backcross",
+      "kind": "breeding_procedure",
+      "entry": "proc__hybridization-backcross",
+      "implementation": "pack_publish/procedures",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "FROZEN_96_EVAL"
+    },
+    {
+      "id": "procedure:proc__seedling-selection",
+      "kind": "breeding_procedure",
+      "entry": "proc__seedling-selection",
+      "implementation": "pack_publish/procedures",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "FROZEN_96_EVAL"
+    },
+    {
+      "id": "rule:rules",
+      "kind": "breeding_rule",
+      "entry": "rules",
+      "implementation": "pack_publish/rules",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "breeding_method:method:bud-sport-selection",
+      "kind": "breeding_method",
+      "entry": "method:bud-sport-selection",
+      "implementation": "pack_publish/kb/methods.jsonl",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "breeding_method:method:hplc-sugar",
+      "kind": "breeding_method",
+      "entry": "method:hplc-sugar",
+      "implementation": "pack_publish/kb/methods.jsonl",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "breeding_method:method:hybridization",
+      "kind": "breeding_method",
+      "entry": "method:hybridization",
+      "implementation": "pack_publish/kb/methods.jsonl",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "breeding_method:method:hybridization-backcross",
+      "kind": "breeding_method",
+      "entry": "method:hybridization-backcross",
+      "implementation": "pack_publish/kb/methods.jsonl",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "breeding_method:method:ph-meter",
+      "kind": "breeding_method",
+      "entry": "method:ph-meter",
+      "implementation": "pack_publish/kb/methods.jsonl",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "breeding_method:method:refractometry-ssc",
+      "kind": "breeding_method",
+      "entry": "method:refractometry-ssc",
+      "implementation": "pack_publish/kb/methods.jsonl",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "breeding_method:method:selection",
+      "kind": "breeding_method",
+      "entry": "method:selection",
+      "implementation": "pack_publish/kb/methods.jsonl",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "breeding_method:method:titration-ta",
+      "kind": "breeding_method",
+      "entry": "method:titration-ta",
+      "implementation": "pack_publish/kb/methods.jsonl",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "breeding_method:technique:embryo-rescue",
+      "kind": "breeding_method",
+      "entry": "technique:embryo-rescue",
+      "implementation": "pack_publish/kb/methods.jsonl",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "breeding_method:technique:genomic-selection",
+      "kind": "breeding_method",
+      "entry": "technique:genomic-selection",
+      "implementation": "pack_publish/kb/methods.jsonl",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "breeding_method:technique:grafting-propagation",
+      "kind": "breeding_method",
+      "entry": "technique:grafting-propagation",
+      "implementation": "pack_publish/kb/methods.jsonl",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "breeding_method:technique:mas",
+      "kind": "breeding_method",
+      "entry": "technique:mas",
+      "implementation": "pack_publish/kb/methods.jsonl",
+      "data_dependencies": [],
+      "availability": "PACK_PRESENT",
+      "acceptance": "NOT_TESTED"
+    },
+    {
+      "id": "research_path:acid",
+      "kind": "research_path",
+      "entry": "苹果酸度：遗传基础与Ma1剪接",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 26,
+      "links": 34,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:firm",
+      "kind": "research_path",
+      "entry": "苹果硬度：PG1与果实软化",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 19,
+      "links": 23,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:sugar",
+      "kind": "research_path",
+      "entry": "苹果糖：山梨醇运输与代谢",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 21,
+      "links": 24,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:color",
+      "kind": "research_path",
+      "entry": "果皮着色：苹果与李独立证据",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 20,
+      "links": 24,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:nutrition",
+      "kind": "research_path",
+      "entry": "苹果营养处理与品质",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 15,
+      "links": 17,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:aroma",
+      "kind": "research_path",
+      "entry": "桃香气：PpAAT1与γ-癸内酯",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 14,
+      "links": 19,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:pear",
+      "kind": "research_path",
+      "entry": "梨石细胞：木质化调控",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 10,
+      "links": 12,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:scab",
+      "kind": "research_path",
+      "entry": "苹果黑星病：抗性来源与功能",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 15,
+      "links": 19,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:fire",
+      "kind": "research_path",
+      "entry": "苹果火疫病：抗性基因与材料",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 16,
+      "links": 19,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:cold",
+      "kind": "research_path",
+      "entry": "苹果低温与干旱：生理响应",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 10,
+      "links": 11,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:dormancy",
+      "kind": "research_path",
+      "entry": "桃需冷量：PpDAM6原生与异源实验",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 19,
+      "links": 28,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:root",
+      "kind": "research_path",
+      "entry": "苹果砧木矮化：群体与分子研究",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 20,
+      "links": 26,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:crack",
+      "kind": "research_path",
+      "entry": "裂果：水分过程与处理",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 12,
+      "links": 13,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:fertility",
+      "kind": "research_path",
+      "entry": "自交不亲和：花粉与分子研究",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 15,
+      "links": 18,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:seedless",
+      "kind": "research_path",
+      "entry": "葡萄无籽性遗传研究",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 10,
+      "links": 10,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:size",
+      "kind": "research_path",
+      "entry": "苹果果形：REFPOP遗传定位",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 15,
+      "links": 16,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:chandler",
+      "kind": "research_path",
+      "entry": "草莓Chandler：杂交育成与实测性状",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 16,
+      "links": 22,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:peachdata",
+      "kind": "research_path",
+      "entry": "桃Red Haven：种质与品质观测",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 17,
+      "links": 22,
+      "dossier_present": true
+    },
+    {
+      "id": "research_path:mab",
+      "kind": "research_path",
+      "entry": "真实育种应用：苹果与桃标记辅助育种试点",
+      "implementation": "breeding_runtime/data/research_graph.json",
+      "data_dependencies": [],
+      "availability": "LOADED_IN_RUNTIME_GRAPH",
+      "acceptance": "REGISTRY_VERIFIED",
+      "nodes": 21,
+      "links": 21,
+      "dossier_present": true
+    }
+  ],
+  "features_total": 132
+}

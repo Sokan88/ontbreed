@@ -1,0 +1,88 @@
+{
+  "schema": "ontbreed.psas.source-delta/1",
+  "base_archive_sha256": "b3cd5106fc7b983dfaa1c6e05b25702ec9784f19a6ad9a179bf1465eccfdaed8",
+  "version": "3.0.0-rc.6",
+  "changed": [
+    {
+      "path": ".github/workflows/psas-software.yml",
+      "old_sha256": null,
+      "new_sha256": "0915fd3cf541221cadffeeaccd154889f2c8fd4a29d4d21226d4f38752c5d8a5"
+    },
+    {
+      "path": "README.md",
+      "old_sha256": "cad4a4727f229c41b7d1d7b8055aaf78a17f77ff623dc59816bfd497d740b5a2",
+      "new_sha256": "5f71cbd3f023fa6514952c6a8b6acf6bf2a44ef2d63fd4dc0bec181deec77a5f"
+    },
+    {
+      "path": "baseline/frontend_manifest.json",
+      "old_sha256": "a5a87d1a02cbeaeb97c0409ce78944ce3d4d0a31e0141f108b0270829ea0155a",
+      "new_sha256": "eae37cf7feb10338a55824861c9ab8be7c9326e0805247b76120b961d18ae057"
+    },
+    {
+      "path": "baseline/package_file_manifest.json",
+      "old_sha256": "d2498049d5c9e223190ca8516c9b7a8a64234c328b07518d5c22126ed7b1922d",
+      "new_sha256": "d911e5f8f55730059bb9704ded62f2235cd1fde8ab4eda634ac73b3c75e16a30"
+    },
+    {
+      "path": "baseline/release_manifest.json",
+      "old_sha256": "168787bf954dce336d5d268e2875cdfc8a542520ac3acb247214fa21ba1e2e89",
+      "new_sha256": "fb65a8beecbc0e34aa43c107ffc5a81cf1057791a565f95105eb02f259a50074"
+    },
+    {
+      "path": "ci_workflows/psas-software.yml",
+      "old_sha256": null,
+      "new_sha256": "0915fd3cf541221cadffeeaccd154889f2c8fd4a29d4d21226d4f38752c5d8a5"
+    },
+    {
+      "path": "client.js",
+      "old_sha256": "00a31ea96feef4c8e051ddc44118da1e49dd3daebd6139e03dada050a6c7b6c3",
+      "new_sha256": "57d4e5f9e1bbba965fd02d859b2413392ad52b02141c66b0300eb4abf1a28b67"
+    },
+    {
+      "path": "docs/PERSISTENT_ASSET_STORE.md",
+      "old_sha256": null,
+      "new_sha256": "f42ac205fa5ba2cbbbf4a122bf8e8b25ff465d2a2c02ef6bf4b48ba9749df831"
+    },
+    {
+      "path": "index.js",
+      "old_sha256": "81a3319ae9a1f9bcd262cf260f6d35174b04a363a3da1319c0d3fc7a0c0e01be",
+      "new_sha256": "ae806c2124236611541b03a5bb12fdcd690ed7a7c517e6960f71ce8cb6989dc6"
+    },
+    {
+      "path": "install.ps1",
+      "old_sha256": "ad6411ce4546fa56e751a7291ef7af6a7ef80e4c4e7119d23612f4346c838131",
+      "new_sha256": "b1f028b6f16f35d5b2b415560ed35f382a625dec95c056bb7e6b3507af074f5c"
+    },
+    {
+      "path": "package.json",
+      "old_sha256": "9dca5975d7cec380321b6f59eb838c12c87fd5c3abe2f406d0a4e747af2af46a",
+      "new_sha256": "78ee76a2b8a68368a1ddf45bcc542a6cdce29212590a085cfcbda37ddaddccf8"
+    },
+    {
+      "path": "scripts/product_live_setup.py",
+      "old_sha256": "65663136f7b307410327345231707bdf47234960880d22370608a199d32a0c51",
+      "new_sha256": "94f638b63805b138a972f26f297137a8e1becbb7083898f7b4b6b30e7632855b"
+    },
+    {
+      "path": "scripts/psas.py",
+      "old_sha256": null,
+      "new_sha256": "54d64af5adc8f774a6c6ab06421caaa34845a719dde7d7cdb0ec699cd3a6ea17"
+    },
+    {
+      "path": "tests/test_psas.py",
+      "old_sha256": null,
+      "new_sha256": "d8aa8798b8d3267d8a714d1e08743e38b82f9e20d128c6a69bc5484484dc57c8"
+    },
+    {
+      "path": "tests/test_psas_host.mjs",
+      "old_sha256": null,
+      "new_sha256": "f92b64d66d3697b7458efad8b518907281657f3d7e62e6c05baa4b95e9d11c37"
+    },
+    {
+      "path": "workbench_runtime/psas.mjs",
+      "old_sha256": null,
+      "new_sha256": "ec0662fb43216006ae9097ed16eaf200f1b113eb93947a5070e4de490fd87daa"
+    }
+  ],
+  "note": "Software + existing public REFPOP only; no private runtime store or approvals."
+}

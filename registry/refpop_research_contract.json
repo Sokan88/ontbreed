@@ -1,0 +1,67 @@
+{
+  "schema": "ontbreed.scientific-extension/1",
+  "id": "REFPOP_14191209_LOCAL_RESEARCH",
+  "source_doi": "10.5281/zenodo.14191209",
+  "status": "EXECUTABLE_SOURCE_SCOPED_EXTENSION",
+  "namespace": "REFPOP:14191209:",
+  "objects": [
+    "Dataset",
+    "StudyMaterialSourceLabel",
+    "ObservationScope",
+    "ImputedGenotypeSample",
+    "SourceMarker",
+    "ExistingTraitConcept",
+    "WeatherContext",
+    "SoilContext"
+  ],
+  "relations": {
+    "recorded_in_source": "source membership only",
+    "has_source_observations_in_scope": "actual source rows within explicit scope",
+    "exact_source_label_match": "identifier string equality within the same published dataset, not sameAs",
+    "has_imputed_call_at_marker": "actual two-bit call with physical FAM/BIM/BED locator, not marker effect",
+    "source_trait_concept_reference": "existing trait concept reference with paper and column evidence; no measurement equivalence",
+    "has_location_calendar_year_weather_context": "site and calendar year context only",
+    "has_location_soil_context": "site context only; soil not measured at each tree/year"
+  },
+  "operations": [
+    {
+      "id": "REFPOP_ZENODO_SCOPED_SSC_SCREEN",
+      "op": "screen",
+      "related_existing_actions": [
+        "retrieve_trait_records",
+        "summarize_trait_distribution",
+        "compare_study_materials"
+      ],
+      "scope": "country/year/management; observed tree means"
+    },
+    {
+      "id": "REFPOP_SCOPED_MARKER_PROFILE",
+      "op": "marker",
+      "related_existing_actions": [
+        "investigate_identity",
+        "resolve_study_material",
+        "evaluate_marker_utility"
+      ],
+      "scope": "SSC-selected cohort, exact source labels, imputed marker calls; marker utility remains UNKNOWN"
+    },
+    {
+      "id": "REFPOP_SOURCE_MATERIAL_HISTORY",
+      "op": "material",
+      "related_existing_actions": [
+        "resolve_study_material",
+        "retrieve_trait_records"
+      ],
+      "scope": "separate source strata, no cross-scope pooled estimate"
+    }
+  ],
+  "mapping_status": "RELATED_ACTIONS_ONLY_NOT_REPLACEMENTS_OR_FULL_ACTION_COMPLETION",
+  "engine": "engine/refpop_research.py",
+  "runtime": "scripts/data_complete_genotype.py",
+  "historical_fact_graph_modified": false,
+  "external_model_transfer": "DENY",
+  "scientific_acceptance": 0,
+  "existing_trait_concepts": [
+    "trait:fruit-ssc",
+    "trait:fruit-ta"
+  ]
+}

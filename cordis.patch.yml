@@ -1,0 +1,17 @@
+# OntBreeding v2 — bundle patch (portable).
+# Activates the Host half (same-origin read-only JSON API) and, via dsh.client,
+# registers the sidebar entry (sidebar.panellist id=ontbreed-v2) and the main
+# workbench panel (main key=ontbreed-v2).
+#
+# No machine-specific paths here on purpose. Everything is resolved at runtime:
+#   1) this file's config, 2) environment variables, 3) the plugin's own folder.
+# Optional overrides:
+#   ONTBREED_REPO     root that contains pack_publish/ (default: plugin folder)
+#   ONTBREED_ASSETS   assets root (default: <plugin>/assets, legacy build root as fallback)
+#   ONTBREED_DB       sqlite path (default: %LOCALAPPDATA%/OntBreeding/ontbreed.sqlite on Windows; ~/OntBreeding/ontbreed.sqlite elsewhere)
+#   ONTBREED_RAW      raw data root (default: <assets>/raw)
+#   ONTBREED_PYTHON   python executable (default: python / python3)
+- insert:
+    - id: ontbreed-v2
+      name: 'dsh-ontbreed-v2'
+      config: {}

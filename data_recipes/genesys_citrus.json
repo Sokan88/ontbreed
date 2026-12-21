@@ -1,0 +1,35 @@
+{
+  "resource_id": "genesys_citrus",
+  "version": "Genesys_passport_2024-06-21",
+  "source": {
+    "file_name": "genesys_passport_genus_citrus.tsv",
+    "expected_sha256": "dbb201e3696e6a293a39d1b6202efeb8f5d60279b2841d8a11dce25977430892",
+    "bytes": 1131525,
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain"
+  },
+  "parser": "genesys_passport_tsv",
+  "tables": [
+    "genesys_citrus"
+  ],
+  "assembly": {
+    "taxon": "Citrus"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "genesys_citrus": 3789
+    }
+  },
+  "semantic_status": "accession_passport_not_phenotype",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "No redistribution. User must supply the exact source file and a typed local-research permission record."
+}

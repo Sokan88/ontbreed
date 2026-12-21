@@ -1,0 +1,45 @@
+{
+  "schema": "ontbreed.provider_contracts.v1",
+  "source": {
+    "path": "engine/provider.py",
+    "sha256": "7c9143b8da45db6c23eafab60f7b6f63fb85f9352f03878d2751337547faf078",
+    "bytes": 23185
+  },
+  "entities": [
+    "Gene",
+    "Marker",
+    "QTL",
+    "Accession",
+    "Cultivar",
+    "Trait"
+  ],
+  "methods": [
+    "acquire_plan",
+    "authorize",
+    "con",
+    "coverage",
+    "find",
+    "fulltext_local_search",
+    "import_records",
+    "inspect",
+    "native_query",
+    "neighbors",
+    "permissions",
+    "provenance",
+    "qtl_catalog_query",
+    "qtl_source_events",
+    "query",
+    "recovery_query",
+    "route_source_coverage",
+    "science",
+    "sequence_slice",
+    "sidecar_stats"
+  ],
+  "semantic_rules": {
+    "annotation_not_function": true,
+    "pathway_membership_not_causation": true,
+    "homology_not_identity": true,
+    "cooccurrence_not_claim": true,
+    "overlap_not_causal": true
+  }
+}

@@ -1,0 +1,126 @@
+id: proc:seedling-selection
+method: method:seedling-selection
+goal: 从实生群体中选出优良单株，经鉴定与试验固定为新品系/品种。
+preconditions:
+- 有足够大的实生群体
+- 能进行嫁接繁殖与多点鉴定（按所选路线）
+steps:
+- id: s1
+  label: 建立实生群体
+  action: 采集自然授粉或杂交种子，播种建立数量足够的实生群体，记录亲本/来源。
+  depends_on: []
+  check: 群体规模与遗传多样性达标
+  failure: []
+  evidence:
+  - src:course-fruit-breeding-2020
+- id: s2
+  label: 预选
+  action: 按目标性状在实生群体中初筛，符合选种要求的单株作预选单株并编号。
+  depends_on:
+  - s1
+  check: 预选标准统一、单株可追溯
+  failure: []
+  evidence:
+  - src:course-fruit-breeding-2020
+- id: s3
+  label: 初选与评比
+  action: 对预选单株进行多年性状评比（课程枇杷实例为 2–3 年），淘汰劣株，得到初选单株。
+  note: 2–3 年为课程（枇杷）实例年限，属实例注记而非通用规则；其他树种按性状遗传力与试验方案确定评比年限。
+  depends_on:
+  - s2
+  check: 多年数据一致，排除环境饰变
+  failure: []
+  evidence:
+  - src:course-fruit-breeding-2020
+- id: s4
+  label: 高接鉴定（可选）
+  action: 把初选单株高接到成年树，提早结果并鉴定优良特性。
+  applicability:
+    context:
+      early_evaluation: top-grafting-feasible
+  note: 高接提早评价仅特定物种与条件下可用（负责人共同审核 2026-11-04）；非所有果树必经程序。
+  depends_on:
+  - s3
+  check: 高接成活、结果性状可评价
+  failure: []
+  evidence:
+  - src:course-fruit-breeding-2020
+- id: s5
+  label: 选种圃多点鉴定（可选）
+  action: 嫁接繁殖初选单株进入选种圃，进行多点鉴定（课程枇杷实例为不少于 3 年），比较稳定性与适应性。
+  applicability:
+    context:
+      evaluation: multi-site-trials
+  note: ≥3 年为课程实例年限而非通用规则；多点鉴定年限与点数按树种、生态区与试验方案确定。
+  depends_on:
+  - s3
+  check: 多点数据完整、无严重病虫害
+  failure: []
+  evidence:
+  - src:course-fruit-breeding-2020
+- id: s6
+  label: 品比区试与命名/登记（可选）
+  action: 入选品系参加品种比较试验与区域试验，通过后鉴定/命名并推广；法规不要求审定的路径按 proc:hybridization 的 release 路线处理。
+  applicability:
+    context:
+      release: registered-cultivar
+  note: 审定/登记不是品种生物学定义的必要条件；仅在走法规路径时必经。进入本步骤需已完成多点鉴定（s5）或初选评比（s3，未选多点鉴定时），由 depends_on_any
+    表达。
+  depends_on_any:
+  - s5
+  - s3
+  check: 区试表现稳定、符合审定要求
+  failure: []
+  evidence:
+  - src:course-fruit-breeding-2020
+decisions:
+- id: d1
+  at_step: s2
+  when: 实生群体太小
+  then: 扩大群体或增加杂交组合，不急于预选
+  rationale: 群体太小会漏掉优良重组个体
+- id: d2
+  at_step: s5
+  when: 多点鉴定差异大
+  then: 按生态区分别评价，不把单点最优当广适品种
+  rationale: 基因型×环境互作会改变排名
+routes:
+- id: r_course_loquat
+  when:
+    course_instance: loquat
+  optional: true
+  note: 课程枇杷实例的完整流程（含高接/多点/审定年限）；通用执行须按 applicability 条件拆分。
+- id: r_minimal_selection
+  when:
+    release: direct-or-clonal-release
+  optional: true
+  note: 不经审定的选择育种可止于初选+繁殖固定；由 DSH 按上下文选择路线。
+evidence_refs:
+- src: src:course-fruit-breeding-2020
+  locator: 枇杷育种-育种途径-实生选种-实生选种的方法@00:00
+  quote: 经过2到3年的评比
+  grade: C
+- src: src:course-fruit-breeding-2020
+  locator: 枇杷育种-育种途径-实生选种-实生选种的方法@00:00
+  quote: 嫁接繁殖这些苗
+  grade: C
+note: 第 32 轮：实生选种完整过程；步骤来自枇杷实生选种讲次，未引用 ASR 数值。v0.6.2 R3+S3：2–3 年评比与 ≥3 年多点鉴定已降为课程（枇杷）实例注记；s4/s5/s6
+  拆为条件分支（proc_engine 可执行），不作为所有果树通用必经程序。
+state: predicted
+status: published
+owner_review:
+  batch: v070-owner-coreview-2026-11-04
+  reviewer: owner
+  decision: HOLD_REVISE_EXECUTED
+  ref: OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）
+  changes: s4 高接/s5 多点/s6 审定从强制步骤拆为 applicability 条件分支；年限保留为课程实例注记
+  publish_whole_only_after: 负责人对可执行版本共同确认
+  requires_owner_resign: true
+  approved_at: null
+verification:
+  pointer: checked
+  scientific: unchecked
+  by: agent-v0.2
+  at: '2026-10-28'
+pre_publish_status: draft
+published_under: v070-batch4-subgraph

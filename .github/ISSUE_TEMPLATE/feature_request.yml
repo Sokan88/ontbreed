@@ -1,0 +1,21 @@
+name: 功能建议
+description: 新主题、新数据源、新交互
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 你要解决的科研问题
+      description: 描述场景，而不是只给功能名
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你设想的做法（可选）
+  - type: textarea
+    id: data
+    attributes:
+      label: 需要什么数据（可选）
+      description: 公开数据源链接、字段、示例记录

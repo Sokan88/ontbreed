@@ -1,0 +1,325 @@
+groups:
+- id: group:pome
+  label_zh: 仁果类
+  label_en: pome fruit
+  definition: 梨果类（苹果、梨、山楂），蔷薇科苹果亚科；食用部分由花托发育。
+- id: group:stone-fruit
+  label_zh: 核果类
+  label_en: stone fruit
+  definition: 蔷薇科李属（桃、李、杏），食用部分为中果皮，内果皮硬化成核。
+- id: group:citrus
+  label_zh: 柑橘类
+  label_en: citrus
+  definition: 芸香科柑橘属及其近缘属；多具单性结实能力，芽变频繁。
+- id: group:tropical-fruit
+  label_zh: 热带亚热带常绿果树
+  label_en: tropical and subtropical evergreen fruit
+  definition: 荔枝、龙眼、香蕉、芒果、椰子等（农艺分组，非分类学单元）。
+- id: group:berry
+  label_zh: 浆果类
+  label_en: berry
+  definition: 葡萄、草莓等；果实多汁，采后不耐贮。
+- id: group:nut
+  label_zh: 坚果类
+  label_en: nut
+  definition: 栗等；食用部分为种子，品质指标与果肉类不同。
+- id: group:minor-fruit
+  label_zh: 其他小杂果
+  label_en: minor fruit
+  definition: 柿、枣等；分类与育种体系介于上述组之间，按具体树种的教材体例处理。
+tasks:
+- id: task:cultivar-development
+  label_zh: 品种选育
+  label_en: cultivar development
+  definition: 创造遗传变异并选育、固定、鉴定为新品种。
+  note: 这是「育种」的本义；嫁接繁殖、脱毒、提纯等不创造新变异，不属于此任务。
+- id: task:rootstock-development
+  label_zh: 砧木选育
+  label_en: rootstock development
+  definition: 选育影响嫁接亲和性、树体大小、抗逆与养分吸收的砧木类型。
+- id: task:germplasm-enhancement
+  label_zh: 种质创新
+  label_en: germplasm enhancement
+  definition: 把野生/近缘种的有利基因导入栽培背景，产出中间材料而非直接品种。
+- id: task:propagation
+  label_zh: 繁殖推广
+  label_en: propagation and deployment
+  definition: 把已有基因型扩大繁殖并保持其性状（嫁接、扦插、组培、脱毒）。
+- id: task:variety-maintenance
+  label_zh: 品种维持
+  label_en: variety maintenance
+  definition: 提纯复壮、脱毒、防止品种退化。
+crops:
+- id: crop:apple
+  label_zh: 苹果
+  label_en: apple
+  scientific_name: Malus domestica Borkh.
+  group: group:pome
+  propagation: clonal
+  mating_system: self-incompatible
+  ploidy: 34
+  focus_methods:
+  - method:hybridization
+  - method:selection
+  - method:bud-sport-selection
+  - method:mutation
+  - technique:mas
+  - technique:genomic-selection
+  - method:rootstock-breeding
+  data:
+  - data:cgris
+  - data:refpop
+  - data:azz
+  context_note: 无性繁殖用于固定和繁殖优良基因型；新品种主要靠有性杂交创造变异，再经实生选种与无性系鉴定。
+- id: crop:pear
+  label_zh: 梨
+  label_en: pear
+  scientific_name: Pyrus spp.
+  group: group:pome
+  propagation: clonal
+  mating_system: self-incompatible
+  ploidy: 34
+  focus_methods:
+  - method:hybridization
+  - method:selection
+  - method:bud-sport-selection
+  - method:rootstock-breeding
+  data:
+  - data:cgris
+- id: crop:hawthorn
+  label_zh: 山楂
+  label_en: hawthorn
+  scientific_name: Crataegus pinnatifida Bge.
+  group: group:pome
+  propagation: clonal
+  mating_system: self-compatible
+  ploidy: 34
+  focus_methods:
+  - method:selection
+  - method:bud-sport-selection
+  - method:hybridization
+  data:
+  - data:cgris
+- id: crop:loquat
+  label_zh: 枇杷
+  label_en: loquat
+  scientific_name: Eriobotrya japonica (Thunb.) Lindl.
+  group: group:pome
+  propagation: clonal
+  mating_system: self-compatible
+  ploidy: 34
+  focus_methods:
+  - method:selection
+  - method:bud-sport-selection
+  - method:hybridization
+  - method:rootstock-breeding
+  data:
+  - data:cgris
+  context_note: 课程有完整分论（30 讲）；CGRIS 表无 SSC 字段，只有转化糖/含酸量，是映射覆盖缺口。
+- id: crop:peach
+  label_zh: 桃
+  label_en: peach
+  scientific_name: Prunus persica (L.) Batsch
+  group: group:stone-fruit
+  propagation: clonal
+  mating_system: self-compatible
+  ploidy: 16
+  focus_methods:
+  - method:hybridization
+  - method:selection
+  - method:bud-sport-selection
+  - method:mutation
+  data:
+  - data:cgris
+- id: crop:plum
+  label_zh: 李
+  label_en: plum
+  scientific_name: Prunus salicina Lindl.
+  group: group:stone-fruit
+  propagation: clonal
+  mating_system: self-incompatible
+  ploidy: 16
+  focus_methods:
+  - method:hybridization
+  - method:selection
+  - method:bud-sport-selection
+  data:
+  - data:cgris
+- id: crop:apricot
+  label_zh: 杏
+  label_en: apricot
+  scientific_name: Prunus armeniaca L.
+  group: group:stone-fruit
+  propagation: clonal
+  mating_system: self-compatible
+  ploidy: 16
+  focus_methods:
+  - method:hybridization
+  - method:selection
+  - method:bud-sport-selection
+  data:
+  - data:cgris
+- id: crop:citrus
+  label_zh: 柑橘
+  label_en: citrus
+  scientific_name: Citrus spp.
+  group: group:citrus
+  propagation: clonal
+  mating_system: mixed
+  ploidy: 18
+  focus_methods:
+  - method:bud-sport-selection
+  - method:selection
+  - method:hybridization
+  - method:polyploid
+  - method:mutation
+  data:
+  - data:cgris
+- id: crop:litchi
+  label_zh: 荔枝
+  label_en: litchi
+  scientific_name: Litchi chinensis Sonn.
+  group: group:tropical-fruit
+  propagation: clonal
+  mating_system: cross-pollinated
+  ploidy: 30
+  focus_methods:
+  - method:selection
+  - method:bud-sport-selection
+  - method:hybridization
+  data:
+  - data:cgris
+- id: crop:longan
+  label_zh: 龙眼
+  label_en: longan
+  scientific_name: Dimocarpus longan Lour.
+  group: group:tropical-fruit
+  propagation: clonal
+  mating_system: cross-pollinated
+  ploidy: 30
+  focus_methods:
+  - method:selection
+  - method:hybridization
+  data:
+  - data:cgris
+- id: crop:banana
+  label_zh: 香蕉
+  label_en: banana
+  scientific_name: Musa spp.
+  group: group:tropical-fruit
+  propagation: clonal
+  mating_system: parthenocarpic
+  ploidy: 33
+  focus_methods:
+  - method:bud-sport-selection
+  - method:mutation
+  - method:polyploid
+  data:
+  - data:cgris
+- id: crop:mango
+  label_zh: 芒果
+  label_en: mango
+  scientific_name: Mangifera indica L.
+  group: group:tropical-fruit
+  propagation: clonal
+  mating_system: cross-pollinated
+  ploidy: 40
+  focus_methods:
+  - method:selection
+  - method:hybridization
+  data:
+  - data:cgris
+- id: crop:coconut
+  label_zh: 椰子
+  label_en: coconut
+  scientific_name: Cocos nucifera L.
+  group: group:tropical-fruit
+  propagation: seed
+  mating_system: cross-pollinated
+  ploidy: 32
+  focus_methods:
+  - method:selection
+  - method:hybridization
+  data:
+  - data:cgris
+- id: crop:grape
+  label_zh: 葡萄
+  label_en: grape
+  scientific_name: Vitis vinifera L.
+  group: group:berry
+  propagation: clonal
+  mating_system: self-compatible
+  ploidy: 38
+  focus_methods:
+  - method:hybridization
+  - method:selection
+  - method:bud-sport-selection
+  - method:mutation
+  data:
+  - data:cgris
+- id: crop:strawberry
+  label_zh: 草莓
+  label_en: strawberry
+  scientific_name: Fragaria × ananassa Duch.
+  group: group:berry
+  propagation: clonal
+  mating_system: self-compatible
+  ploidy: 56
+  focus_methods:
+  - method:hybridization
+  - method:selection
+  - method:mutation
+  data:
+  - data:cgris
+- id: crop:persimmon
+  label_zh: 柿
+  label_en: persimmon
+  scientific_name: Diospyros kaki Thunb.
+  group: group:minor-fruit
+  propagation: clonal
+  mating_system: parthenocarpic
+  ploidy: 90
+  focus_methods:
+  - method:bud-sport-selection
+  - method:selection
+  - method:hybridization
+  data:
+  - data:cgris
+- id: crop:jujube
+  label_zh: 枣
+  label_en: jujube
+  scientific_name: Ziziphus jujuba Mill.
+  group: group:minor-fruit
+  propagation: mixed
+  mating_system: self-compatible
+  ploidy: 24
+  focus_methods:
+  - method:selection
+  - method:bud-sport-selection
+  - method:hybridization
+  data:
+  - data:cgris
+- id: crop:chestnut
+  label_zh: 栗
+  label_en: chestnut
+  scientific_name: Castanea mollissima Bl.
+  group: group:nut
+  propagation: seed
+  mating_system: self-incompatible
+  ploidy: 24
+  focus_methods:
+  - method:hybridization
+  - method:selection
+  data:
+  - data:cgris
+courses:
+- id: src:course-fruit-breeding-2020
+  crops:
+  - crop:loquat
+  - crop:citrus
+  - crop:peach
+  - crop:litchi
+  - crop:grape
+  - crop:banana
+  - crop:longan
+  note: 绪论 + 7 个树种分论；无苹果、梨、草莓、柿等分论。

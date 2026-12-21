@@ -1,0 +1,94 @@
+name: data-complete-real
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/data-complete-real.yml
+      - scripts/data_complete.py
+      - scripts/data_complete_zenodo.py
+      - manifests/dc_zenodo.json
+      - resource_manager/**
+      - manifests/data_complete_default.json
+      - default_data/**
+      - default_genotype/**
+      - manifests/dc_refpop_plink.json
+      - scripts/data_complete_genotype.py
+      - engine/refpop_research.py
+      - registry/refpop_research_contract.json
+      - tests/test_refpop_integrated*
+      - workbench_runtime/data_complete.mjs
+      - tests/test_data_complete*
+      - install.ps1
+      - client.js
+      - index.js
+      - baseline/**
+permissions:
+  contents: read
+jobs:
+  independent-real-data:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build and extract actual release package
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:PYTHONDONTWRITEBYTECODE = '1'
+          $root = Join-Path $env:RUNNER_TEMP 'dc-real'
+          New-Item -ItemType Directory -Force $root | Out-Null
+          npm pack --ignore-scripts --pack-destination $root | Out-Null
+          if ($LASTEXITCODE -ne 0) { throw 'npm pack failed' }
+          $tgz = Get-ChildItem (Join-Path $root '*.tgz') | Select-Object -First 1
+          tar -xzf $tgz.FullName -C $root
+          if ($LASTEXITCODE -ne 0) { throw 'extract failed' }
+          "DC_ROOT=$root" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+      - name: Software negative tests and exact release manifest
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:PYTHONDONTWRITEBYTECODE = '1'
+          Set-Location (Join-Path $env:DC_ROOT 'package')
+          python -B -m pip install -r requirements.txt
+          if ($LASTEXITCODE -ne 0) { throw 'pip failed' }
+          python -B scripts/release_validate.py --package .
+          if ($LASTEXITCODE -ne 0) { throw 'release mismatch' }
+          python -B -m unittest discover -s tests -p test_data_complete.py -v
+          if ($LASTEXITCODE -ne 0) { throw 'DC software tests failed' }
+          python -B -m unittest discover -s tests -p test_refpop_integrated.py -v
+          if ($LASTEXITCODE -ne 0) { throw 'REFPOP integrated tests failed' }
+          node --test tests/test_data_complete_host.mjs tests/test_refpop_integrated_host.mjs
+          if ($LASTEXITCODE -ne 0) { throw 'DC API software tests failed' }
+      - name: Two independent real installs and intervention (no fixtures)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:PYTHONDONTWRITEBYTECODE = '1'
+          Set-Location (Join-Path $env:DC_ROOT 'package')
+          foreach ($n in @('a','b')) {
+            $env:LOCALAPPDATA = Join-Path $env:DC_ROOT ('user-' + $n)
+            New-Item -ItemType Directory -Force $env:LOCALAPPDATA | Out-Null
+            python -B scripts/data_complete.py install
+            if ($LASTEXITCODE -ne 0) { throw 'BLOCKED: bundled source, checksum, rights or parser failed; not a PASS' }
+            python -B scripts/data_complete.py accept | Set-Content -Encoding utf8 (Join-Path $env:DC_ROOT ('accept-' + $n + '.json'))
+            if ($LASTEXITCODE -ne 0) { throw 'Real default task did not pass' }
+          }
+          python -B -c "import json,sys; a,b=[json.load(open(p,encoding='utf-8-sig')) for p in sys.argv[1:]]; assert a['status']==b['status']=='DEFAULT_RESEARCH_DATA_AND_TASK_READY'; assert a['source_sha256']==b['source_sha256']; assert a['result_sha256']==b['result_sha256']; assert a['integrated_status']==b['integrated_status']=='REFPOP_PHENO_GENOTYPE_ENVIRONMENT_TASK_READY'; assert a['integrated_result_sha256']==b['integrated_result_sha256']; assert a['genotype_source_sha256']==b['genotype_source_sha256']; assert a['threshold_0_candidates']>a['threshold_14_candidates']>a['threshold_100_candidates']; print('REAL_SOURCE_REPRODUCIBILITY_PASS',a)" (Join-Path $env:DC_ROOT 'accept-a.json') (Join-Path $env:DC_ROOT 'accept-b.json')
+          if ($LASTEXITCODE -ne 0) { throw 'Independent real data parity failed' }
+          node tests/run_dc_http_real.mjs
+          if ($LASTEXITCODE -ne 0) { throw 'Actual data through plugin HTTP handler failed' }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: data-complete-acceptance-summary
+          path: ${{ env.DC_ROOT }}/accept-*.json
+          if-no-files-found: ignore

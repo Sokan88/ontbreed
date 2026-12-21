@@ -1,0 +1,12 @@
+{
+  "baseline/feature_baseline.json": "d8bf84e9e6214dd0242ad6b0f6a38e47252337883475325a8a660c877741d602",
+  "baseline/research_routes_baseline.json": "4cfbb44344d585d67388b94eb6bc52ff02427c4d344b84ec43f1b4a4987769fc",
+  "baseline/action_baseline.json": "cfd939e675b839253a6abe67e50fb9822a7a2c6469bb9d6a0bb4bcac7e82dd53",
+  "baseline/rule_manifest.json": "fdeac52068974be5231078067ff0b9ccfcb99fa7386f84aae60bf68ec71fbd09",
+  "breeding_runtime/route_dossiers.json": "4e5b05b014b494c319187cca52d91ff4d81fdb94aa92fa2c9700aa84fff1882d",
+  "pack_publish/kb/methods.jsonl": "0b94aa49f98d5e2e5ed1ff411647c828621fabb1ef63c80f7a52b759e18084e3",
+  "pack_publish/rules/rules.yaml": "acb5402cf65c267a69e42b20c4bdc39a04f1491239c93561eab9a5723242a387",
+  "pack_publish/procedures/proc__hybridization-backcross.yaml": "b4fd62e771333b08587c5a3c50d9be131e8b5941477a0bedd1ec16ed82f7ee8c",
+  "pack_publish/procedures/proc__hybridization.yaml": "65d4dad191fe1f25191a76be1edef88327c4022b6998ba519d14b79c92b66304",
+  "pack_publish/procedures/proc__seedling-selection.yaml": "42b203b90b10eea3160fd24386ec875de0a1cd8e6c6d315d4a34aadf0464d625"
+}

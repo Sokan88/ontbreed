@@ -1,0 +1,25 @@
+{
+  "schema": "ontbreed.p7r.local-display/1",
+  "local_display_only": false,
+  "external_model_transfer": false,
+  "redistribution": false,
+  "approved_by": "",
+  "approval_ref": "",
+  "assets": {
+    "tree": {
+      "local_display": false,
+      "sha256": "a3db1bd4cdc1082ad259d1c254f6c74bbcfcc561743542ea44e2efb5e9986695",
+      "basis": ""
+    },
+    "graph": {
+      "local_display": false,
+      "sha256": "1d6689da3947e10ee474b34e6ba8eb184c6a5acfb6d9118a572ebe4a5edd9d14",
+      "basis": ""
+    },
+    "passages": {
+      "local_display": false,
+      "sha256": "61afe67cd85b3502f7e1a777a99b2c39448a7b22c16f8558403580b7649f8ccd",
+      "basis": ""
+    }
+  }
+}

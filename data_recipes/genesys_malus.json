@@ -1,0 +1,35 @@
+{
+  "resource_id": "genesys_malus",
+  "version": "Genesys_passport_2024-06-21",
+  "source": {
+    "file_name": "genesys_passport_genus_malus.tsv",
+    "expected_sha256": "c0640c933f9b0db2e0239d4d7d8c6a345ee9e97208d7d4f6f28f0c4b83f64a7a",
+    "bytes": 12070376,
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain"
+  },
+  "parser": "genesys_passport_tsv",
+  "tables": [
+    "genesys_malus"
+  ],
+  "assembly": {
+    "taxon": "Malus"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "genesys_malus": 45086
+    }
+  },
+  "semantic_status": "accession_passport_not_phenotype",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "No redistribution. User must supply the exact source file and a typed local-research permission record."
+}

@@ -1,0 +1,62 @@
+{
+  "resource_id": "gdr_qtl_catalog",
+  "version": "gdr-export-2026-12-09-catalog-p6-6b-rights-2e347d05c885",
+  "source": {
+    "official_portal": "GDR / Genome Database for Rosaceae, QTL/GWAS export",
+    "file_name": "gdr_qtl_gwas_all_rosaceae.tsv",
+    "expected_sha256": "2e347d05c885b3e23a5d84245c71376162fe5cbf4077a2c63c0cef8a0eaa2360",
+    "bytes": 16923172,
+    "redistribution": "DENY"
+  },
+  "parser": "gdr_qtl_catalog_tsv",
+  "tables": [
+    "gdr_qtl_catalog"
+  ],
+  "license": {
+    "mode": "user_attestation",
+    "record_required": true,
+    "permission": {
+      "acquire": "USER_ACTION",
+      "local_research": "UNVERIFIED",
+      "cache": "UNVERIFIED",
+      "derivative_database": "UNVERIFIED",
+      "redistribute": "DENY",
+      "external_model_transfer": "DENY",
+      "service_provision": "DENY"
+    },
+    "note": "Local research subset only; no redistribution, service or model-transfer right is granted."
+  },
+  "indexes": [
+    {
+      "name": "idx_qtl_catalog_id",
+      "table": "gdr_qtl_catalog",
+      "columns": [
+        "source_record_id"
+      ]
+    },
+    {
+      "name": "idx_qtl_catalog_trait",
+      "table": "gdr_qtl_catalog",
+      "columns": [
+        "Trait Name"
+      ]
+    }
+  ],
+  "status": "RECIPE_READY_NOT_REAL_TESTED",
+  "coverage": {
+    "legacy_reported_rows": 32656,
+    "state": "ACTUAL_COUNT_PENDING",
+    "scope": "all rows in exact pinned source, no assembly inference"
+  },
+  "notes": "Separate source catalogue. Never used by apple_qtl interval action. No assumption that source row ID is globally stable.",
+  "rc29_6b_scope": {
+    "kind": "file_bundle",
+    "original_source_sha256": "2e347d05c885b3e23a5d84245c71376162fe5cbf4077a2c63c0cef8a0eaa2360",
+    "files": [
+      {
+        "file": "gdr_qtl_gwas_all_rosaceae.tsv",
+        "sha256": "2e347d05c885b3e23a5d84245c71376162fe5cbf4077a2c63c0cef8a0eaa2360"
+      }
+    ]
+  }
+}

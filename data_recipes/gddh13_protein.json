@@ -1,0 +1,61 @@
+{
+  "dataset_id": "gddh13_protein",
+  "resource_id": "gddh13_protein",
+  "name": "GDDH13 v1.1 protein sequence records",
+  "version": "gddh13-protein-2026-12-11",
+  "provides": [
+    "protein_sequence"
+  ],
+  "requires": [
+    "gddh13_annotation"
+  ],
+  "source": {
+    "official_portal": "GDR / Genome Database for Rosaceae",
+    "file_name": "GDDH13_v1.1_prot.fasta.gz",
+    "expected_sha256": "d91488bbd0a3659ec73d29ce54325a322e141f01bd78acd51e89edd6e9902a90",
+    "bytes": 9881612,
+    "redistribution": "DENY"
+  },
+  "acquisition": {
+    "source": "GDR / Genome Database for Rosaceae",
+    "file_name": "GDDH13_v1.1_prot.fasta.gz",
+    "note": "User obtains the official file; exact SHA256 pins this version."
+  },
+  "assembly": {
+    "assembly_id": "GDDH13_v1.1",
+    "name": "GDDH13 v1.1",
+    "taxon": "Malus x domestica",
+    "coordinate_system": "GDDH13_v1.1",
+    "identity_source": "GDR GDDH13 v1.1 gene models and QTL rows explicitly labelled GDDH13 v1.1",
+    "note": "Exact registry identity is used by scientific actions; a genome string on one record is provenance, not proof of assembly equality."
+  },
+  "license": {
+    "mode": "user_attestation",
+    "record_required": true,
+    "permission": {
+      "acquire": "USER_ACTION",
+      "local_research": "UNVERIFIED",
+      "cache": "UNVERIFIED",
+      "derivative_database": "UNVERIFIED",
+      "redistribute": "DENY",
+      "external_model_transfer": "DENY",
+      "service_provision": "DENY"
+    },
+    "note": "Typed record attests lawful local access only; no redistribution, service or model-transfer right."
+  },
+  "parser": "gddh13_protein_fasta",
+  "tables": [
+    "gddh13_protein"
+  ],
+  "validation": {
+    "expected_counts": {
+      "gddh13_protein": 45116
+    },
+    "assembly_id": "GDDH13_v1.1",
+    "sequence_record_not_function": true
+  },
+  "status": "EXECUTABLE_TESTED",
+  "note": "Protein FASTA records keyed by GDDH13 gene ID; sequence record is not a functional annotation.",
+  "tested_at": "2026-12-11",
+  "test_evidence": "release_audit/resource_manager_evidence.json (local read-only evidence)"
+}

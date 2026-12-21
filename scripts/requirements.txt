@@ -1,0 +1,4 @@
+# ETL 脚本依赖
+# harvest_parallel / mine_literature / etl_string_v2 / download_curl 仅用标准库。
+# build_gene_annot.py 读取 GDR SwissProt 比对表（xlsx）需要 openpyxl：
+openpyxl>=3.1

@@ -1,0 +1,1365 @@
+{
+  "version": "2.3.0-1",
+  "source_dataset": "gdr_qtl",
+  "source_field": "Trait Name",
+  "note": "版本化语义映射注册表：驱动 data-query 的概念扩展与排除理由。raw_term 仅作检索匹配；mapping_type 区分等义/更宽/更窄/候选/拒绝；anatomical_scope 用于组织排除。示例非已审定科学事实，review_status 标识待审。",
+  "mappings": [
+    {
+      "mapping_id": "gdr_qtl_ta_001",
+      "concept": "fruit_acidity",
+      "raw_term": "titratable acidity",
+      "canonical_concept_id": "ontbreed:trait_titratable_acidity",
+      "mapping_type": "EXACT",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [
+        "do_not_equate_with_pH",
+        "verify_measurement_method"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c 语义审查：化学酸度标准度量",
+      "reviewed_at": "2026-12-09T02:54:57.705Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_ta_002",
+      "concept": "fruit_acidity",
+      "raw_term": "titratable acid",
+      "canonical_concept_id": "ontbreed:trait_titratable_acidity",
+      "mapping_type": "EXACT",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [
+        "verify_measurement_method"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：同义词，保留 verify_measurement_method 限制",
+      "reviewed_at": "2026-12-09T02:54:57.763Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_acidity_003",
+      "concept": "fruit_acidity",
+      "raw_term": "acidity",
+      "canonical_concept_id": "ontbreed:trait_titratable_acidity",
+      "mapping_type": "BROADER",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [
+        "exclude_non_fruit_tissue"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：上位词，保留 exclude_non_fruit_tissue 限制",
+      "reviewed_at": "2026-12-09T02:54:57.815Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_malic_004",
+      "concept": "fruit_acidity",
+      "raw_term": "malic acid",
+      "canonical_concept_id": "ontbreed:trait_malic_acid_content",
+      "mapping_type": "NARROWER",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [
+        "do_not_equate_with_titratable_acidity"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：狭义展开，保留 do_not_equate_with_titratable_acidity",
+      "reviewed_at": "2026-12-09T02:54:57.868Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_malate_005",
+      "concept": "fruit_acidity",
+      "raw_term": "malate",
+      "canonical_concept_id": "ontbreed:trait_malic_acid_content",
+      "mapping_type": "NARROWER",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：malic acid 离子形式同义",
+      "reviewed_at": "2026-12-09T02:54:57.942Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_sour_006",
+      "concept": "fruit_acidity",
+      "raw_term": "sourness",
+      "canonical_concept_id": "ontbreed:trait_sensory_acidity",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [
+        "sensory_not_chemical"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "rejected",
+      "version": "2.2.1-1",
+      "reviewed_at": "2026-12-09T02:54:58.527Z",
+      "review_note": "WP0-c：感官评价≠化学酸度（sensory_not_chemical），不入果实酸度化学概念"
+    },
+    {
+      "mapping_id": "gdr_qtl_fruitacid_007",
+      "concept": "fruit_acidity",
+      "raw_term": "fruit acid",
+      "canonical_concept_id": "ontbreed:trait_titratable_acidity",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：上位候选，语义成立",
+      "reviewed_at": "2026-12-09T02:54:57.982Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_oleic_101",
+      "concept": "fruit_acidity",
+      "raw_term": "oleic",
+      "canonical_concept_id": "ontbreed:trait_oleic_acid_content",
+      "mapping_type": "REJECTED",
+      "taxonomic_scope": "",
+      "anatomical_scope": "",
+      "restrictions": [
+        "fatty_acid_not_fruit_acidity"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "rejected",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：脂肪酸，对齐双状态",
+      "reviewed_at": "2026-12-09T02:54:58.680Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_palmitic_102",
+      "concept": "fruit_acidity",
+      "raw_term": "palmitic",
+      "canonical_concept_id": "ontbreed:trait_palmitic_acid_content",
+      "mapping_type": "REJECTED",
+      "taxonomic_scope": "",
+      "anatomical_scope": "",
+      "restrictions": [
+        "fatty_acid_not_fruit_acidity"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "rejected",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：脂肪酸，对齐双状态",
+      "reviewed_at": "2026-12-09T02:54:58.732Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_linoleic_103",
+      "concept": "fruit_acidity",
+      "raw_term": "linoleic",
+      "canonical_concept_id": "ontbreed:trait_linoleic_acid_content",
+      "mapping_type": "REJECTED",
+      "taxonomic_scope": "",
+      "anatomical_scope": "",
+      "restrictions": [
+        "fatty_acid_not_fruit_acidity"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "rejected",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：脂肪酸，对齐双状态",
+      "reviewed_at": "2026-12-09T02:54:58.782Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_linolenic_104",
+      "concept": "fruit_acidity",
+      "raw_term": "linolenic",
+      "canonical_concept_id": "ontbreed:trait_linolenic_acid_content",
+      "mapping_type": "REJECTED",
+      "taxonomic_scope": "",
+      "anatomical_scope": "",
+      "restrictions": [
+        "fatty_acid_not_fruit_acidity"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "rejected",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：脂肪酸，对齐双状态",
+      "reviewed_at": "2026-12-09T02:54:58.832Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_stearic_105",
+      "concept": "fruit_acidity",
+      "raw_term": "stearic",
+      "canonical_concept_id": "ontbreed:trait_stearic_acid_content",
+      "mapping_type": "REJECTED",
+      "taxonomic_scope": "",
+      "anatomical_scope": "",
+      "restrictions": [
+        "fatty_acid_not_fruit_acidity"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "rejected",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：脂肪酸，对齐双状态",
+      "reviewed_at": "2026-12-09T02:54:58.875Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_fatty_106",
+      "concept": "fruit_acidity",
+      "raw_term": "fatty",
+      "canonical_concept_id": "ontbreed:trait_fatty_acid_content",
+      "mapping_type": "REJECTED",
+      "taxonomic_scope": "",
+      "anatomical_scope": "",
+      "restrictions": [
+        "fatty_acid_not_fruit_acidity"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "rejected",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：脂肪酸，对齐双状态",
+      "reviewed_at": "2026-12-09T02:54:58.924Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_lauric_107",
+      "concept": "fruit_acidity",
+      "raw_term": "lauric",
+      "canonical_concept_id": "ontbreed:trait_lauric_acid_content",
+      "mapping_type": "REJECTED",
+      "taxonomic_scope": "",
+      "anatomical_scope": "",
+      "restrictions": [
+        "fatty_acid_not_fruit_acidity"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "rejected",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：脂肪酸，对齐双状态",
+      "reviewed_at": "2026-12-09T02:54:58.965Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_myristic_108",
+      "concept": "fruit_acidity",
+      "raw_term": "myristic",
+      "canonical_concept_id": "ontbreed:trait_myristic_acid_content",
+      "mapping_type": "REJECTED",
+      "taxonomic_scope": "",
+      "anatomical_scope": "",
+      "restrictions": [
+        "fatty_acid_not_fruit_acidity"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "rejected",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：脂肪酸，对齐双状态",
+      "reviewed_at": "2026-12-09T02:54:59.013Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_arachidic_109",
+      "concept": "fruit_acidity",
+      "raw_term": "arachidic",
+      "canonical_concept_id": "ontbreed:trait_arachidic_acid_content",
+      "mapping_type": "REJECTED",
+      "taxonomic_scope": "",
+      "anatomical_scope": "",
+      "restrictions": [
+        "fatty_acid_not_fruit_acidity"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "rejected",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：脂肪酸，对齐双状态",
+      "reviewed_at": "2026-12-09T02:54:59.057Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_leafacidity_201",
+      "concept": "fruit_acidity",
+      "raw_term": "leaf acidity",
+      "canonical_concept_id": "ontbreed:trait_titratable_acidity",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "leaf",
+      "restrictions": [
+        "tissue_mismatch_fruit_query"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "rejected",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：组织错配（tissue_mismatch），叶片酸度不入果实概念",
+      "reviewed_at": "2026-12-09T02:54:58.582Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_fruitsize_301",
+      "concept": "fruit_size",
+      "raw_term": "fruit length",
+      "canonical_concept_id": "ontbreed:trait_fruit_size",
+      "mapping_type": "EXACT",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：果个代理度量",
+      "reviewed_at": "2026-12-09T02:54:58.031Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_fruitsize_302",
+      "concept": "fruit_size",
+      "raw_term": "fruit width",
+      "canonical_concept_id": "ontbreed:trait_fruit_size",
+      "mapping_type": "EXACT",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：果个代理度量",
+      "reviewed_at": "2026-12-09T02:54:58.075Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_fruitsize_303",
+      "concept": "fruit_size",
+      "raw_term": "fruit size",
+      "canonical_concept_id": "ontbreed:trait_fruit_size",
+      "mapping_type": "EXACT",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：概念本体词",
+      "reviewed_at": "2026-12-09T02:54:58.124Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_fruitsize_304",
+      "concept": "fruit_size",
+      "raw_term": "fruit diameter",
+      "canonical_concept_id": "ontbreed:trait_fruit_size",
+      "mapping_type": "EXACT",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：果个代理度量",
+      "reviewed_at": "2026-12-09T02:54:58.161Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_fruitsize_305",
+      "concept": "fruit_size",
+      "raw_term": "fruit weight",
+      "canonical_concept_id": "ontbreed:trait_fruit_size",
+      "mapping_type": "EXACT",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：果个代理度量",
+      "reviewed_at": "2026-12-09T02:54:58.203Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_firm_401",
+      "concept": "fruit_firmness",
+      "raw_term": "firmness",
+      "canonical_concept_id": "ontbreed:trait_fruit_firmness",
+      "mapping_type": "EXACT",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [
+        "verify_method"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：保留 verify_method 限制",
+      "reviewed_at": "2026-12-09T02:54:58.254Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_firm_402",
+      "concept": "fruit_firmness",
+      "raw_term": "crispness",
+      "canonical_concept_id": "ontbreed:trait_fruit_firmness",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [
+        "sensory_not_instrumental"
+      ],
+      "provenance": "config/mappings.json",
+      "review_status": "rejected",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：感官质构≠仪器硬度（sensory_not_instrumental）",
+      "reviewed_at": "2026-12-09T02:54:58.637Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_color_501",
+      "concept": "fruit_skin_color",
+      "raw_term": "skin color",
+      "canonical_concept_id": "ontbreed:trait_fruit_skin_color",
+      "mapping_type": "EXACT",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：语义成立",
+      "reviewed_at": "2026-12-09T02:54:58.295Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_color_502",
+      "concept": "fruit_skin_color",
+      "raw_term": "red color",
+      "canonical_concept_id": "ontbreed:trait_fruit_skin_color",
+      "mapping_type": "EXACT",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：果皮颜色组成",
+      "reviewed_at": "2026-12-09T02:54:58.333Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_color_503",
+      "concept": "fruit_skin_color",
+      "raw_term": "anthocyanin",
+      "canonical_concept_id": "ontbreed:trait_anthocyanin_content",
+      "mapping_type": "NARROWER",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：着色狭义术语",
+      "reviewed_at": "2026-12-09T02:54:58.396Z"
+    },
+    {
+      "mapping_id": "gdr_qtl_color_504",
+      "concept": "fruit_skin_color",
+      "raw_term": "peel color",
+      "canonical_concept_id": "ontbreed:trait_fruit_skin_color",
+      "mapping_type": "EXACT",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "fruit",
+      "restrictions": [],
+      "provenance": "config/mappings.json",
+      "review_status": "approved",
+      "version": "2.2.1-1",
+      "review_note": "WP0-c：果皮颜色同义",
+      "reviewed_at": "2026-12-09T02:54:58.464Z"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000868",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit, 0-10 % of red color component",
+      "canonical_concept_id": "CO_370:0000868",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=ColorR10_Obser_per"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000872",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit, 10-20 % of red color component",
+      "canonical_concept_id": "CO_370:0000872",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=ColorR20_Obser_per"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000875",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit, 20-30 % of red color component",
+      "canonical_concept_id": "CO_370:0000875",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=ColorR30_Obser_per"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000878",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit, 30-40 % of red color component",
+      "canonical_concept_id": "CO_370:0000878",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=ColorR40_Obser_per"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000881",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit, 40-50 % of red color component",
+      "canonical_concept_id": "CO_370:0000881",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=ColorR50_Obser_per"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000884",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit, 50-60 % of red color component",
+      "canonical_concept_id": "CO_370:0000884",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=ColorR60_Obser_per"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000887",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit, 60-70 % of red color component",
+      "canonical_concept_id": "CO_370:0000887",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=ColorR70_Obser_per"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000890",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit, 70-80 % of red color component",
+      "canonical_concept_id": "CO_370:0000890",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=ColorR80_Obser_per"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000893",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit, 80-90 % of red color component",
+      "canonical_concept_id": "CO_370:0000893",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=ColorR90_Obser_per"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000896",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit, 90-100 % of red color component",
+      "canonical_concept_id": "CO_370:0000896",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=ColorR100_Obser_per"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000899",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit (size class 65-)",
+      "canonical_concept_id": "CO_370:0000899",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Size65M_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000903",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit (size class 65+)",
+      "canonical_concept_id": "CO_370:0000903",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Size65P_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000906",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit (size class 70+)",
+      "canonical_concept_id": "CO_370:0000906",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Size70P_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000909",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit (size class 75+)",
+      "canonical_concept_id": "CO_370:0000909",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Size75P_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000912",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit (size class 80+)",
+      "canonical_concept_id": "CO_370:0000912",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Size80P_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000915",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit (size class 85+)",
+      "canonical_concept_id": "CO_370:0000915",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Size85P_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000918",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit (size class 90+)",
+      "canonical_concept_id": "CO_370:0000918",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Size90P_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000921",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "fruit russeting",
+      "canonical_concept_id": "CO_370:0000921",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Russeting_Obser_score"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000924",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "tree flowering",
+      "canonical_concept_id": "CO_370:0000924",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Blossom_Obser_date"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000928",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "date of full flowering",
+      "canonical_concept_id": "CO_370:0000928",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=FlowerFull_Obser_date"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000931",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "date of flower fading",
+      "canonical_concept_id": "CO_370:0000931",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=FlowerFade_Obser_date"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000934",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "time to fruit maternity",
+      "canonical_concept_id": "CO_370:0000934",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=GDD_WS_N"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000938",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of shrivel",
+      "canonical_concept_id": "CO_370:0000938",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Shrivel_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000941",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of stains",
+      "canonical_concept_id": "CO_370:0000941",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Stains_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000944",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign ofgreasiness",
+      "canonical_concept_id": "CO_370:0000944",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Greasiness_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000947",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of peel tan browning",
+      "canonical_concept_id": "CO_370:0000947",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=PeelTan_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000950",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of bitter pit",
+      "canonical_concept_id": "CO_370:0000950",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=BitterPit_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000953",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of rots",
+      "canonical_concept_id": "CO_370:0000953",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Rots_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000956",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of lenticel rot",
+      "canonical_concept_id": "CO_370:0000956",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Lenticel_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000959",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of frost damage",
+      "canonical_concept_id": "CO_370:0000959",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=FrostDamage_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000962",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of pinpoint scab",
+      "canonical_concept_id": "CO_370:0000962",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=PinScab_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000965",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of mildew",
+      "canonical_concept_id": "CO_370:0000965",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Mildew_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000968",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of mealy decay",
+      "canonical_concept_id": "CO_370:0000968",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=MDecay_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000971",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of flesh browning",
+      "canonical_concept_id": "CO_370:0000971",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Browning_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000974",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of core mould",
+      "canonical_concept_id": "CO_370:0000974",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Mould_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000977",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of apples showing sign of vitrescence",
+      "canonical_concept_id": "CO_370:0000977",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Glass_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000980",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "fruit starch average",
+      "canonical_concept_id": "CO_370:0000980",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Starch_Avr_Measur_const"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000984",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "apple flesh firmness standard",
+      "canonical_concept_id": "CO_370:0000984",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=FirmnessAv_Measu_kg/cm2"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000988",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "apple acidity standard",
+      "canonical_concept_id": "CO_370:0000988",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Acidity_Measu_Ph"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000992",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "date of harvest",
+      "canonical_concept_id": "CO_370:0000992",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=HarvestDate_Obser_date"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000995",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of harvest",
+      "canonical_concept_id": "CO_370:0000995",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=HarvestN_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0000998",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "eating quality",
+      "canonical_concept_id": "CO_370:0000998",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Taste_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0001002",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "fruit starch content",
+      "canonical_concept_id": "CO_370:0001002",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Starch_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0001005",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "fruit flesh firmness",
+      "canonical_concept_id": "CO_370:0001005",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Firmness_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0001008",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "fruit acidity",
+      "canonical_concept_id": "CO_370:0001008",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Acidity_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0001011",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "fruit sugar content",
+      "canonical_concept_id": "CO_370:0001011",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Sugar_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0001015",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "fruit juiciness",
+      "canonical_concept_id": "CO_370:0001015",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Juici_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0001018",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "yield in kg per tree",
+      "canonical_concept_id": "CO_370:0001018",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=TreeYield_Obser_sum"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0001022",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fruit per tree",
+      "canonical_concept_id": "CO_370:0001022",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=FruitSum_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0001025",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fallen fruit per tree",
+      "canonical_concept_id": "CO_370:0001025",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=PreharFruitDrop_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0001028",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "number of fallen fruit per tree in kg",
+      "canonical_concept_id": "CO_370:0001028",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=PreharFruitDrop_Obser_kg"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0001031",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "tree number at harvest",
+      "canonical_concept_id": "CO_370:0001031",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=TreeNHarvest_Obser_photo"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    },
+    {
+      "mapping_id": "co370_CO_370_0001034",
+      "concept": "co370_trait_dictionary",
+      "raw_term": "maximum storage life",
+      "canonical_concept_id": "CO_370:0001034",
+      "mapping_type": "CANDIDATE",
+      "taxonomic_scope": "Malus x domestica",
+      "anatomical_scope": "",
+      "restrictions": [
+        "candidate_not_validated",
+        "no_synonym_forcing",
+        "variable=Durability_Obser_count"
+      ],
+      "provenance": "etl/load_co370.py -> trait_term",
+      "review_status": "pending",
+      "version": "2.3.0-1"
+    }
+  ],
+  "co370_terms": 53
+}

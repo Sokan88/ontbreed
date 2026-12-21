@@ -1,0 +1,36 @@
+{
+  "resource_id": "phenotype_apple_bundle",
+  "version": "phenotype_sources_2026-12-11",
+  "source": {
+    "file_name": "phenotype_bundle",
+    "expected_sha256": "2e53ebaf684861b1b8414c5018fb8b0a997385f04b6415d2375421e5c9822091",
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain_six_publication_files"
+  },
+  "parser": "phenotype_bundle",
+  "tables": [
+    "phenotype",
+    "pedigree"
+  ],
+  "assembly": {
+    "taxon": "mixed: Malus domestica, Prunus avium, Prunus persica"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "phenotype": 41890,
+      "pedigree": 995
+    }
+  },
+  "semantic_status": "phenotypic_observation_and_pedigree_record_not_causal_or_complete",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "Six publication sources; observations/BLUP and stock-list pedigree only; taxa and accession vocabularies remain separate; no cross-dataset comparison; no redistribution."
+}

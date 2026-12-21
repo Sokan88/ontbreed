@@ -1,0 +1,60 @@
+{
+  "schema": "ontbreed.rule_manifest.v1",
+  "generated_at": "2026-12-11T17:30:00+0800",
+  "files": [
+    {
+      "path": "engine/rules.py",
+      "sha256": "40b35f5e35a45d8abbf2928ef4adbb3a65edee53242e87fe405ffad8f69e920a",
+      "bytes": 11070
+    },
+    {
+      "path": "engine/action_registry.py",
+      "sha256": "95a40d2701088da7d6a4a7a0c451345bf63f365ab37afe7b5fad0a646d903726",
+      "bytes": 7300
+    },
+    {
+      "path": "engine/phenotype_actions.py",
+      "sha256": "572475284babb626f5621b77451c959f7ede69007501d6e3937d7714fb889448",
+      "bytes": 9191
+    },
+    {
+      "path": "engine/scope_gate.py",
+      "sha256": "3db699615e3dfb5191bf01bd0e2ced4f779fb7530a7d1bbde6d252d2a0d091eb",
+      "bytes": 17751
+    }
+  ],
+  "rule_methods": [
+    "backcross_applicability",
+    "genetic_evidence",
+    "genotype_availability",
+    "marker_positional_status",
+    "marker_selection_utility",
+    "phenotype_availability",
+    "phenotype_comparability",
+    "population_availability",
+    "user_assertion"
+  ],
+  "action_ids": [
+    "assess_backcross_applicability",
+    "assess_breeding_evidence",
+    "assess_material_suitability",
+    "assess_research_lead",
+    "compare_measurements",
+    "compare_study_materials",
+    "evaluate_marker_utility",
+    "inspect_material_pedigree",
+    "investigate_identity",
+    "locate_candidates",
+    "resolve_study_material",
+    "retrieve_trait_estimates",
+    "retrieve_trait_records",
+    "summarize_trait_distribution"
+  ],
+  "four_states": [
+    "SUPPORTED",
+    "REFUTED",
+    "UNKNOWN",
+    "CONFLICTED"
+  ],
+  "semantic_note": "Missing data is UNKNOWN; a user assertion is never upgraded to verified fact."
+}

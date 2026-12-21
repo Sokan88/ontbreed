@@ -1,0 +1,16 @@
+{
+  "schema": "ontbreed.b5b2.session/1",
+  "enabled": false,
+  "strategy": "public-first",
+  "approved_by": "",
+  "approval_ref": "",
+  "session_id": "",
+  "agent_id": "",
+  "provider_review_ref": "",
+  "isolation_review_ref": "",
+  "dedicated_idle_session_reviewed": false,
+  "public_tool_permissions_reviewed": false,
+  "tool_schema_sha256": "",
+  "allowed_tools": [],
+  "expires_at": ""
+}

@@ -1,0 +1,105 @@
+name: resource-build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/resource-build.yml
+      - data_recipes/**
+      - resource_manager/**
+      - scripts/**
+      - baseline/**
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-rollback:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Python deps (openpyxl)
+        shell: pwsh
+        run: python -m pip install --upgrade openpyxl
+
+      - name: Build and extract the release candidate
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $root = Join-Path $env:RUNNER_TEMP 'r28-resource-build'
+          $pkgDir = Join-Path $root 'pkg'
+          $extract = Join-Path $root 'extract'
+          New-Item -ItemType Directory -Force $pkgDir, $extract | Out-Null
+          Get-ChildItem -Path . -Recurse -Directory -Filter '__pycache__' -ErrorAction SilentlyContinue |
+            Remove-Item -Recurse -Force
+          npm pack --pack-destination $pkgDir | Out-Null
+          $tgz = Get-ChildItem (Join-Path $pkgDir '*.tgz') | Select-Object -First 1
+          tar -xzf $tgz.FullName -C $extract
+          "PACKAGE_ROOT=$(Join-Path $extract 'package')" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "HOST_RESULT=$root" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "PACKAGE_SHA256=$((Get-FileHash $tgz.FullName -Algorithm SHA256).Hash)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Install v1, install v2, roll back to v1
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $jats = Join-Path $env:HOST_RESULT 'jats'
+          $db = Join-Path $env:HOST_RESULT 'databases/ontbreed.sqlite'
+          New-Item -ItemType Directory -Force $jats, (Split-Path $db) | Out-Null
+          $jatsUrl = 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10059968/fullTextXML'
+          $ok = $false
+          for ($i=1; $i -le 4; $i++) {
+            try { Invoke-WebRequest -UseBasicParsing -Uri $jatsUrl -OutFile (Join-Path $jats 'PMC10059968.xml') -TimeoutSec 40; if ((Get-Item (Join-Path $jats 'PMC10059968.xml')).Length -gt 1000) { $ok = $true; break } }
+            catch { Write-Output "Europe PMC attempt $i failed: $($_.Exception.Message)"; Start-Sleep -Seconds (5*$i) }
+          }
+          if (-not $ok) { Write-Output 'BLOCKED_NETWORK: Europe PMC fullTextXML unavailable after retries'; throw 'BLOCKED_NETWORK (Europe PMC 503/network) - not faking a pass' }
+          python "$env:PACKAGE_ROOT/scripts/ci_oa_resource_install.py" --root $env:PACKAGE_ROOT --jats $jats --db $db --version cleanhost-v1 --out (Join-Path $env:HOST_RESULT 'v1.json')
+          if ($LASTEXITCODE -ne 0) { throw 'v1 install failed' }
+          python "$env:PACKAGE_ROOT/scripts/ci_oa_resource_install.py" --root $env:PACKAGE_ROOT --jats $jats --db $db --version cleanhost-v2 --out (Join-Path $env:HOST_RESULT 'v2.json')
+          if ($LASTEXITCODE -ne 0) { throw 'v2 install failed' }
+          python -m resource_manager rollback --db $db --resource literature_fulltext_cleanhost --target-version cleanhost-v1 |
+            Out-File (Join-Path $env:HOST_RESULT 'rollback.json') -Encoding utf8
+          if ($LASTEXITCODE -ne 0) { throw 'rollback failed' }
+          python -m resource_manager status --db $db | Out-File (Join-Path $env:HOST_RESULT 'status.json') -Encoding utf8
+          if ($LASTEXITCODE -ne 0) { throw 'status failed' }
+          python -c "import json,sys; s=json.load(open(sys.argv[1],encoding='utf-8-sig')); assert s['status']=='OK'; r=[x for x in s['resources'] if x['resource_id']=='literature_fulltext_cleanhost']; assert len(r)==1, r; assert r[0]['version']=='cleanhost-v1', r[0]['version']; assert r[0]['counts']['literature_fulltext']==1; print('rollback target complete',r[0]['version'])" (Join-Path $env:HOST_RESULT 'status.json')
+          if ($LASTEXITCODE -ne 0) { throw 'rollback assertions failed' }
+
+      - name: Tamper and duplicate guards
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $db = Join-Path $env:HOST_RESULT 'databases/ontbreed.sqlite'
+          $jats = Join-Path $env:HOST_RESULT 'tampered'
+          New-Item -ItemType Directory -Force $jats | Out-Null
+          Copy-Item (Join-Path $env:HOST_RESULT 'jats/PMC10059968.xml') (Join-Path $jats 'PMC10059968.xml')
+          Add-Content -Path (Join-Path $jats 'PMC10059968.xml') -Value '<!-- tampered for guard test -->' -Encoding utf8
+          $recipe = Join-Path $env:HOST_RESULT 'literature_cleanhost_recipe.json'
+          $license = Join-Path $env:HOST_RESULT 'literature_cleanhost_license.json'
+          python -c "import json,sys; p=sys.argv[1]; d=json.load(open(p,encoding='utf-8')); d['version']='cleanhost-v3-tamper'; json.dump(d,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=2)" $recipe
+          if ($LASTEXITCODE -ne 0) { throw 'could not prepare tamper recipe' }
+          python -m resource_manager install --recipe $recipe --source $jats --db $db --license-record $license |
+            Out-File (Join-Path $env:HOST_RESULT 'tamper.stdout.json') -Encoding utf8
+          $rc = $LASTEXITCODE
+          if ($rc -eq 0) { throw 'tampered source was accepted' }
+          Write-Output "tamper guard rejected with rc=$rc"
+          python "$env:PACKAGE_ROOT/scripts/installation_selfcheck.py" --env $env:PACKAGE_ROOT --db $db --outdir (Join-Path $env:HOST_RESULT 'selfcheck') | Out-File (Join-Path $env:HOST_RESULT 'selfcheck.stdout.txt') -Encoding utf8
+          if ($LASTEXITCODE -ne 0) { throw 'self-check after rollback failed' }
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resource-build-result
+          path: |
+            ${{ runner.temp }}/r28-resource-build/**/*.json
+            !${{ runner.temp }}/r28-resource-build/extract/**
+            !${{ runner.temp }}/r28-resource-build/pkg/**

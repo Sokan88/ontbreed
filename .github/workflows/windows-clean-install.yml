@@ -1,0 +1,106 @@
+name: windows-clean-install
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/windows-clean-install.yml
+      - baseline/**
+      - scripts/**
+      - release_audit/**
+
+permissions:
+  contents: read
+
+jobs:
+  clean-install:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Python deps (openpyxl)
+        shell: pwsh
+        run: python -m pip install --upgrade openpyxl
+
+      - name: Build and extract the release candidate
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $root = Join-Path $env:RUNNER_TEMP 'r28-clean-install'
+          $pkgDir = Join-Path $root 'pkg'
+          $extract = Join-Path $root 'extract'
+          New-Item -ItemType Directory -Force $pkgDir, $extract | Out-Null
+          Get-ChildItem -Path . -Recurse -Directory -Filter '__pycache__' -ErrorAction SilentlyContinue |
+            Remove-Item -Recurse -Force
+          npm pack --pack-destination $pkgDir | Out-Null
+          $tgz = Get-ChildItem (Join-Path $pkgDir '*.tgz') | Select-Object -First 1
+          if (-not $tgz) { throw 'npm pack produced no tarball' }
+          tar -xzf $tgz.FullName -C $extract
+          $package = Join-Path $extract 'package'
+          if (-not (Test-Path (Join-Path $package 'package.json'))) { throw 'package extraction incomplete' }
+          $hash = (Get-FileHash $tgz.FullName -Algorithm SHA256).Hash
+          "PACKAGE_ROOT=$package" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "PACKAGE_TGZ=$($tgz.FullName)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "PACKAGE_SHA256=$hash" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "HOST_RESULT=$root" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Clean-install structure check (no data)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Push-Location $env:PACKAGE_ROOT
+          $p = Start-Process -FilePath python -ArgumentList @('scripts/clean_install_check.py') -Wait -PassThru -NoNewWindow
+          Pop-Location
+          Write-Output "clean_check_exit=$($p.ExitCode)"
+          if ($p.ExitCode -notin @(0, 2)) { throw "clean_install_check failed with $($p.ExitCode)" }
+
+      - name: Installation self-check (no data)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python "$env:PACKAGE_ROOT/scripts/installation_selfcheck.py" --env $env:PACKAGE_ROOT --outdir (Join-Path $env:HOST_RESULT 'selfcheck-no-data')
+          if ($LASTEXITCODE -ne 0) { throw "installation self-check failed" }
+
+      - name: Install one real OA JATS resource
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $jats = Join-Path $env:HOST_RESULT 'jats'
+          $dbDir = Join-Path $env:HOST_RESULT 'databases'
+          New-Item -ItemType Directory -Force $jats, $dbDir | Out-Null
+          $jatsUrl = 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10059968/fullTextXML'
+          $ok = $false
+          for ($i=1; $i -le 4; $i++) {
+            try { Invoke-WebRequest -UseBasicParsing -Uri $jatsUrl -OutFile (Join-Path $jats 'PMC10059968.xml') -TimeoutSec 40; if ((Get-Item (Join-Path $jats 'PMC10059968.xml')).Length -gt 1000) { $ok = $true; break } }
+            catch { Write-Output "Europe PMC attempt $i failed: $($_.Exception.Message)"; Start-Sleep -Seconds (5*$i) }
+          }
+          if (-not $ok) { throw 'BLOCKED_NETWORK: Europe PMC fullTextXML unavailable after retries' }
+          if ((Get-Item (Join-Path $jats 'PMC10059968.xml')).Length -lt 1000) { throw 'JATS download too small' }
+          python "$env:PACKAGE_ROOT/scripts/ci_oa_resource_install.py" --root $env:PACKAGE_ROOT --jats $jats --db (Join-Path $dbDir 'ontbreed.sqlite') --out (Join-Path $env:HOST_RESULT 'resource-install.json')
+          if ($LASTEXITCODE -ne 0) { throw 'OA resource install failed' }
+          python "$env:PACKAGE_ROOT/scripts/installation_selfcheck.py" --env $env:PACKAGE_ROOT --db (Join-Path $dbDir 'ontbreed.sqlite') --outdir (Join-Path $env:HOST_RESULT 'selfcheck-with-data')
+          if ($LASTEXITCODE -ne 0) { throw 'self-check with data failed' }
+
+      - name: Software parity against the embedded baseline
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python "$env:PACKAGE_ROOT/scripts/parity_compare.py" --env-b $env:PACKAGE_ROOT --baseline "$env:PACKAGE_ROOT/baseline" --out (Join-Path $env:HOST_RESULT 'parity-software.json')
+          if ($LASTEXITCODE -ne 0) { throw 'software parity failed' }
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-clean-install-result
+          path: |
+            ${{ runner.temp }}/r28-clean-install/**/*.json
+            !${{ runner.temp }}/r28-clean-install/extract/**
+            !${{ runner.temp }}/r28-clean-install/pkg/**

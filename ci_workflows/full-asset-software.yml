@@ -1,0 +1,28 @@
+name: full-asset-software
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  full-asset-software:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install -r requirements.txt
+      - run: python -B -m unittest discover -s tests -p test_full_asset.py -v
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+      - run: node --test tests/test_full_asset_host.mjs
+      - run: node --check index.js
+      - run: node --check client.js

@@ -1,0 +1,1374 @@
+{
+ "schema": "rc29-feature-dependencies-v1",
+ "source": "release_audit/feature_inventory.json (derived, not hand-written)",
+ "feature_count": 151,
+ "features": [
+  {
+   "feature": "route:/network_ui",
+   "kind": "http_route",
+   "data_dependencies": [
+    "runtime_data_loader"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "ENDPOINT_TESTED"
+  },
+  {
+   "feature": "route:/breeding_ui",
+   "kind": "http_route",
+   "data_dependencies": [
+    "runtime_data_loader"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "ENDPOINT_TESTED"
+  },
+  {
+   "feature": "route:/",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/health",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "ENDPOINT_TESTED"
+  },
+  {
+   "feature": "route:/meta",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/graph",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/hierarchy",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/subgraph",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/node",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/search",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/term",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/coverage",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/rules",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/procedures",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/evidence",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/datasets",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/assets",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/papers",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/q",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/resolve",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/entity",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/entity_graph",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/associations",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/traits",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/region_candidates",
+   "kind": "http_route",
+   "data_dependencies": [
+    "gddh13_gene",
+    "gdr_marker",
+    "gdr_qtl"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/paths",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/gene_network",
+   "kind": "http_route",
+   "data_dependencies": [
+    "gddh13_gene",
+    "gene_domain",
+    "gene_kegg",
+    "gdr_marker",
+    "gdr_qtl",
+    "literature_doc"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/trait_overview",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/mappings",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/annotations",
+   "kind": "http_route",
+   "data_dependencies": [
+    "gene_domain",
+    "gene_kegg",
+    "ipr_go"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/pathways",
+   "kind": "http_route",
+   "data_dependencies": [
+    "kegg_pathway",
+    "gene_kegg"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/literature",
+   "kind": "http_route",
+   "data_dependencies": [
+    "literature_doc"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/orthologs",
+   "kind": "http_route",
+   "data_dependencies": [
+    "ortholog",
+    "ensembl_bridge"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/relations",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/graph_overview",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/ppi",
+   "kind": "http_route",
+   "data_dependencies": [
+    "protein_interaction"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/phenotype",
+   "kind": "http_route",
+   "data_dependencies": [
+    "phenotype"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/research_subgraph",
+   "kind": "http_route",
+   "data_dependencies": [
+    "phenotype",
+    "gdr_marker",
+    "gdr_qtl",
+    "gddh13_gene",
+    "trait_term"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "ENDPOINT_TESTED"
+  },
+  {
+   "feature": "route:/phenotype_actions",
+   "kind": "http_route",
+   "data_dependencies": [
+    "phenotype"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "ENDPOINT_TESTED"
+  },
+  {
+   "feature": "route:/pedigree",
+   "kind": "http_route",
+   "data_dependencies": [
+    "pedigree"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/genotype",
+   "kind": "http_route",
+   "data_dependencies": [
+    "genotype_call",
+    "genotype_marker",
+    "genotype_source"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/assoc_scan",
+   "kind": "http_route",
+   "data_dependencies": [
+    "genotype_call",
+    "phenotype"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/enrich",
+   "kind": "http_route",
+   "data_dependencies": [
+    "gene_kegg",
+    "ipr_go"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/expression",
+   "kind": "http_route",
+   "data_dependencies": [
+    "expression"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/workspace",
+   "kind": "http_route",
+   "data_dependencies": [
+    "expression",
+    "gene_kegg",
+    "ipr_go"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/fulltext_search",
+   "kind": "http_route",
+   "data_dependencies": [
+    "literature_fulltext"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/claims",
+   "kind": "http_route",
+   "data_dependencies": [
+    "literature_fulltext"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "route:/trait_terms",
+   "kind": "http_route",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_find_germplasm",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gdr_germplasm"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_get_accession",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "genesys_malus"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_find_gene",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gddh13_gene",
+    "gddh13_mrna"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_find_marker",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gdr_marker"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_find_qtl",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gdr_qtl"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_get_sequence",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gddh13_mrna"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_aggregate_records",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gdr_germplasm",
+    "gdr_qtl",
+    "gdr_marker"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_related_records",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gdr_marker",
+    "gdr_qtl"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_inspect_mapping",
+   "kind": "agent_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_resolve",
+   "kind": "agent_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_entity",
+   "kind": "agent_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_relations",
+   "kind": "agent_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_entity_graph",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gddh13_gene",
+    "gdr_marker",
+    "gdr_qtl"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_region_candidates",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gddh13_gene",
+    "gdr_marker",
+    "gdr_qtl"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_paths",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gddh13_gene",
+    "gdr_qtl"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_fulltext_search",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "literature_fulltext"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_claims",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "literature_fulltext"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_annotations",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gene_domain",
+    "gene_kegg",
+    "ipr_go"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_pathways",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "kegg_pathway",
+    "gene_kegg"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_literature",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "literature_doc"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_gene_network",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gddh13_gene",
+    "gdr_qtl",
+    "gdr_marker"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_genotype",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "genotype_call"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_assoc_scan",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "genotype_call",
+    "phenotype"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_enrich",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "gene_kegg",
+    "ipr_go"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_expression",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "expression"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "tool:ont_workspace",
+   "kind": "agent_tool",
+   "data_dependencies": [
+    "expression"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_stats",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_task",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_check_answer",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_search_papers",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_read_paper",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_search",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_get",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_neighbors",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_path",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_plan",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_advise",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_gate",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_coverage",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_trait_map",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_compare",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_assess_comparability",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_ground",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_route_eligible",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_execute_procedure",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_breed_plan",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_context",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_evidence",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "mcp_tool:ont_validate",
+   "kind": "mcp_tool",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "action:assess_backcross_applicability",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "phenotype",
+    "gdr_germplasm",
+    "gdr_marker",
+    "gdr_qtl"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "action:assess_material_suitability",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "phenotype",
+    "gdr_germplasm"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "action:retrieve_trait_records",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "phenotype"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "action:compare_measurements",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "phenotype"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "action:locate_candidates",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "gddh13_gene",
+    "gdr_marker"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "action:evaluate_marker_utility",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "gdr_marker",
+    "genotype_call"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "action:investigate_identity",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "gdr_germplasm",
+    "genesys_malus"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "action:assess_research_lead",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "pack_publish"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "action:retrieve_trait_estimates",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "phenotype"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "LOCAL_DB_TESTED"
+  },
+  {
+   "feature": "action:resolve_study_material",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "phenotype"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "LOCAL_DB_TESTED"
+  },
+  {
+   "feature": "action:summarize_trait_distribution",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "phenotype"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "LOCAL_DB_TESTED"
+  },
+  {
+   "feature": "action:compare_study_materials",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "phenotype"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "LOCAL_DB_TESTED"
+  },
+  {
+   "feature": "action:inspect_material_pedigree",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "pedigree"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "LOCAL_DB_TESTED"
+  },
+  {
+   "feature": "action:assess_breeding_evidence",
+   "kind": "scientific_action",
+   "data_dependencies": [
+    "phenotype",
+    "pedigree",
+    "gdr_qtl",
+    "gdr_marker"
+   ],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "LOCAL_DB_TESTED"
+  },
+  {
+   "feature": "page:research",
+   "kind": "frontend_page",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "page:data",
+   "kind": "frontend_page",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "page:workspace",
+   "kind": "frontend_page",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "page:graph",
+   "kind": "frontend_page",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "page:scigraph",
+   "kind": "frontend_page",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "IMPLEMENTED",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "procedure:proc__hybridization",
+   "kind": "breeding_procedure",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "FROZEN_96_EVAL"
+  },
+  {
+   "feature": "procedure:proc__hybridization-backcross",
+   "kind": "breeding_procedure",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "FROZEN_96_EVAL"
+  },
+  {
+   "feature": "procedure:proc__seedling-selection",
+   "kind": "breeding_procedure",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "FROZEN_96_EVAL"
+  },
+  {
+   "feature": "rule:rules",
+   "kind": "breeding_rule",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "breeding_method:method:bud-sport-selection",
+   "kind": "breeding_method",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "breeding_method:method:hplc-sugar",
+   "kind": "breeding_method",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "breeding_method:method:hybridization",
+   "kind": "breeding_method",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "breeding_method:method:hybridization-backcross",
+   "kind": "breeding_method",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "breeding_method:method:ph-meter",
+   "kind": "breeding_method",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "breeding_method:method:refractometry-ssc",
+   "kind": "breeding_method",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "breeding_method:method:selection",
+   "kind": "breeding_method",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "breeding_method:method:titration-ta",
+   "kind": "breeding_method",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "breeding_method:technique:embryo-rescue",
+   "kind": "breeding_method",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "breeding_method:technique:genomic-selection",
+   "kind": "breeding_method",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "breeding_method:technique:grafting-propagation",
+   "kind": "breeding_method",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "breeding_method:technique:mas",
+   "kind": "breeding_method",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "PACK_PRESENT",
+   "acceptance": "NOT_TESTED"
+  },
+  {
+   "feature": "research_path:acid",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:firm",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:sugar",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:color",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:nutrition",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:aroma",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:pear",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:scab",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:fire",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:cold",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:dormancy",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:root",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:crack",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:fertility",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:seedless",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:size",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:chandler",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:peachdata",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  },
+  {
+   "feature": "research_path:mab",
+   "kind": "research_path",
+   "data_dependencies": [],
+   "unresolved_dependencies": [],
+   "availability": "LOADED_IN_RUNTIME_GRAPH",
+   "acceptance": "REGISTRY_VERIFIED"
+  }
+ ]
+}

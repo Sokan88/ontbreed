@@ -1,0 +1,54 @@
+{
+  "resource_id": "arabidopsis_string_ppi_bundle",
+  "version": "STRING v12.5 cache + GDDH13/Ensembl ortholog bridge",
+  "source": {
+    "file_name": "ppi_bundle",
+    "expected_sha256": "52efbe515714d30b46569bab642d594b49c0c1aa61d6c6ccd8fbfd35f80cb2c6",
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain_STRING_cache_and_ortholog_sources",
+    "files": [
+      {
+        "file_name": "ensembl_mdgolden_genes.tsv",
+        "bytes": 1636062,
+        "sha256": "a5abd56684f175c3017bd419dbaa08b7c74d25e1503f9b1386fecfc2a443a29e"
+      },
+      {
+        "file_name": "ensembl_mdgolden_homologs.tsv",
+        "bytes": 5825707,
+        "sha256": "e54af85bd92ba2d6541fc97bc9095628f33963158ada2c4b3191ee5f3ae3d263"
+      },
+      {
+        "file_name": "GDDH13_v1.1_gene_models_20170612.gff3.gz",
+        "bytes": 8449969,
+        "sha256": "d1b77a4e6290d4c1185ac2d0dbec1c9a09efa03ba1eddb5cc0d15512e402044a"
+      }
+    ],
+    "cache_file_count": 14
+  },
+  "parser": "ppi_bundle",
+  "tables": [
+    "protein_interaction"
+  ],
+  "assembly": {
+    "taxon": "Malus domestica",
+    "source_taxon": "Arabidopsis thaliana",
+    "genome": "GDDH13 v1.1"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "protein_interaction": 1368
+    }
+  },
+  "semantic_status": "interaction_transferred_by_orthology_not_apple_experimental_evidence",
+  "status": "RECIPE_READY_LOCAL_ONLY_PARTIAL",
+  "notes": "Reproduces only the 1,368 v12.5 transferred rows present in the local STRING cache. The production table has 246,495 rows, mostly 245,127 direct STRING v12.0 Malus rows whose source/cache is absent. This is a partial subset, not a full protein_interaction reproduction."
+}

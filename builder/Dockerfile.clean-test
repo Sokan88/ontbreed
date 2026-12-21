@@ -1,0 +1,12 @@
+# I1 隔离容器（不含开发者数据）
+FROM python:3.12-slim
+
+RUN useradd -m builder
+WORKDIR /home/builder/app
+COPY . /home/builder/app
+RUN chown -R builder:builder /home/builder/app
+USER builder
+
+# 禁止任何开发者路径挂载；只读用户自备数据卷 ./input
+ENV ONTBREED_BUILD_ROOT=/home/builder/app
+CMD ["python", "build_data.py", "bootstrap"]

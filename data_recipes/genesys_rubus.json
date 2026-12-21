@@ -1,0 +1,35 @@
+{
+  "resource_id": "genesys_rubus",
+  "version": "Genesys_passport_2024-06-21",
+  "source": {
+    "file_name": "genesys_passport_genus_rubus.tsv",
+    "expected_sha256": "536f273fea9034150c8996d71922751deab427fa55cf7851e0d50b69fcd2ac8a",
+    "bytes": 1086356,
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain"
+  },
+  "parser": "genesys_passport_tsv",
+  "tables": [
+    "genesys_rubus"
+  ],
+  "assembly": {
+    "taxon": "Rubus"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "genesys_rubus": 3408
+    }
+  },
+  "semantic_status": "accession_passport_not_phenotype",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "No redistribution. User must supply the exact source file and a typed local-research permission record."
+}

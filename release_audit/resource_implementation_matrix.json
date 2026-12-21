@@ -1,0 +1,241 @@
+{
+ "schema": "rc29-resource-implementation-matrix-v1",
+ "source": "live rm_table in 29-resource store e5025ed3 (derived)",
+ "table_count": 39,
+ "tables": [
+  {
+   "table": "apple_qtl",
+   "rows": 9035,
+   "owner_resource": "gdr_qtl_apple",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "ensembl_bridge",
+   "rows": 23538,
+   "owner_resource": "gddh13_ensembl_ortholog_bundle",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "expression",
+   "rows": 1022781,
+   "owner_resource": "expression_apple",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gddh13_cds",
+   "rows": 45116,
+   "owner_resource": "gddh13_cds",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gddh13_gene",
+   "rows": 52741,
+   "owner_resource": "gddh13_annotation",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gddh13_genome_sequence",
+   "rows": 18,
+   "owner_resource": "gddh13_genome_sequence",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gddh13_mrna",
+   "rows": 45116,
+   "owner_resource": "gddh13_annotation",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gddh13_protein",
+   "rows": 45116,
+   "owner_resource": "gddh13_protein",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gdr_germplasm",
+   "rows": 45974,
+   "owner_resource": "gdr_germplasm",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gdr_marker",
+   "rows": 277626,
+   "owner_resource": "gddh13_marker",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gdr_qtl_catalog",
+   "rows": 32393,
+   "owner_resource": "gdr_qtl_catalog",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gene_annot",
+   "rows": 33928,
+   "owner_resource": "gddh13_swissprot_annot",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gene_annot_transferred",
+   "rows": 103287,
+   "owner_resource": "gddh13_ensembl_ortholog_bundle",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gene_domain",
+   "rows": 213479,
+   "owner_resource": "gddh13_interpro",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gene_exon",
+   "rows": 234986,
+   "owner_resource": "gddh13_annotation",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "gene_kegg",
+   "rows": 49557,
+   "owner_resource": "gddh13_kegg",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genesys_apple",
+   "rows": 28760,
+   "owner_resource": "genesys_apple",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genesys_citrus",
+   "rows": 3789,
+   "owner_resource": "genesys_citrus",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genesys_fragaria",
+   "rows": 5011,
+   "owner_resource": "genesys_fragaria",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genesys_fruit_trees",
+   "rows": 9328,
+   "owner_resource": "genesys_fruit_trees",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genesys_malus",
+   "rows": 45086,
+   "owner_resource": "genesys_malus",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genesys_musa",
+   "rows": 3837,
+   "owner_resource": "genesys_musa",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genesys_prunus",
+   "rows": 31404,
+   "owner_resource": "genesys_prunus",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genesys_pyrus",
+   "rows": 19544,
+   "owner_resource": "genesys_pyrus",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genesys_rubus",
+   "rows": 3408,
+   "owner_resource": "genesys_rubus",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genesys_vitis",
+   "rows": 56420,
+   "owner_resource": "genesys_vitis",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genotype_call",
+   "rows": 12249048,
+   "owner_resource": "gdr_publication_genotype_bundle",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genotype_marker",
+   "rows": 28780,
+   "owner_resource": "gdr_publication_genotype_bundle",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "genotype_source",
+   "rows": 6,
+   "owner_resource": "gdr_publication_genotype_bundle",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "ipr_go",
+   "rows": 8370,
+   "owner_resource": "gddh13_interpro",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "kegg_pathway",
+   "rows": 410,
+   "owner_resource": "gddh13_kegg",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "literature_doc",
+   "rows": 424,
+   "owner_resource": "europepmc_abstract_all",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "literature_fulltext",
+   "rows": 168,
+   "owner_resource": "literature_fulltext",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "ortholog",
+   "rows": 34435,
+   "owner_resource": "gddh13_ensembl_ortholog_bundle",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "pedigree",
+   "rows": 995,
+   "owner_resource": "phenotype_apple_bundle",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "phenotype",
+   "rows": 41890,
+   "owner_resource": "phenotype_apple_bundle",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "protein_interaction",
+   "rows": 1368,
+   "owner_resource": "arabidopsis_string_ppi_bundle",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "trait_term",
+   "rows": 53,
+   "owner_resource": "cropontology_co370",
+   "implementation_state": "FULL"
+  },
+  {
+   "table": "transcript_structure",
+   "rows": 52741,
+   "owner_resource": "gddh13_annotation",
+   "implementation_state": "FULL"
+  }
+ ]
+}

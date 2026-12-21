@@ -1,0 +1,92 @@
+{
+  "resource_id": "gdr_publication_genotype_bundle",
+  "version": "GDR publication_datasets 2026-6b-rights-2c01a0e1d2d3",
+  "source": {
+    "file_name": "genotype_bundle",
+    "expected_sha256": "2c01a0e1d2d3d980f16ed0e70bf67bd2a25d159e7d039026837231b50bd41ed3",
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain_GDR_publication_datasets",
+    "files": [
+      {
+        "file_name": "Howard_2021_Horticulture_Research.xlsx",
+        "bytes": 18724308,
+        "sha256": "c29b94629c1727cc140153df11d59e19cc8f3533dd89e75d331c6db4d3a6b2e4"
+      },
+      {
+        "file_name": "Phenotypic_and_Genotypic_data_Stijn_Vanderzande.xlsx",
+        "bytes": 1937978,
+        "sha256": "0f651bdc48c61e047e7b1e3ada2fdeccabc4aa085c31d9297877d41a99b2137d"
+      },
+      {
+        "file_name": "Crump_frontiers_supplementary_phen_gen_data_v2.xlsx",
+        "bytes": 7069477,
+        "sha256": "55b5ab0976eac9e900a630d530730bdfa741750029acaaafaf2ad5985f3a4229"
+      },
+      {
+        "file_name": "mcl_template_genotype NIAB apple pop.xlsx",
+        "bytes": 11177554,
+        "sha256": "f13502fe8ea1a517d7d40996255300f9f84553a9c985432b4c0f049e0fc5d4fe"
+      },
+      {
+        "file_name": "tfGDR1048_FQ.xlsx",
+        "bytes": 9098615,
+        "sha256": "e70d5c4570d1a90b0530cf51c2c4a8a314ad6e290049687896f9bd3b6fbb7e34"
+      }
+    ]
+  },
+  "parser": "genotype_bundle",
+  "tables": [
+    "genotype_source",
+    "genotype_marker",
+    "genotype_call"
+  ],
+  "assembly": {
+    "taxon": "Malus domestica / Prunus avium / Prunus persica",
+    "genome": "multiple publication datasets"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "genotype_source": 6,
+      "genotype_marker": 28780,
+      "genotype_call": 12249048
+    }
+  },
+  "semantic_status": "observed_genotype_call_not_breeding_conclusion; marker_positions_null",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "No GDR marker coordinate bridge supplied: all positions NULL; counts exact; dosage not comparable across datasets without allele orientation alignment.",
+  "rc29_6b_scope": {
+    "kind": "file_bundle",
+    "original_source_sha256": "2c01a0e1d2d3d980f16ed0e70bf67bd2a25d159e7d039026837231b50bd41ed3",
+    "files": [
+      {
+        "file": "Crump_frontiers_supplementary_phen_gen_data_v2.xlsx",
+        "sha256": "55b5ab0976eac9e900a630d530730bdfa741750029acaaafaf2ad5985f3a4229"
+      },
+      {
+        "file": "Howard_2021_Horticulture_Research.xlsx",
+        "sha256": "c29b94629c1727cc140153df11d59e19cc8f3533dd89e75d331c6db4d3a6b2e4"
+      },
+      {
+        "file": "mcl_template_genotype NIAB apple pop.xlsx",
+        "sha256": "f13502fe8ea1a517d7d40996255300f9f84553a9c985432b4c0f049e0fc5d4fe"
+      },
+      {
+        "file": "Phenotypic_and_Genotypic_data_Stijn_Vanderzande.xlsx",
+        "sha256": "0f651bdc48c61e047e7b1e3ada2fdeccabc4aa085c31d9297877d41a99b2137d"
+      },
+      {
+        "file": "tfGDR1048_FQ.xlsx",
+        "sha256": "e70d5c4570d1a90b0530cf51c2c4a8a314ad6e290049687896f9bd3b6fbb7e34"
+      }
+    ]
+  }
+}

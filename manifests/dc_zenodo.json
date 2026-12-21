@@ -1,0 +1,32 @@
+{
+  "schema": "ontbreed.dc.zenodo/1",
+  "doi": "10.5281/zenodo.14191209",
+  "record_id": 14191209,
+  "pack_version": "refpop-zenodo-14191209-v1",
+  "resource_id": "dc_refpop_zenodo_14191209",
+  "files": {
+    "Pheno_raw.xlsx": {
+      "md5": "2f50915721af43e06d4591c3a23b7b6c",
+      "sha256": "d68b57734c23b5391460cc72847b96296f6823f0aa56d5ecf9351dd5ec96e4f7",
+      "bytes": 2359147
+    },
+    "Weather_raw.xlsx": {
+      "md5": "4e8405de14ffbaef744716afb92fd1a3",
+      "sha256": "a39484b6dfc1d48ca0227efecbcf666793a06086694f7acfbd4c5d98ad43c427",
+      "bytes": 6626118
+    },
+    "Soil_raw.xlsx": {
+      "md5": "a50d84f52145013dd19f497002cdbd6d",
+      "sha256": "44fe390b57389a0910bcb29611d85752ff95997c451bd1fe9202e883acc3fdb3",
+      "bytes": 8263
+    }
+  },
+  "bundle_sha256": "82a1cb36e2b03b9d002e82c85040c5324da46ecbc1527ed1d52c96f483ffa2cd",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "rights_evidence": "https://datasetcatalog.nlm.nih.gov/dataset?q=0002190402",
+  "paper": "https://doi.org/10.1093/hr/uhae319",
+  "attribution": "Phenotypic, weather, soil, and imputed genomic data for the apple REFPOP (2024), Jung et al., Zenodo record 14191209; full contributor attribution at https://doi.org/10.5281/zenodo.14191209",
+  "verification": "HISTORICAL_LOCAL_LEDGER_MATCH; NLM_CATALOG_LICENSE_CORROBORATED; LIVE_ZENODO_API_NOT_VERIFIED",
+  "scope": "three unmodified publisher workbooks only; no genotype file included"
+}

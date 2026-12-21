@@ -1,0 +1,45 @@
+{
+  "resource_id": "gdr_germplasm",
+  "version": "GDR_germplasm_2024-06-21-6b-rights-63bdd1b7d758",
+  "source": {
+    "file_name": "gdr_germplasm_malus_x_domestica.tsv",
+    "expected_sha256": "63bdd1b7d758c540b09c5fd0ad6554d3e777083d35ef59bbccde101b6828a306",
+    "bytes": 13711672,
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain"
+  },
+  "parser": "gdr_germplasm_tsv",
+  "tables": [
+    "gdr_germplasm"
+  ],
+  "assembly": {
+    "taxon": "Malus x domestica"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "gdr_germplasm": 45974
+    }
+  },
+  "semantic_status": "accession_passport_not_phenotype",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "No redistribution. User must supply the exact source file and a typed local-research permission record.",
+  "rc29_6b_scope": {
+    "kind": "file_bundle",
+    "original_source_sha256": "63bdd1b7d758c540b09c5fd0ad6554d3e777083d35ef59bbccde101b6828a306",
+    "files": [
+      {
+        "file": "gdr_germplasm_malus_x_domestica.tsv",
+        "sha256": "63bdd1b7d758c540b09c5fd0ad6554d3e777083d35ef59bbccde101b6828a306"
+      }
+    ]
+  }
+}

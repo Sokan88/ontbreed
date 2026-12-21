@@ -1,0 +1,409 @@
+{
+  "scope": "reference graph integrity and review-depth accounting; not full independent scientific audit",
+  "objects": 205,
+  "links": 289,
+  "routes": 19,
+  "sources": 38,
+  "kind_counts": {
+    "workflow": 195,
+    "study": 83,
+    "database": 10,
+    "reference": 1
+  },
+  "inherited_source_edges": 65,
+  "new_study_edges": 29,
+  "shared_nodes": [
+    {
+      "id": "goal:品质",
+      "label": "品质育种",
+      "routes": [
+        "acid",
+        "firm",
+        "sugar",
+        "color",
+        "nutrition",
+        "aroma",
+        "pear",
+        "crack",
+        "size",
+        "peachdata"
+      ]
+    },
+    {
+      "id": "trait:果实酸度",
+      "label": "果实酸度",
+      "routes": [
+        "acid",
+        "nutrition",
+        "peachdata",
+        "mab"
+      ]
+    },
+    {
+      "id": "trait:果实硬度",
+      "label": "果实硬度",
+      "routes": [
+        "firm",
+        "mab"
+      ]
+    },
+    {
+      "id": "goal:抗病",
+      "label": "抗病育种",
+      "routes": [
+        "scab",
+        "fire"
+      ]
+    },
+    {
+      "id": "trait:黑星病抗性",
+      "label": "黑星病抗性",
+      "routes": [
+        "scab",
+        "mab"
+      ]
+    },
+    {
+      "id": "goal:繁殖",
+      "label": "繁殖育种",
+      "routes": [
+        "fertility",
+        "seedless",
+        "chandler"
+      ]
+    }
+  ],
+  "authority_approved": 0,
+  "production_status": "NOT_TESTED",
+  "route_coverage": [
+    {
+      "id": "acid",
+      "title": "苹果酸度：遗传基础与Ma1剪接",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_count": 2,
+      "gaps": [
+        "本地材料的基因型与TA匹配待核",
+        "标记在目标群体的选择效用未验证",
+        "苹果酸、TA、pH不可等同"
+      ]
+    },
+    {
+      "id": "firm",
+      "title": "苹果硬度：PG1与果实软化",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_count": 3,
+      "gaps": [
+        "未证明这些实验具有相同材料身份",
+        "启动子活性不能代替后代选择效用"
+      ]
+    },
+    {
+      "id": "sugar",
+      "title": "苹果糖：山梨醇运输与代谢",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "source_count": 2,
+      "gaps": [
+        "糖组分不等于SSC",
+        "缺少目标群体遗传效应"
+      ]
+    },
+    {
+      "id": "color",
+      "title": "果皮着色：苹果与李独立证据",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_count": 4,
+      "gaps": [
+        "苹果、李、草莓不能合并为同一机制",
+        "酶活相关性不是因果"
+      ]
+    },
+    {
+      "id": "nutrition",
+      "title": "苹果营养处理与品质",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "source_count": 2,
+      "gaps": [
+        "栽培处理不是可遗传效应",
+        "不同研究处理不得合并"
+      ]
+    },
+    {
+      "id": "aroma",
+      "title": "桃香气：PpAAT1与γ-癸内酯",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "source_count": 1,
+      "gaps": [
+        "论文材料未与种质登录号对齐",
+        "一种挥发物不能代表全部香气"
+      ]
+    },
+    {
+      "id": "pear",
+      "title": "梨石细胞：木质化调控",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_count": 1,
+      "gaps": [
+        "缺少育种群体效用和实际材料观测连接"
+      ]
+    },
+    {
+      "id": "scab",
+      "title": "苹果黑星病：抗性来源与功能",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "source_count": 4,
+      "gaps": [
+        "目标病原分离物及抗性持久性待核",
+        "不自动推荐杂交组合"
+      ]
+    },
+    {
+      "id": "fire",
+      "title": "苹果火疫病：抗性基因与材料",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "source_count": 4,
+      "gaps": [
+        "异源烟草实验不是苹果验证",
+        "根系相关性不是抗性因果"
+      ]
+    },
+    {
+      "id": "cold",
+      "title": "苹果低温与干旱：生理响应",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "source_count": 1,
+      "gaps": [
+        "4°C等处理不能外推为抗冻",
+        "不能等同需冷量"
+      ]
+    },
+    {
+      "id": "dormancy",
+      "title": "桃需冷量：PpDAM6原生与异源实验",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "source_count": 2,
+      "gaps": [
+        "桃与苹果实验必须分别解释",
+        "需冷量不是抗冻性",
+        "不同基因不合并"
+      ]
+    },
+    {
+      "id": "root",
+      "title": "苹果砧木矮化：群体与分子研究",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "source_count": 3,
+      "gaps": [
+        "Dw1与MdARF3不自动等同",
+        "梨共线性不等于苹果因果",
+        "目标砧穗组合待验证"
+      ]
+    },
+    {
+      "id": "crack",
+      "title": "裂果：水分过程与处理",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "source_count": 2,
+      "gaps": [
+        "甜樱桃离体实验不可直接解释苹果处理效应"
+      ]
+    },
+    {
+      "id": "fertility",
+      "title": "自交不亲和：花粉与分子研究",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "source_count": 4,
+      "gaps": [
+        "无具体亲本S基因型不能判定组合",
+        "不同物种机制不得直接合并"
+      ]
+    },
+    {
+      "id": "seedless",
+      "title": "葡萄无籽性遗传研究",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "source_count": 1,
+      "gaps": [
+        "目标群体验证及其他无籽机制待核"
+      ]
+    },
+    {
+      "id": "size",
+      "title": "苹果果形：REFPOP遗传定位",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "source_count": 1,
+      "gaps": [
+        "候选不等于功能验证"
+      ]
+    },
+    {
+      "id": "chandler",
+      "title": "草莓Chandler：杂交育成与实测性状",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        7
+      ],
+      "source_count": 1,
+      "gaps": [
+        "亲本名称尚未解析为独立登录号",
+        "SSC观测不等于糖组成测定",
+        "没有连接到该材料的分子机制证据"
+      ]
+    },
+    {
+      "id": "peachdata",
+      "title": "桃Red Haven：种质与品质观测",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        7
+      ],
+      "source_count": 1,
+      "gaps": [
+        "数据库原值单位须核实",
+        "未连接该材料的基因型及机制",
+        "单次试验不代表稳定遗传表现"
+      ]
+    },
+    {
+      "id": "mab",
+      "title": "真实育种应用：苹果与桃标记辅助育种试点",
+      "stage_ids": [
+        0,
+        1,
+        2,
+        6,
+        7
+      ],
+      "source_count": 1,
+      "gaps": [
+        "潜在品质需真实果实表型验证",
+        "具体标记ID、目标家系及可用遗传信息需核查",
+        "不将桃D位点与苹果Ma1等同"
+      ]
+    }
+  ]
+}

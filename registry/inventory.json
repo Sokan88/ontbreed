@@ -1,0 +1,4400 @@
+{
+ "version": "wp11-a/1",
+ "generated_at": "2026-12-10T21:09:03+0800",
+ "policy": "unknown redistribution permission is DENIED",
+ "database": {
+  "path": "ontbreed.sqlite",
+  "bytes": 2606358528,
+  "sha256": "5898e83bf120f01d561b9c37e8e6ed2bb48553c843d9592241a341ef86f430f6",
+  "schema_sha256": "1d3e1085f42f859437bb42b84ce7b3d2281a0005527a016645c4d6c1ba41278f",
+  "tables": 38,
+  "etl_stamp_max": 20,
+  "row_counts": {
+   "gdr_germplasm": 45974,
+   "gdr_qtl": 32656,
+   "gdr_marker": 292269,
+   "genesys_malus": 45086,
+   "genesys_apple": 28760,
+   "genesys_prunus": 31407,
+   "genesys_vitis": 56420,
+   "genesys_pyrus": 19544,
+   "genesys_fragaria": 5011,
+   "genesys_citrus": 3789,
+   "genesys_musa": 3837,
+   "genesys_rubus": 3408,
+   "genesys_fruit_trees": 9328,
+   "gddh13_gene": 52741,
+   "gddh13_mrna": 45116,
+   "gene_annot": 33928,
+   "gene_domain": 213479,
+   "ipr_go": 8370,
+   "gene_kegg": 49557,
+   "kegg_pathway": 410,
+   "gene_exon": 234986,
+   "transcript_structure": 52741,
+   "trait_term": 53,
+   "literature_edge": 1734,
+   "ortholog": 34435,
+   "expression": 1022781,
+   "etl_stamp": 20,
+   "ensembl_bridge": 23538,
+   "protein_interaction": 246495,
+   "phenotype": 41890,
+   "pedigree": 995,
+   "literature_source": 491,
+   "literature_doc": 424,
+   "literature_fulltext": 298,
+   "genotype_source": 6,
+   "genotype_marker": 28780,
+   "genotype_call": 12249048,
+   "gene_annot_transferred": 103287
+  }
+ },
+ "datasets": {
+  "genotype": {
+   "table": "genotype_source",
+   "present": true,
+   "rows": 6
+  },
+  "expression": {
+   "table": "expression",
+   "present": true,
+   "rows": 1022781
+  },
+  "phenotype": {
+   "table": "phenotype",
+   "present": true,
+   "rows": 41890
+  },
+  "qtl": {
+   "table": "gdr_qtl",
+   "present": true,
+   "rows": 32656
+  },
+  "marker": {
+   "table": "gdr_marker",
+   "present": true,
+   "rows": 292269
+  },
+  "germplasm_gdr": {
+   "table": "gdr_germplasm",
+   "present": true,
+   "rows": 45974
+  },
+  "germplasm_genesys": {
+   "table": "genesys_malus",
+   "present": true,
+   "rows": 45086
+  },
+  "literature": {
+   "table": "literature_doc",
+   "present": true,
+   "rows": 424
+  },
+  "pedigree": {
+   "table": "pedigree",
+   "present": true,
+   "rows": 995
+  },
+  "interaction": {
+   "table": "protein_interaction",
+   "present": true,
+   "rows": 246495
+  }
+ },
+ "genotype_datasets": [
+  {
+   "dataset": "howard2021_genotype_B",
+   "species": "Malus x domestica",
+   "file": "Howard_2021_Horticulture_Research.xlsx",
+   "sheet": "Genotype_B",
+   "n_samples": 502,
+   "n_markers": 10295,
+   "n_calls": 4955919,
+   "n_markers_with_pos": 2689,
+   "source_version": "GDR publication_datasets 2026 (Howard 2021 / Vanderzande 8K / Crump cherry / NIAB apple)"
+  },
+  {
+   "dataset": "vanderzande_8k",
+   "species": "Malus domestica",
+   "file": "Phenotypic_and_Genotypic_data_Stijn_Vanderzande.xlsx",
+   "sheet": "Genotypic Data",
+   "n_samples": 137,
+   "n_markers": 2095,
+   "n_calls": 286246,
+   "n_markers_with_pos": 1892,
+   "source_version": "GDR publication_datasets 2026 (Howard 2021 / Vanderzande 8K / Crump cherry / NIAB apple)"
+  },
+  {
+   "dataset": "crump_seedling",
+   "species": "Prunus avium",
+   "file": "Crump_frontiers_supplementary_phen_gen_data_v2.xlsx",
+   "sheet": "Genotypic Data - Seedling Pop'n",
+   "n_samples": 239,
+   "n_markers": 3302,
+   "n_calls": 615884,
+   "n_markers_with_pos": 3297,
+   "source_version": "GDR publication_datasets 2026 (Howard 2021 / Vanderzande 8K / Crump cherry / NIAB apple)"
+  },
+  {
+   "dataset": "crump_combined",
+   "species": "Prunus avium",
+   "file": "Crump_frontiers_supplementary_phen_gen_data_v2.xlsx",
+   "sheet": "Genotypic Data - Combined Pop'n",
+   "n_samples": 374,
+   "n_markers": 3234,
+   "n_calls": 1065630,
+   "n_markers_with_pos": 3234,
+   "source_version": "GDR publication_datasets 2026 (Howard 2021 / Vanderzande 8K / Crump cherry / NIAB apple)"
+  },
+  {
+   "dataset": "niab_apple",
+   "species": "Malus domestica",
+   "file": "mcl_template_genotype NIAB apple pop.xlsx",
+   "sheet": "genotype_snp_wide_form",
+   "n_samples": 490,
+   "n_markers": 5915,
+   "n_calls": 2894918,
+   "n_markers_with_pos": 1352,
+   "source_version": "GDR publication_datasets 2026 (Howard 2021 / Vanderzande 8K / Crump cherry / NIAB apple)"
+  },
+  {
+   "dataset": "peach_fq_daSilvaLinge2021",
+   "species": "Prunus persica",
+   "file": "tfGDR1048_FQ.xlsx",
+   "sheet": "Genotype_B",
+   "n_samples": 620,
+   "n_markers": 3939,
+   "n_calls": 2430451,
+   "n_markers_with_pos": 0,
+   "source_version": "GDR publication_datasets tfGDR1048_FQ (da Silva Linge 2021 peach fruit quality)"
+  }
+ ],
+ "permissions_sha256": "8dcd53de7bb9ba3c59e537f5d8eb22e09c17b107f5189bf61193af3bd45e145c",
+ "derivative_assets": [
+  {
+   "asset": "ontbreed-core-v3.0.0.sqlite.gz",
+   "bytes": 306314061,
+   "sha256": "ee3e43d1e81867af03d30ab767ab26a9ebf54e6b35a101b9d8af5a13cd75ffba",
+   "tables": 38,
+   "etl_stamp": 20,
+   "manifest": "data_snapshot/manifest.json"
+  }
+ ],
+ "raw_files": [
+  {
+   "name": "brapi/.gitignore",
+   "bytes": 212,
+   "sha256": "268148ee2ed1c00b95888d60bcba5c5e0c00e8177b199987306fb3467076db8e"
+  },
+  {
+   "name": "brapi/.readthedocs.yaml",
+   "bytes": 1026,
+   "sha256": "c124e293f5fecbb55d132c8a151f613ca80211e20c738ad33cb34b562a519538"
+  },
+  {
+   "name": "brapi/brapi-resources.json",
+   "bytes": 8591,
+   "sha256": "aa89b773e04d4a28c50fcb3d64d9c0d4369817ab348747bbf514909e31e0eb5d"
+  },
+  {
+   "name": "brapi/brapi-V2.1.tar.gz",
+   "bytes": 3434852,
+   "sha256": "bb2640614f76dcff6c9d74ff4c78d7d6f555e7eaa1a482d4f0978cdb1a7398f5"
+  },
+  {
+   "name": "brapi/LICENSE",
+   "bytes": 1062,
+   "sha256": "24988a338603ab8b2df01fdc1c9c6bb2fe5fb94c725eec2fbae0d1472821c113"
+  },
+  {
+   "name": "brapi/README.md",
+   "bytes": 5576,
+   "sha256": "d0dc01255f11f4f20e32f6134269046078b9af27405c819e1a161470792d0720"
+  },
+  {
+   "name": "brapi/.github/workflows/generate-schema.yml",
+   "bytes": 3734,
+   "sha256": "2fc28b3032ef7c7fa0b4e0ba96c97224b08d04d6bb87e0999fa5a23fa9eaec91"
+  },
+  {
+   "name": "brapi/docker/docker-compose.yaml",
+   "bytes": 421,
+   "sha256": "bf1641a75ad5c3d7219cd4afdffcef9e03c62059441387980880e9cf57f7b75e"
+  },
+  {
+   "name": "brapi/docker/Dockerfile",
+   "bytes": 348,
+   "sha256": "52ea55fdd7c583dab3143dc0f515b4e810a4e20facbf89c6330d0097fefebda3"
+  },
+  {
+   "name": "brapi/docker/README.md",
+   "bytes": 341,
+   "sha256": "5287035fa84be0be67151f790a0cfeff133706f7c39425ace93d0e6c9f17df91"
+  },
+  {
+   "name": "brapi/docs/.gitignore",
+   "bytes": 6,
+   "sha256": "6e2710a423570bf474586343dc3cc5c936a80624a6cb9428bc1b19f08b0fd56f"
+  },
+  {
+   "name": "brapi/docs/conf.py",
+   "bytes": 2059,
+   "sha256": "84e57d5f64770213a15ab7fd9f20b34b82c3475be26ebdfd3a1a5ec91864a1c0"
+  },
+  {
+   "name": "brapi/docs/index.rst",
+   "bytes": 647,
+   "sha256": "700003b739823ece5bf47040ddcd4850401a61a60b4452b1bcb04f1ea0deaf35"
+  },
+  {
+   "name": "brapi/docs/make.bat",
+   "bytes": 765,
+   "sha256": "ed525cc4d41b62b8b96d4b62a44ef32d6ccfd9324a379a82d5f71b5fb6d57776"
+  },
+  {
+   "name": "brapi/docs/Makefile",
+   "bytes": 634,
+   "sha256": "8b6587b859607f200f116e2cb043fc358e1c3a26c326b563bf348453cfc68307"
+  },
+  {
+   "name": "brapi/docs/requirements.txt",
+   "bytes": 133,
+   "sha256": "7d5247cc5add246b4647e7133138457ada66857200549486f9a05cfcf4c17f48"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/Alternative_Standards.rst",
+   "bytes": 3200,
+   "sha256": "47f8306e88bca6dc9f9e92a7004ca92b5321db6bb9242e08a4ac1ed795d75fb7"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/Authentication.rst",
+   "bytes": 9707,
+   "sha256": "476a3edd9a4c55c46cab6028019624eef43ca49db32ab5218f4c030e4a5f82d4"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/best_practices_index.rst",
+   "bytes": 2257,
+   "sha256": "8c3e9919c8edecdf127a9515dc559d11c7fe46f5963d8e5a8efc7c55d6182cb3"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/CORS.rst",
+   "bytes": 687,
+   "sha256": "6c59d59332a1fc62b0ae3a49f55d061395c2e1e092fa01e3dabb7583fd2f9137"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/Dates_and_Times.rst",
+   "bytes": 1322,
+   "sha256": "50f868176bc1f112a215c24ab078c28e9c5d95ef07b5676a021baefe5ed17ffc"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/Error_Handling.rst",
+   "bytes": 7946,
+   "sha256": "018245228800fcd9dbbecf50ada71b90928c45602a27d44425d4f99f01d2d070"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/Location_Coordinates.rst",
+   "bytes": 2256,
+   "sha256": "d7aaba3258a2616b20ffb2b9aabd5a5d51f087689ddeba2995cc10d2d165c8ba"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/MIAPPE.rst",
+   "bytes": 45399,
+   "sha256": "c4ea49686b98299dd2ad1dc12eca3867e1e8ed6081c9f4495532e94dbe60fab5"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/Object_Identifiers.rst",
+   "bytes": 4423,
+   "sha256": "5d24bd7cb820c4551abdd640f0e6a50f6ebd61c27a58b20531d7b47a605f8bca"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/Observation_Levels.rst",
+   "bytes": 5593,
+   "sha256": "ddcece16b87a53ad5ea9070fc96504fa36d4fdd69594f4b84f083550f29f8d55"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/Pagination.rst",
+   "bytes": 2199,
+   "sha256": "10f4a80000d2a661bed95d8bd51e81193e80c6a6c5a36941712505a84db8517c"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/Pedigree_Tree.rst",
+   "bytes": 18988,
+   "sha256": "e0109b4c0b02d2df449c4938de03b1fb69b8880f3ccbb427089c55d6aa6115bb"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/Required_and_Additional_Fields.rst",
+   "bytes": 4331,
+   "sha256": "aed614e7581cca21107a215d02284e5da309d384e4248c6c920228ccc4ca773b"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/RESTfulness.rst",
+   "bytes": 1873,
+   "sha256": "daaa75a02f38b49192f524de0da33a37c0569527b9eb603250b14ec17aa8055d"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/Search_Services.rst",
+   "bytes": 16890,
+   "sha256": "c546d7d57ca1e9480665a9b799aa154066a537fdb3a61b0d12760ab383c94518"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/Versioning.rst",
+   "bytes": 1085,
+   "sha256": "a985ee6c62e765d92ded31c0cd5ce7e108a0469e3d48ee596c9e9c0e15e8eb92"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/images/OAuth_Authorization_Code_Grant.png",
+   "bytes": 55166,
+   "sha256": "3a90739fc217837f2125506a00bca86a75d9e9df8026daf95508b1e95ba56d93"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/images/OAuth_Client_Credentials_Grant.png",
+   "bytes": 25542,
+   "sha256": "6b8f425f6d1f69217e842e90db4d798682a0afdab8e7b10f687a2d22c9963369"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/images/OAuth_Implicit_Grant.png",
+   "bytes": 52413,
+   "sha256": "6566b2de85556698ee33d39cd75a23a84475b1fd834a9e54d62fcfff25b9cbd1"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/images/OAuth_Resource_Owner_Password_Credentials_Grant.png",
+   "bytes": 44512,
+   "sha256": "fa0deffabaa805fa882f87816a18b28915f988afcbd5ea3c5951696c3b3098bf"
+  },
+  {
+   "name": "brapi/docs/docs/best_practices/images/pedigree_example.png",
+   "bytes": 18851,
+   "sha256": "09d4d8505a61b4c52beeed0d3dacb73cceaa379a10e4e10449e2575dac4cdef1"
+  },
+  {
+   "name": "brapi/docs/docs/community/BrAPI_Community.rst",
+   "bytes": 842,
+   "sha256": "096fdd576c6276d9da3cda0ba76a973a5b740708ea3fed6883d6eacdc4d1d048"
+  },
+  {
+   "name": "brapi/docs/docs/community/Governance.rst",
+   "bytes": 3967,
+   "sha256": "431ff157368b9e51d98d78eaddfea205e2748b8cadb6a367011671b66ff89734"
+  },
+  {
+   "name": "brapi/docs/docs/community/Hackathons.rst",
+   "bytes": 1618,
+   "sha256": "5aa4faa3475f686d972a58f49aff0aba20ee940e7efde90338babd29cba8aa88"
+  },
+  {
+   "name": "brapi/docs/docs/community/Hackathons_History.rst",
+   "bytes": 58557,
+   "sha256": "4315003fe4feebb11cbd6e1dd3ecf2582525713f576eaa093d5695040e6af739"
+  },
+  {
+   "name": "brapi/docs/docs/community/images/AuthorizationCodeGrant.png",
+   "bytes": 52867,
+   "sha256": "ab7659128afc1f22e5bd34707229406070ea9fa21bb83e6d5a8ca08462d114ac"
+  },
+  {
+   "name": "brapi/docs/docs/community/images/BrAPI_advisory_board_election_cycle.png",
+   "bytes": 47412,
+   "sha256": "c1eeeb96991879bf15aaa553f0418a07934480463ac81c1e6d2e51d61489dbed"
+  },
+  {
+   "name": "brapi/docs/docs/community/images/BrAPI_org_structure.png",
+   "bytes": 18660,
+   "sha256": "111ff6ba6fee4ce8a4c207b43531b48f8b966ed56f97a296832fb8876db16761"
+  },
+  {
+   "name": "brapi/docs/docs/concept_dictionary/brapi_core_concept_dictionary.rst",
+   "bytes": 1435,
+   "sha256": "55a8c52681e98078203b0559f684fe3ef4a8fdd8a375a75405a0ef227c43d0d3"
+  },
+  {
+   "name": "brapi/docs/docs/concept_dictionary/brapi_genotyping_concept_dictionary.rst",
+   "bytes": 4023,
+   "sha256": "b31f20ff4dbe8650f5ec7e5c6fe54a818a3f279caa57d2a90a276b4a6de3e08d"
+  },
+  {
+   "name": "brapi/docs/docs/concept_dictionary/brapi_germplasm_concept_dictionary.rst",
+   "bytes": 1390,
+   "sha256": "c560d59d01f76613d876c6d310cb30de2e542bf11e5bbe95ab09220a5a807339"
+  },
+  {
+   "name": "brapi/docs/docs/concept_dictionary/brapi_phenotyping_concept_dictionary.rst",
+   "bytes": 3792,
+   "sha256": "fe304c006be33e6ea3b2a7be4b6be7245892ab960ecaafeff0f55b00337f4fc5"
+  },
+  {
+   "name": "brapi/docs/docs/concept_dictionary/concept_dictionary_index.rst",
+   "bytes": 576,
+   "sha256": "c06be0c40cb8ef0092e4806099761738541eafc2b2f8a4576eb95917406de03d"
+  },
+  {
+   "name": "brapi/docs/docs/get_started/BrAPI.rst",
+   "bytes": 8443,
+   "sha256": "e1a2f95624322ad1d6fa631d27b504895d42a130983dbcb00fbd347d3c77ff90"
+  },
+  {
+   "name": "brapi/docs/docs/get_started/Get_Started.rst",
+   "bytes": 1251,
+   "sha256": "8cd689042a268a21f07d30f717b4ffa7e22742edf2dc1469b2553763a991687e"
+  },
+  {
+   "name": "brapi/docs/docs/get_started/Get_Started_Client.rst",
+   "bytes": 4474,
+   "sha256": "0a4bb60ae0d184f04d785af62709db397c045fc0ad8a41e3705ff0524cebe7ad"
+  },
+  {
+   "name": "brapi/docs/docs/get_started/Get_Started_Custom_API.rst",
+   "bytes": 67,
+   "sha256": "bb39b99347f9cb08df3c1bb11d71f74f3148c21c0c0b804fb8a595f6023ea799"
+  },
+  {
+   "name": "brapi/docs/docs/get_started/Get_Started_FAQ.rst",
+   "bytes": 3676,
+   "sha256": "12e94ae7d85c80d0e50bd9fd35de1bc235b199f3c9cc1172cb318fb925dd717e"
+  },
+  {
+   "name": "brapi/docs/docs/get_started/Get_Started_Reading_The_Spec.rst",
+   "bytes": 55,
+   "sha256": "946eef097420a2dad6e8510fa43055d6448f054e7fc95ca4c02fc9c6f4cbb6d6"
+  },
+  {
+   "name": "brapi/docs/docs/get_started/Get_Started_Server.rst",
+   "bytes": 4540,
+   "sha256": "42c778ceb0a03fcb793371981606825344ad274d44bd24e3841497c20475eaa6"
+  },
+  {
+   "name": "brapi/docs/docs/get_started/Get_Started_Use_Case.rst",
+   "bytes": 2455,
+   "sha256": "d2995f373ad0c313f2d5791f36642c691376052aeec99ba1d52a3caa5f419fd9"
+  },
+  {
+   "name": "brapi/docs/docs/get_started/images/BrAPI_Domains.png",
+   "bytes": 371869,
+   "sha256": "4d827a75b3a5663e51140cdc50fa957cc0e9c5358ea7cc478c8073dafe0ed59b"
+  },
+  {
+   "name": "brapi/docs/_static/css/custom.css",
+   "bytes": 90,
+   "sha256": "2508cb316e8c659ff0d5457173dd5b69a6055c1c7e7ce6193936177a00530d93"
+  },
+  {
+   "name": "brapi/generator/.gitignore",
+   "bytes": 48,
+   "sha256": "ff16a814f40c0df7cd5ee4930e40895e992b656c726acbd4ff56316e856e6dae"
+  },
+  {
+   "name": "brapi/generator/build.gradle",
+   "bytes": 4315,
+   "sha256": "dfc7821cbfec27c1edb202d6de3d7371fe5480eebc353e03aa8e064358b67ce1"
+  },
+  {
+   "name": "brapi/generator/gradlew",
+   "bytes": 8070,
+   "sha256": "f96a757581fe5292465e3f3393380bd11fd8086d450b92e7c693da6513f583fe"
+  },
+  {
+   "name": "brapi/generator/gradlew.bat",
+   "bytes": 2826,
+   "sha256": "95e8ae8e8a256a2f066cdd745d56f7a3fc87aa058a2e4beb483300db7171bd1f"
+  },
+  {
+   "name": "brapi/generator/ont-model-metadata.yaml",
+   "bytes": 40,
+   "sha256": "80cf13b9d0401381863dc9865afd0b0d13beabb335c6e74be81152dbca4ba047"
+  },
+  {
+   "name": "brapi/generator/openapi-metadata.yaml",
+   "bytes": 25,
+   "sha256": "48140d2d5383d3f2b97ccc49829707e25707c998bc8d3da9732049a74122d5d4"
+  },
+  {
+   "name": "brapi/generator/openapi-options.yaml",
+   "bytes": 100,
+   "sha256": "368f44563ee82f4629c3649e33f037b4e7578d9735769d6e2b110712384af98f"
+  },
+  {
+   "name": "brapi/generator/openapi-single-file-options.yaml",
+   "bytes": 107,
+   "sha256": "556ef643a4a9aa41a420f73299a6f777feaa5e8e4ef7a25a53f3ca6dfdbb724a"
+  },
+  {
+   "name": "brapi/generator/openapi-Supplemental-Spec-V2.1-BrAPI-Core.yaml",
+   "bytes": 5805,
+   "sha256": "385cb40e537ce18080d2b95a039ff52c71d90ddc827070fcd3c1ae677c9277cd"
+  },
+  {
+   "name": "brapi/generator/README.md",
+   "bytes": 1102,
+   "sha256": "f898a6e2ce4379d1461033a2cec51f65a8d17b2123d3e6058b041d12b7acc732"
+  },
+  {
+   "name": "brapi/generator/settings.gradle",
+   "bytes": 363,
+   "sha256": "80afccbe7ed967815bd0e61bbdd2cf4d459a78a980e7ced226f63fb4135c4140"
+  },
+  {
+   "name": "brapi/generator/gradle/wrapper/gradle-wrapper.jar",
+   "bytes": 43453,
+   "sha256": "cb0da6751c2b753a16ac168bb354870ebb1e162e9083f116729cec9c781156b8"
+  },
+  {
+   "name": "brapi/generator/gradle/wrapper/gradle-wrapper.properties",
+   "bytes": 249,
+   "sha256": "911def9ced1d2e574ff2f60cc075ac429257e258b01a696c76184368a94e6ed3"
+  },
+  {
+   "name": "brapi/Scripts/brapiVersions.py",
+   "bytes": 11919,
+   "sha256": "e9458447571a4bed1ea871efd809f3b4fc96060d3611c1a8a4b76331e3e32d7f"
+  },
+  {
+   "name": "brapi/Scripts/buildAndPublish.sh",
+   "bytes": 1699,
+   "sha256": "fac81fd34e50ed26a8429ad9db2e3255326f0214ef9f3860b296e35f1de7c64c"
+  },
+  {
+   "name": "brapi/Scripts/buildBlueprint.py",
+   "bytes": 2692,
+   "sha256": "a4eaac2ceef6a9897d38daaf7ec16e51764348ea8d85079b379292b077d06249"
+  },
+  {
+   "name": "brapi/Scripts/buildBRAVA_JSONSchema.py",
+   "bytes": 14353,
+   "sha256": "abc4f05289571e4eee4413ff5f89bd26f585776e8efc3cd023537738a2a437f1"
+  },
+  {
+   "name": "brapi/Scripts/buildDocs.sh",
+   "bytes": 4522,
+   "sha256": "f7228b2e8172a5cc4cc89a8fb3eefe0713561b4138e7eaf7b57f84a97a3ff6d3"
+  },
+  {
+   "name": "brapi/Scripts/buildERDData.py",
+   "bytes": 1935,
+   "sha256": "b76ec6f737e8b1f053e199ab5acb830bcc3265838cee219994146e0e82cea131"
+  },
+  {
+   "name": "brapi/Scripts/buildGithubIssuesReport.py",
+   "bytes": 2288,
+   "sha256": "f3c6e6ed639fa13ff685452c2619e29b8fc20859d74007c2608d19d287c94de8"
+  },
+  {
+   "name": "brapi/Scripts/buildGlossaryFromOpenAPI.py",
+   "bytes": 6267,
+   "sha256": "60f825c7a472eb92469c005eeb27994594f1e290580ffcfb4496a60f850bdbc3"
+  },
+  {
+   "name": "brapi/Scripts/buildJSONSchema.py",
+   "bytes": 4729,
+   "sha256": "6c3fd10927aa3bb04300dad57cd796fdea3c41cdb55fa7aa911440ea439199c6"
+  },
+  {
+   "name": "brapi/Scripts/buildJSONSchema2.py",
+   "bytes": 6299,
+   "sha256": "42f39a11ae968f0d928b648ef85517f23026f62f020c6bc69fe884ac12315e98"
+  },
+  {
+   "name": "brapi/Scripts/buildOpenAPI.py",
+   "bytes": 3301,
+   "sha256": "e86b8527cc8b9b4b11fbc73503a19c44234898c170551dfbf2b4ecc5152ea0b4"
+  },
+  {
+   "name": "brapi/Scripts/buildReadMes.py",
+   "bytes": 11200,
+   "sha256": "091193eea2ce12f67b193be86b9754269a051cf7bf5bbaa3b0d746189424e229"
+  },
+  {
+   "name": "brapi/Scripts/buildTermBrowserReference.py",
+   "bytes": 3733,
+   "sha256": "4670a6734cf0ed7682b189a92e7b4123be9cc95a9635527a0439ee07e3e063ad"
+  },
+  {
+   "name": "brapi/Scripts/buildWikiFiles.py",
+   "bytes": 5525,
+   "sha256": "0405c47825a5d59bf95b81160fbe941e218c2ab860a64ea7c9c02851d8608149"
+  },
+  {
+   "name": "brapi/Scripts/checkNullableConsistency.py",
+   "bytes": 7404,
+   "sha256": "61e6815d84505264cfd1d2f2e82b0e302e6072abfdff9584ba353cad5ac99d85"
+  },
+  {
+   "name": "brapi/Scripts/checkSpelling.py",
+   "bytes": 2510,
+   "sha256": "c982c973b12703f077c0f80d84bbc259885b4bb07afe064c1b921fbec7e7cb60"
+  },
+  {
+   "name": "brapi/Scripts/checkSpellingDictionary.txt",
+   "bytes": 2206,
+   "sha256": "3818abceb2ba025891344dd2399b135096e401e7811e2c03487b78d015851d62"
+  },
+  {
+   "name": "brapi/Scripts/dereferenceAll.py",
+   "bytes": 4460,
+   "sha256": "b503b8122632e2b51c8ca23b0fda8f283c58eb9c9efdf9d02e8f6da97e52fcaa"
+  },
+  {
+   "name": "brapi/Scripts/detectCallsCall.py",
+   "bytes": 3496,
+   "sha256": "ac32dad0b55b6ef2018a25f42832842912076dcb5d9f0d549690592507139b14"
+  },
+  {
+   "name": "brapi/Scripts/diffBrAPIVersions.py",
+   "bytes": 13313,
+   "sha256": "ed76cd5575b7d9b7d3059ab4ead9be39999e2de2350fb02269a955bd5ba64ceb"
+  },
+  {
+   "name": "brapi/Scripts/generateExamples.py",
+   "bytes": 3031,
+   "sha256": "7919df281cf19c53bd4a9fee1ba28d6ffc69006d0125197851db8333d4bf80ea"
+  },
+  {
+   "name": "brapi/Scripts/oauth_cli.py",
+   "bytes": 3718,
+   "sha256": "3a73ed16668a214b35e5063f9cbd0c283f6b1c8fc5486f0185f1cf930894f987"
+  },
+  {
+   "name": "brapi/Scripts/publishToApiary.sh",
+   "bytes": 860,
+   "sha256": "7dacdd455104a3d1be15e70e4d6ee43ca37e653ee4304bf81ff8a98e8f1a9ae4"
+  },
+  {
+   "name": "brapi/Scripts/publishToSwaggerHub.sh",
+   "bytes": 866,
+   "sha256": "044b32b4bc4459ff7ee3865a08e8ea8ce1950ca7703ac1b5a077f97718267901"
+  },
+  {
+   "name": "brapi/Scripts/searchSwagger.py",
+   "bytes": 2931,
+   "sha256": "5d8d39a6e3e57fa3cde2556930170487bacc43f705320ff39fe98873811d35dc"
+  },
+  {
+   "name": "brapi/Scripts/syncWiki.py",
+   "bytes": 4386,
+   "sha256": "c36df0e3becf9def1c08869dc815b5e85298987dc56b2d88d9f6c7432cb0ac54"
+  },
+  {
+   "name": "brapi/Scripts/testInputs.py",
+   "bytes": 13007,
+   "sha256": "845f409093bd41f9e05ed66796bdfda6c8f215e4a1e704bbce6c8976e526b2db"
+  },
+  {
+   "name": "brapi/Specification/README.md",
+   "bytes": 2428,
+   "sha256": "64c4379a86adbec7c264ecd5dc33ed89fbd28b66e0feec1145fed2c7cbfc9d8c"
+  },
+  {
+   "name": "brapi/Specification/swaggerMetaData.yaml",
+   "bytes": 10895,
+   "sha256": "be5610b49eba341cafb91a82f2652f91bfe50f4525d626513f74b484e665cf9d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/README.md",
+   "bytes": 2680,
+   "sha256": "1e4635e20b2ffcf3e42951bf5fb8f0ae272f9289f7483f5264a8986a4b2da732"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/swaggerMetaData.yaml",
+   "bytes": 6711,
+   "sha256": "7b8cb782f69e6a3cb2a2ed63cad8f76e5f0f45ae4f09df2be88075ca9d8c9d6d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Common Crop Names/CommonCropNames_GET.yaml",
+   "bytes": 2261,
+   "sha256": "72b09e49ff26a9f7e95bdfa99665605c6be31b5a7dd188d0c17e4e4edc18e1d9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Common Crop Names/GroupDescription.md",
+   "bytes": 93,
+   "sha256": "b791661e9e23cc420cbb1ea65debcc046dd564539564f944a5bbd08c26153729"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Common Crop Names/README.md",
+   "bytes": 2342,
+   "sha256": "b7bdaff4747cbb293c7e53b624f9e1361fb0880fb361753c0fde43521dd9f223"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/GroupDescription.md",
+   "bytes": 63,
+   "sha256": "56b534b7ac976bc42e0a6a47a85992b22fd35b2fd091605bed668e57b0c64e3a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/Lists_GET_POST.yaml",
+   "bytes": 3501,
+   "sha256": "0da03171bdb4c47b7fff54acfcec48a5ad767fe1ab671dda69ef2e95a5b4afd9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/Lists_ListDbId_Data_POST.yaml",
+   "bytes": 1543,
+   "sha256": "8e255fc101781128fa75afdb9e1be374982355ef4cab61b65bc791d9e1928167"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/Lists_ListDbId_GET_PUT.yaml",
+   "bytes": 2234,
+   "sha256": "b4faff9dd081875815d24a7999187cc1182ff38a8ede1677b593f262e0e43dd2"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/Lists_ListDbId_Items_POST.yaml",
+   "bytes": 1665,
+   "sha256": "14e169141e2364eb6d165d9ece2746ad56b349c9f6c58e5585e1149ff7c37f09"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/README.md",
+   "bytes": 60197,
+   "sha256": "b24188b2f06a9f671b9d2e74dbc9678aa8225096d0b05e83fe721ca327a6ebe7"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/Search_Lists_POST.yaml",
+   "bytes": 1391,
+   "sha256": "02cb0360e165c349fcce4de6bc9edeab037e8a51361fad541da3c21da7dc1cfe"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/Search_Lists_SearchResultsDbId_GET.yaml",
+   "bytes": 1563,
+   "sha256": "6d8149aa7cee8e2ae2a86d4da46ea713b658a063b44ec13e7da0177933fbbb7b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/Schemas/ListBaseFields.yaml",
+   "bytes": 2066,
+   "sha256": "ace0412e58121c0e21c31f868920f6776005bfa531056cf113b1f344278b2fd4"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/Schemas/ListDetails.yaml",
+   "bytes": 634,
+   "sha256": "5df3f619820013633b68ac1eb828c5261872b3704b1904c515fca74d778b5faf"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/Schemas/ListNewRequest.yaml",
+   "bytes": 455,
+   "sha256": "659cce7c3b12a282573f1f4e6e5e511eac072043b232d7ab355ccef6530981a9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/Schemas/ListSearchRequest.yaml",
+   "bytes": 2952,
+   "sha256": "e2ea75dfbf405c2b8e76832d44df5470c56063fe643bd5d208bf85e88fc07517"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/Schemas/ListSummary.yaml",
+   "bytes": 377,
+   "sha256": "230f630658843ee8f7f472313c7288feba544798d7496e9713ad5980dfc37780"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Lists/Schemas/ListTypes.yaml",
+   "bytes": 434,
+   "sha256": "9ef92218b5c98eaec2b713b144203a54335e6eb377c1c03647c73ac40a80fadb"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Locations/GroupDescription.md",
+   "bytes": 36,
+   "sha256": "d10ea1e11dc778c9a93819f0023aeb47a2b5f5ad1a0d26f8bcae6c3c0538a1a0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Locations/Locations_GET_POST.yaml",
+   "bytes": 4714,
+   "sha256": "0bef795bbe47ffb9bad1d551488e4e746bf80f9ab4c6786f8a85468ec0bc1e07"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Locations/Locations_LocationDbId_GET_PUT.yaml",
+   "bytes": 2628,
+   "sha256": "b7ab2667068322e577bcde7ce9adea04edf1fc7e8eb938bd04759fe01f8f006c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Locations/README.md",
+   "bytes": 85266,
+   "sha256": "9fddcbc10c071f837839cb59155850f89337b7d6681954b93679da6036b1b0ab"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Locations/Search_Locations_POST.yaml",
+   "bytes": 1421,
+   "sha256": "267f47b676651252ccab1161d29fadbbc77be4daff00c980ae0faaf05017d5f1"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Locations/Search_Locations_SearchResultsDbId_GET.yaml",
+   "bytes": 1587,
+   "sha256": "5041fd31b68e92609383c4685cac4b631c2c827a0e38a395b943911eb1198b0b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Locations/Schemas/Location.yaml",
+   "bytes": 728,
+   "sha256": "0c3d011dac4e493431aeea84cadb1c15be8859dcee9864590add30d6d5af78ef"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Locations/Schemas/LocationNewRequest.yaml",
+   "bytes": 5552,
+   "sha256": "ee0b4a1134fc2f2b947c99124c97b9e43e13a53c9126a7b2a1fface3a5c8fb30"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Locations/Schemas/LocationSearchRequest.yaml",
+   "bytes": 3522,
+   "sha256": "9f5f2b3161a422085f8bd84617a032cec34bd62cf739df4ccc1b52d6ac234b42"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/People/GroupDescription.md",
+   "bytes": 62,
+   "sha256": "dd5e0b94ad3f9dafbca3e34a6e66f0387cab1e190ff3549098a5ac1bc5459440"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/People/People_GET_POST.yaml",
+   "bytes": 3521,
+   "sha256": "508dacfb290d2cfb3cae19b39a56410bf61bc21eea56f9387e959557fa21df05"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/People/People_PersonDbId_GET_PUT.yaml",
+   "bytes": 2233,
+   "sha256": "1dc1a6ba9f89d290e67f9ec72ba3e3153f97752c43cdb7486eed3419d4c10f9d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/People/README.md",
+   "bytes": 43554,
+   "sha256": "021f4ad9fcabfb26a2509a7fcb7115c41863bd1a38dc4f1fe907ed759137ff75"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/People/Search_People_POST.yaml",
+   "bytes": 1402,
+   "sha256": "0862374b5160912d11493a8e8b2674fb9bbfb587f2e6671ba166987de30b4e33"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/People/Search_People_SearchResultsDbId_GET.yaml",
+   "bytes": 1570,
+   "sha256": "b4e57b24c850519e0aab7938c1496b282a296b61a56021a04ecc9cb90f326df2"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/People/Schemas/Person.yaml",
+   "bytes": 663,
+   "sha256": "b8d76abaa2ea67eb91efe3942e8b68afff4c3c417f26cc30661cd53ee40110da"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/People/Schemas/PersonNewRequest.yaml",
+   "bytes": 1926,
+   "sha256": "94111ca3ffca4db78014bf643fed248d43a45e1d7ce3d11585d091fac2628638"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/People/Schemas/PersonSearchRequest.yaml",
+   "bytes": 2291,
+   "sha256": "8fff4fe301836f780fbc10ab59ba8ca7309f3b04dfe824fddb24eacc17410a93"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Programs/GroupDescription.md",
+   "bytes": 295,
+   "sha256": "b4a527b2cd36d75339c947378e0c07e10ab0624f22a0b33dd9816a8edbedf709"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Programs/Programs_GET_POST.yaml",
+   "bytes": 3722,
+   "sha256": "f425ccceb808de2d6bfa0eeca1bc12e46ddb81869e092e5308413328fc1bed5e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Programs/Programs_ProgramDbId_GET_PUT.yaml",
+   "bytes": 2404,
+   "sha256": "5e5b9dea9a73c5443617687bd2e63ba1e7f4653d865f92a59eb0adc2a7faadad"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Programs/README.md",
+   "bytes": 48382,
+   "sha256": "a2fcbc6ac404ca6f8fa318ba2a6f3186861b92b439f32fdf3ff21288bd5ee277"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Programs/Search_Programs_POST.yaml",
+   "bytes": 1414,
+   "sha256": "0194c1636e3c22b7bc2d645589d881f15c3097e1b9430f96e655f4214dbc8176"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Programs/Search_Programs_SearchResultsDbId_GET.yaml",
+   "bytes": 1582,
+   "sha256": "b7a4e345a703ac880f7b27281f508d2103852ff3bd18f04e460724f4650df817"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Programs/Schemas/Program.yaml",
+   "bytes": 798,
+   "sha256": "a6b8a720f4cbd725e464db0fcf4a3705f46be353b7221f81e4ef81f72bf74b2d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Programs/Schemas/ProgramNewRequest.yaml",
+   "bytes": 2443,
+   "sha256": "43a7c33bb97045acb57d114e92fefafe4ea85dddd62426cb0915a2514b3f82aa"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Programs/Schemas/ProgramSearchRequest.yaml",
+   "bytes": 1981,
+   "sha256": "12050e028c04f87186df9732aa7f165d90dace4e419a97a08c3e639fc86685f1"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Seasons/GroupDescription.md",
+   "bytes": 343,
+   "sha256": "5eabdece05c72776ae133cbc36e1a0cd7acd861b9ad44495568230106ea54e10"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Seasons/README.md",
+   "bytes": 11527,
+   "sha256": "79e67818d4007da6e191f4b9b0d6cc88ed1c9560648c592e7e9d75b7015e57c1"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Seasons/Seasons_GET_POST.yaml",
+   "bytes": 3799,
+   "sha256": "aa9dd103f4b5a2dce4746b33ba98dc5b04382712bc1f49f476b36613d89b6711"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Seasons/Seasons_SeasonDbId_GET_PUT.yaml",
+   "bytes": 2446,
+   "sha256": "c5f2cd91a6799bb7ff3e59f2a549f86f6bdc9686b1e4fa6cba2b7acfbbe4f0d0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Seasons/Schemas/Season.yaml",
+   "bytes": 1196,
+   "sha256": "6ab17dde029062d71003674b7464850884d0d09ffa4d3441b9cc338bc019720b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/ServerInfo/GroupDescription.md",
+   "bytes": 110,
+   "sha256": "21de614a8bcfef521d15f9bcecd38d7cacf57ec6e6b4c5ccac11c89d55ab02ea"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/ServerInfo/README.md",
+   "bytes": 6011,
+   "sha256": "53159e7b3c69eae0ef0c48c9021ddcf3839d9006a66dce5a1076e72dbb945b9b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/ServerInfo/ServerInfo_GET.yaml",
+   "bytes": 2889,
+   "sha256": "77182f473f52b05fa7dc23b45cc894d12b077ebf1b00138fe1b878cf26c3c70c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/ServerInfo/Schemas/ServerInfo.yaml",
+   "bytes": 1552,
+   "sha256": "ea88d4f77944aae9162de89202f3b5a7cb6cd938d5f8c486e1c43dca70cf4171"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/ServerInfo/Schemas/Service.yaml",
+   "bytes": 1542,
+   "sha256": "751b9a8eef45087185e96af8cbbbb0153e71b24c45a564df7538894b5994d68e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Studies/GroupDescription.md",
+   "bytes": 399,
+   "sha256": "d6cca81dddfa3ef4fcef936454be3d46751e56f57c3aa49ff096629d3389800b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Studies/README.md",
+   "bytes": 181608,
+   "sha256": "7a28a0cef165726132a8187c882d622e5e61369aa224cfcc35b1a3518940d0e6"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Studies/Search_Studies_POST.yaml",
+   "bytes": 1447,
+   "sha256": "7923ea6c62c85a9c830882f354172280f9be947acd0f72413a82c823de458172"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Studies/Search_Studies_SearchResultsDbId_GET.yaml",
+   "bytes": 1575,
+   "sha256": "8fc35d9b4de3543aea309ad1c8c12f13e32e25a800ac6ff85bbc8c8d58cfcd37"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Studies/Studies_GET_POST.yaml",
+   "bytes": 5046,
+   "sha256": "3c1d2dca67773ea5119abd04bbb8c84aa53618e1209a52811b0c3b9ea405ba71"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Studies/Studies_StudyDbId_GET_PUT.yaml",
+   "bytes": 2485,
+   "sha256": "27ae1f186f4e7b3111a7f4f1406b35c94323af4a97713689a59544de966d3e6e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Studies/StudyTypes_GET.yaml",
+   "bytes": 1582,
+   "sha256": "73047d5cb4078fff20fc4612f28845f41a10fbf8f6f6c6b6f21620c3577de611"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Studies/Schemas/DataLink.yaml",
+   "bytes": 3226,
+   "sha256": "328a44c0432e199e323161a060f8f655cad50ecc0816bdbfad4bd960ca0cb210"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Studies/Schemas/EnvironmentParameter.yaml",
+   "bytes": 1710,
+   "sha256": "276773ebae54c70270729161a91f658984d2f15ecd251a05b58643c7a1b23b88"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Studies/Schemas/Study.yaml",
+   "bytes": 1096,
+   "sha256": "2d077d7fd4f76ba3f003a069ba9e33a9831ea4e980b8cd64427e73740334070f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Studies/Schemas/StudyNewRequest.yaml",
+   "bytes": 9375,
+   "sha256": "fde5fab869ce0fe7fe79303ebdc680c3165cd0101692efb76646cbb93584ffc4"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Studies/Schemas/StudySearchRequest.yaml",
+   "bytes": 2788,
+   "sha256": "a69aa1f62fcf1f1b60ad0e047e1523428b3663e39f82bff684f499dc46d8608a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Trials/GroupDescription.md",
+   "bytes": 203,
+   "sha256": "59b36f26213f9049e9aa9a34441e0bb93605be903530d5c6a450d0c0d7bbf4e9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Trials/README.md",
+   "bytes": 92054,
+   "sha256": "7e850b490521ed2db9250f88a98ed740ccaeea2221485741ac310e46b957b2de"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Trials/Search_Trials_POST.yaml",
+   "bytes": 1400,
+   "sha256": "42d5b3ef55afd2960887ef4ef0b0a0bb77fb9f8f52e1833acc27718547117c99"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Trials/Search_Trials_SearchResultsDbId_GET.yaml",
+   "bytes": 1570,
+   "sha256": "a3c07a4fd8aa9bdb1b6008c7626e2bab2ee48c4162b61ae547b009bcf09af32d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Trials/Trials_GET_POST.yaml",
+   "bytes": 5973,
+   "sha256": "9421f9e21085662faa3aa8a9af6e9ca2db4234a9d28669f9f380230ab860695b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Trials/Trials_TrialDbId_GET_PUT.yaml",
+   "bytes": 2242,
+   "sha256": "dfb80248248f6cc4742213fc0bf4bd9d510920cad4941035f7d2609c1309c555"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Trials/Schemas/Contact.yaml",
+   "bytes": 2090,
+   "sha256": "0ebc789669ac0785c7583f6c136af067a7dd10c8138f71cbf5c3ba8b8baab6b7"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Trials/Schemas/Trial.yaml",
+   "bytes": 1009,
+   "sha256": "6f9cbc5998184bdf85f8c5c668fce1c31513ba483fc6660351e716422f786b2c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Trials/Schemas/TrialNewRequest.yaml",
+   "bytes": 4930,
+   "sha256": "1071291f57d1c5053e7e5a4c03809fc1c23860f0c670442a7b0bf50ac9d5fd80"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Core/Trials/Schemas/TrialSearchRequest.yaml",
+   "bytes": 2936,
+   "sha256": "94c6425e67392d223da46d37860e4072222164be32af5af64e322aa03a40be19"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/README.md",
+   "bytes": 2687,
+   "sha256": "77996fedfc44fdfdf3c827bfe55b0f25b58a65d111e13117a67af731866af0a0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/swaggerMetaData.yaml",
+   "bytes": 6766,
+   "sha256": "dda83df60b2e342d3949a76fd0a54d75283a3d87e13ce9f52f3911cb3e85081a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/AlleleMatrix/AlleleMatrix_GET.yaml",
+   "bytes": 3316,
+   "sha256": "601b4ad5415332716df642350c47c7f24e6130b438d57d2c203abbab579062b6"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/AlleleMatrix/GroupDescription.md",
+   "bytes": 276,
+   "sha256": "131c8e7e57731f01bca75f634561b7f8fa0f515600b4c98e52e71cd9dc25b5ae"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/AlleleMatrix/README.md",
+   "bytes": 37361,
+   "sha256": "d5f7e0de067234a0f8006a3c57ad40d5b167781af05d6e20f80e04e716c8c429"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/AlleleMatrix/Search_AlleleMatrix_POST.yaml",
+   "bytes": 1902,
+   "sha256": "14ac788440fceffdae54e0c1403c6f94516b84b503317a04799f9f82bfd147e0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/AlleleMatrix/Search_AlleleMatrix_SearchResultsDbId_GET.yaml",
+   "bytes": 1904,
+   "sha256": "b558f7b76ce5405a99186be996db8eedba48a169cf96fb0dd050a60f541d2740"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/AlleleMatrix/Schemas/AlleleMatrix.yaml",
+   "bytes": 7522,
+   "sha256": "03332e383095aeb52ee4f376d669d7c3aab0264d805d9534bf6afb561b3af970"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/AlleleMatrix/Schemas/AlleleMatrixParameters.yaml",
+   "bytes": 3502,
+   "sha256": "6e3aeb9c9eab60a7be3d436929a5cd49461f4e605af1302eb2190167a8fa6ccd"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/AlleleMatrix/Schemas/AlleleMatrixSearchRequest.yaml",
+   "bytes": 5359,
+   "sha256": "76a940859e8a6e1ef93b83a6e21a23064974a3ddc8274c3d32fc41f502574cab"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Calls/Calls_GET_PUT.yaml",
+   "bytes": 3560,
+   "sha256": "097fdac2c18013432c871be27b3ff24b016a4cf7dda6757749f53bfe211428cb"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Calls/GroupDescription.md",
+   "bytes": 179,
+   "sha256": "bd0e02a4a1d825aa5583b60ea0ee6021081eff6067c6fbb227e37c8d28adf75c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Calls/README.md",
+   "bytes": 47213,
+   "sha256": "ec76a36722026d1d5ea234d75f7ed77f1b6a1240ffe2cc25e5a0d0a59f54d141"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Calls/Search_Calls_POST.yaml",
+   "bytes": 1704,
+   "sha256": "c265b8169a08a61a95bf942d2a71017001b2f7761cf0d61db1b084f472cdde53"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Calls/Search_Calls_SearchResultsDbId_GET.yaml",
+   "bytes": 1630,
+   "sha256": "2737b8708e0d4a2b1d0f0a7d0a3ca72af248c6368c459f7de7750ea6827cdaf7"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Calls/Schemas/Call.yaml",
+   "bytes": 4903,
+   "sha256": "5dd333801710c4b57f177975d40a95a3a6647316f3dc1773db8bdbab05832e2c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Calls/Schemas/CallsListResponse.yaml",
+   "bytes": 2123,
+   "sha256": "d819faaaf4cf2fe30b0c53dedb9b89f867b235e63acfd3f9329892c068e4a019"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Calls/Schemas/CallsSearchRequest.yaml",
+   "bytes": 1832,
+   "sha256": "1b9384538cb1809a7e4c3d5367f402cd5bf8b19659deaa5472bb454efe635d59"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Calls/Schemas/ListValue.yaml",
+   "bytes": 1080,
+   "sha256": "edeb8999e0ea37b5aa3eae8ea6ad047b491e2e62d77c4648a12df3b5a9e80387"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/CallSets/CallSets_CallSetId_Calls_GET.yaml",
+   "bytes": 1918,
+   "sha256": "d9c4dafeb05441b97acd8fde62139574a47db993555f41d0e915737deb2d78bd"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/CallSets/CallSets_CallSetId_GET.yaml",
+   "bytes": 1363,
+   "sha256": "2cc0a79e53ae82c72dfa9572c455a3517696d53302866373cbf64f1d57ed2b35"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/CallSets/CallSets_GET.yaml",
+   "bytes": 1845,
+   "sha256": "ec9113f648a238891500c763223286e05b724723da55ce6f3d3063e7b9e079d8"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/CallSets/GroupDescription.md",
+   "bytes": 462,
+   "sha256": "bf366f7962552b0e57f3f677b5f01ea66eba1fd6db7c4958ba809ee17490f8c9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/CallSets/README.md",
+   "bytes": 38792,
+   "sha256": "91643779adb6f5727edaedbcb8637355e0604f52cedd718a10d224a651d718b9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/CallSets/Search_CallSets_POST.yaml",
+   "bytes": 1461,
+   "sha256": "e26e494c9bf3a11d7fd20aa3cb0f36b34ee2981b83776db3e5a8f002216a795e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/CallSets/Search_CallSets_SearchResultsDbId_GET.yaml",
+   "bytes": 1581,
+   "sha256": "087e7e794b796d76f1594fc8d33ed086ef33bc99a62ad24dea27ff8d0dba8c2d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/CallSets/Schemas/CallSet.yaml",
+   "bytes": 2108,
+   "sha256": "02e4f9de0cc95d126f5064e6247c68989517bf72e4fb7996f05a73312570fc3d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/CallSets/Schemas/CallSetsListResponse.yaml",
+   "bytes": 1245,
+   "sha256": "acb0dc69b044c8703648cc5c680d26fdfdc9340f1f1d6d4c2bbda1af16d0a728"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/CallSets/Schemas/CallSetsSearchRequest.yaml",
+   "bytes": 2028,
+   "sha256": "ce2f035e296a7b1a4b51480da6687acb355166d613420683ea08d7f2690fde2b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/GenomeMaps/GroupDescription.md",
+   "bytes": 490,
+   "sha256": "19b2f2318300a9f60bbf9e9b22234497de97be9f32b12df79187cced0c55332c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/GenomeMaps/Maps_GET.yaml",
+   "bytes": 2703,
+   "sha256": "fe4b8a02950a59614a6fec00176c1f1c6f61e0863639bf1ce614ae3a7bb9551b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/GenomeMaps/Maps_MapDbId_GET.yaml",
+   "bytes": 1403,
+   "sha256": "076796bf2fa48e0b940e36d082a2a0a1629d6dd064f8fcd9f255f2cf0f02b330"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/GenomeMaps/Maps_MapDbId_LinkageGroups_GET.yaml",
+   "bytes": 2233,
+   "sha256": "f4ee586775a8875640272c16afa0d0b5f111b9074b3028b564d5b7861951e85a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/GenomeMaps/MarkerPositions_GET.yaml",
+   "bytes": 2828,
+   "sha256": "335485093312cc513a7ee32dbb083e22fe6e8bfd008e34f1c71ec982b7721537"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/GenomeMaps/README.md",
+   "bytes": 28215,
+   "sha256": "adf8abf1d477d678bed394146bb5ed649e077bac946525c4746f36969fa96e38"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/GenomeMaps/Search_MarkerPositions_POST.yaml",
+   "bytes": 1461,
+   "sha256": "47d2fddf21dbc6f6f978d264727f19fc79db7d1a9c2711ab3c92c3373e8e1527"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/GenomeMaps/Search_MarkerPositions_SearchResultsDbId_GET.yaml",
+   "bytes": 1622,
+   "sha256": "8895688a4e78706a76c37bc6a961ceb98fb1e8793426223732eeaaabdb0eba7e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/GenomeMaps/Schemas/GenomeMap.yaml",
+   "bytes": 2819,
+   "sha256": "4d27b4e8b84b88cc2427d45bf037f71cefa0e817aeb641a61c55504c271f1ab4"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/GenomeMaps/Schemas/LinkageGroup.yaml",
+   "bytes": 1300,
+   "sha256": "852fe109a02057f7415a3f37e416857b43778e60e73a795344cdcd6e07e227d0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/GenomeMaps/Schemas/MarkerPosition.yaml",
+   "bytes": 2106,
+   "sha256": "a8eb446e1043380e20721d7d8e7ad32365a23e4f75ad789884c25e0c45ceb113"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/GenomeMaps/Schemas/MarkerPositionSearchRequest.yaml",
+   "bytes": 1397,
+   "sha256": "6d8e0ae4f25e74b08080ef28f383354e66cfb59bf53257a211bc896db0ab372f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Plates/GroupDescription.md",
+   "bytes": 210,
+   "sha256": "e33f058b93ba8e43a3dde68ab15a02ba1d316934ebe5d6af9b2477b469f1a7d8"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Plates/Plates_GET_POST_PUT.yaml",
+   "bytes": 5719,
+   "sha256": "58dc0aa95fd80f7d3f7c7a21117e3953484a8e115fdfe9dfb322d77bfd6d0d72"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Plates/Plates_PlateDbId_GET.yaml",
+   "bytes": 1456,
+   "sha256": "c0cf1d44acc2a5d1fccda4ff69e62d031dad47ef27aae01a81e0bf194b304e14"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Plates/README.md",
+   "bytes": 44261,
+   "sha256": "7ccc2ae8173e662faaaed27049c1255f7d96397144d0db6b0fff5a431bb96cde"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Plates/Search_Plates_POST.yaml",
+   "bytes": 1400,
+   "sha256": "3e663e3d9002de5b997fb9a92fa26123a446c87f4071f99df438d87935601cf8"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Plates/Search_Plates_SearchResultsDbId_GET.yaml",
+   "bytes": 1570,
+   "sha256": "38b872ed97d87362de8e0ca3432eac0f3cee828ec259aa7a7853a0b0e91fd13b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Plates/Schemas/Plate.yaml",
+   "bytes": 913,
+   "sha256": "b139755bf55a7925aa1271bac28f06b2b6399bb02517dcee365f32bbbd3dfbc9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Plates/Schemas/PlateNewRequest.yaml",
+   "bytes": 1874,
+   "sha256": "adb95fa9287c56260f41c7c4efd20774279a900eb81167450e5e479c9afd76f0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Plates/Schemas/PlateSearchRequest.yaml",
+   "bytes": 2591,
+   "sha256": "8093ea5d968e21962398a73e54888dade711e05e81eea3ac70ee5038e25ea00f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/References/GroupDescription.md",
+   "bytes": 615,
+   "sha256": "50d11cd0edd92952a91fc6d3e51ed63c236e2849d2451221f385ede41a49404a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/References/README.md",
+   "bytes": 46455,
+   "sha256": "775ac3b94c4d330e29cc6afdf3e10fc133a416e63375a2b25ef8e00d6886ad8c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/References/References_GET.yaml",
+   "bytes": 3852,
+   "sha256": "4091545f3a3898c0a1e69f54b8a2d8867d9cb33211b977ee6b11b19aac54165d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/References/References_ReferenceId_Bases_GET.yaml",
+   "bytes": 2499,
+   "sha256": "f99d63d40439ec602861775100d91bed9af8679401105b8103c8ae6e496cc482"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/References/References_ReferenceId_GET.yaml",
+   "bytes": 1474,
+   "sha256": "17cb149010bb154af35208d04df71bb1a845b1379dd0bde352c1485dad5dc0d8"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/References/Search_References_POST.yaml",
+   "bytes": 1516,
+   "sha256": "993fb30d54bd12a8f6036970d5064554a9fed36e55cbd5ae7734763450de2bea"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/References/Search_References_SearchResultsDbId_GET.yaml",
+   "bytes": 1634,
+   "sha256": "2bbf43f97a13900cf3e1f49b671a1b5ce8a5ef5f1815cd7051bddca02f45af09"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/References/Schemas/OntologyTerm.yaml",
+   "bytes": 754,
+   "sha256": "9c272fb56a64ab7e56e1a49519dd71fe8db1f0ffa29cb492e8472ab402af7c4b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/References/Schemas/Reference.yaml",
+   "bytes": 4436,
+   "sha256": "4e23b5cb9d006070ef42c9e079692e0f90a3adff567c2f6c0d0f0381e7847b64"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/References/Schemas/ReferenceBases.yaml",
+   "bytes": 1243,
+   "sha256": "f205c12c1023f5e0fff645e5c03dfc544190a1f88eb589676bbb1cd576572071"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/References/Schemas/ReferencesSearchRequest.yaml",
+   "bytes": 2683,
+   "sha256": "4e7e0062bcf13dfd7b8402ff37ebf7666f06590c9f72abd6e36b9e30a851038b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/ReferenceSets/GroupDescription.md",
+   "bytes": 618,
+   "sha256": "8651fc2201a85fd55eb30ead5ed47576be9989123d7fa29519d61147989fe184"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/ReferenceSets/README.md",
+   "bytes": 39518,
+   "sha256": "894394a247755638db2f35d43e7807a6f2903c5a4d7b4dbeb492babc113dcd07"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/ReferenceSets/ReferenceSets_GET.yaml",
+   "bytes": 3183,
+   "sha256": "fd98943d975de1249512ab85e6da77046a91700e6dd9aa29705b4299370e71b6"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/ReferenceSets/ReferenceSets_RefernceSetId_GET.yaml",
+   "bytes": 1412,
+   "sha256": "2212fe7afcd2f13aebcdb91a8048a7ecc17800d180950756980d34ec64ff1031"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/ReferenceSets/Search_ReferenceSets_POST.yaml",
+   "bytes": 1513,
+   "sha256": "b2c4e52af11f309ed252cef2ce60a49667cc6ed42e9ef77eec416cf39aaec165"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/ReferenceSets/Search_ReferenceSets_SearchResultsDbId_GET.yaml",
+   "bytes": 1653,
+   "sha256": "53faf9dbe4ddf4286b29766a8b1b5dd1d0fe05322ceab791c4ffa5f57baf9f5a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/ReferenceSets/Schemas/ReferenceSet.yaml",
+   "bytes": 3831,
+   "sha256": "4dbf2a70815b25aae589e820f90feee992a9ec625558a218fa95f7cd9c20b155"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/ReferenceSets/Schemas/ReferenceSetsSearchRequest.yaml",
+   "bytes": 1853,
+   "sha256": "56f71f30ea80bba33015acd18a24a3d9d2f450e443d6f9febbba85c71f0c63c8"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Samples/GroupDescription.md",
+   "bytes": 393,
+   "sha256": "d0b470272c0b5e9cbb13fca9aefbc4967fbf65b011aadb36c7e4ced5004ef961"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Samples/README.md",
+   "bytes": 80012,
+   "sha256": "5f4c3174770f5a2c5423f3e740aebff74f1737da8a979caed502c6f1cca4a247"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Samples/Samples_GET_POST_PUT.yaml",
+   "bytes": 6820,
+   "sha256": "a949d6de705fff030cfbbeeddd1f781293cd56a436ad8c8a9f82c8f301df5b30"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Samples/Samples_SampleDbId_GET_PUT.yaml",
+   "bytes": 2451,
+   "sha256": "9a8b4fb9250c713cc98cb3657f5d040200b5e4555702fd8e704031c0b803c285"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Samples/Search_Samples_POST.yaml",
+   "bytes": 1407,
+   "sha256": "04a62825431776cf1a6f66b691ce5527d5511da628b804dfd5701c8437bba8bb"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Samples/Search_Samples_SearchResultsDbId_GET.yaml",
+   "bytes": 1576,
+   "sha256": "e0c9b456ba6fc9e0e7a3612ce578cac2fa5f4575c8f2218ed1960f2ef110a0cc"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Samples/Schemas/Sample.yaml",
+   "bytes": 895,
+   "sha256": "ea322648c5f0427954e269ab8e5681b8ce3437d345dc049cd0f5e8d4b77c3dae"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Samples/Schemas/SampleNewRequest.yaml",
+   "bytes": 5062,
+   "sha256": "98e52be50a5c78d4e88b6b55d0b9209239224b5c8903830c09504cf241ac0c76"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Samples/Schemas/SampleSearchRequest.yaml",
+   "bytes": 2360,
+   "sha256": "2faa990c2e5af0b3665fa5a784406138da15c6e97362c953e444e15009526730"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Variants/GroupDescription.md",
+   "bytes": 251,
+   "sha256": "8607c05dc00ccb68d9fa3a487f5f471307777ded1b7c26102bca1d2982fe935d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Variants/README.md",
+   "bytes": 57733,
+   "sha256": "ce2367f7c417c1d0c64aaa44fe66c982fb74afa8d4c540efb0a4b30a17f6d990"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Variants/Search_Variants_POST.yaml",
+   "bytes": 1727,
+   "sha256": "ee1eb033220d6872b168077202b237d32645b52bcab313fe4d128e3ef16332ae"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Variants/Search_Variants_SearchResultsDbId_GET.yaml",
+   "bytes": 1646,
+   "sha256": "217bc365c147285cf35e4977719f1c9b55e1d36e02abbc2f4006092a34e5deae"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Variants/Variants_GET.yaml",
+   "bytes": 1711,
+   "sha256": "e8640fd331e33a8dc9bc57ba9e579ecb17c6c64c57e739a8182c141e233dd8cb"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Variants/Variants_VariantId_Calls_GET.yaml",
+   "bytes": 2027,
+   "sha256": "a9ccb00a03618c9112304ccc49d6e3355df77286cc793940e816e12912c8b4ba"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Variants/Variants_VariantId_GET.yaml",
+   "bytes": 1385,
+   "sha256": "d8102ae17ab1127a120ed495f4ac9b461ee9b17dea0b3a330922e7b8b2157b2d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Variants/Schemas/Variant.yaml",
+   "bytes": 6630,
+   "sha256": "ccd98c35a48ff80fe5716d1bc680c7497e27432a9bcdc80560fe59379b75f901"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Variants/Schemas/VariantsListResponse.yaml",
+   "bytes": 1260,
+   "sha256": "471c39f40ccef4576cd7e0a8038d929988d48c3d1c51d100584940a178c871b4"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/Variants/Schemas/VariantsSearchRequest.yaml",
+   "bytes": 3001,
+   "sha256": "ac031f53df7887a55aa394eb25e453d002304596343662d8a4c043c9302de726"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/GroupDescription.md",
+   "bytes": 20,
+   "sha256": "2e28f1b2a142bbdb1984c590430337549aad50fa512bfd578614a6cf9343dedf"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/README.md",
+   "bytes": 89576,
+   "sha256": "05a7ddf347a92866807022fec616732c9bf6d37160cd6e4c6ffc7e50c8339bd6"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/Search_VariantSets_POST.yaml",
+   "bytes": 1484,
+   "sha256": "d0d1a968fb6e4e880419844da13884a1c5cafb301edfa83a6cd975676d445d34"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/Search_VariantSets_SearchResultsDbId_GET.yaml",
+   "bytes": 1601,
+   "sha256": "6a9a73467ddf1c962be51b8a9100c3a1a65419be4a1eddc8776dd501762439d9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/VariantSets_Extract_POST.yaml",
+   "bytes": 1569,
+   "sha256": "77bb1a61b3a394975998bc4f330eb9dcdcc12a138bc10af824ffd369b1e65c11"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/VariantSets_GET.yaml",
+   "bytes": 3087,
+   "sha256": "803af78d14b6e219444e8dbc210bef1cc12d79d62d399736c343794f41a196a3"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/VariantSets_VariantSetId_CallSets_GET.yaml",
+   "bytes": 1407,
+   "sha256": "5e961ae29761260d5100aa2bca118de1df3e6bf389b1d1df8c4fabf19b6cd8d9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/VariantSets_VariantSetId_Calls_GET.yaml",
+   "bytes": 1902,
+   "sha256": "e976302edf1a37fe64586cf8908b109c46685a432daa388e5e1b60c6867c6665"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/VariantSets_VariantSetId_GET.yaml",
+   "bytes": 1378,
+   "sha256": "99497ec25669d75e7216a78c9ef4453c092a3bfd2ba561e35e058d6709f219a9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/VariantSets_VariantSetId_Variants_GET.yaml",
+   "bytes": 1246,
+   "sha256": "00f6b55236440447134b767ad5aadb16ac987eee74b097d78b7afd7f9a35a649"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/Schemas/Analysis.yaml",
+   "bytes": 1616,
+   "sha256": "9489e395cd446362eab5865cfb25d90dc6301e4137c3c3003d752383abc15b25"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/Schemas/AvailableFormat.yaml",
+   "bytes": 2077,
+   "sha256": "8e2dcdb34b40efb350c04823bb5a56091adbab9ae337ddf6d499c1dc9793bb5a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/Schemas/VariantSet.yaml",
+   "bytes": 4188,
+   "sha256": "209d28562d529a5005a566cf0a0a9e6172d9a6f4dee25eff33178c84d9be6da7"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/Schemas/VariantSetsExtractRequest.yaml",
+   "bytes": 1544,
+   "sha256": "ff2d88bb07efc8e06dac642e6e45953dbcde668f99867962f1a641b82f98ec82"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VariantSets/Schemas/VariantSetsSearchRequest.yaml",
+   "bytes": 1690,
+   "sha256": "84f4e4f30c9670a640521224b74144de54de040764c97d026e07f4ecfd84237e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/GroupDescription.md",
+   "bytes": 386,
+   "sha256": "8144792bb5a750f3488f2b0ec991784e9d1527b9b87c7ff99a99ceaa06b386d5"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/README.md",
+   "bytes": 65162,
+   "sha256": "e0335777d2b3ee66937093980d25ffd737dd519db97512b678140bba0b40dd9a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Vendor_Orders_GET_POST.yaml",
+   "bytes": 3325,
+   "sha256": "92c42cef14e9e06cea5d0b68f29a49f12cd8b52507d334d3bf168689ca3a340c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Vendor_Orders_OrderId_Plates_GET.yaml",
+   "bytes": 2119,
+   "sha256": "c7f9e6a6c20b79ef42981023ba4b2f4176c74881639c69ee52294fafe5065337"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Vendor_Orders_OrderId_Results_GET.yaml",
+   "bytes": 2122,
+   "sha256": "36dd2beef26ce53f7a4a31da985284a7bcd32c5f2e888b8398a54c9efd9b9472"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Vendor_Orders_OrderId_Status_GET.yaml",
+   "bytes": 1687,
+   "sha256": "50a7f64352325e26e64c888b50c35d59ff6ffc8d8477382ccaab225124b67c74"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Vendor_Plates_POST.yaml",
+   "bytes": 1274,
+   "sha256": "39c2b2888c063ca5aef6117f2fbd63391ef57a71150b3ff91fec3aec26104f07"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Vendor_Plates_SubmissionId_GET.yaml",
+   "bytes": 1470,
+   "sha256": "4b52baed29838f2c374d8ce462e6e3adb779c5aee9214464940cb73d43ce7f43"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Vendor_Specifications_GET.yaml",
+   "bytes": 927,
+   "sha256": "be0d901409a901fe00b0155987f0f4d124baa30f4db66b1aae0c80e21b642479"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/PlateFormat.yaml",
+   "bytes": 301,
+   "sha256": "45857a56e63d5f7f08ebeca26022dbaaefe0a53ccc485c0da40139e98d765e6d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/VendorContact.yaml",
+   "bytes": 1731,
+   "sha256": "2b9a9955a08f0b5619e50f61c51ab7dd7d40d5ec16ca9613b2a2f59571a89e35"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/VendorOrder.yaml",
+   "bytes": 1742,
+   "sha256": "82e7e2ca5bed5ef1ca1effcf3cd776decb9390ea73dd83dfe6c74d465cbadb30"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/VendorOrderSubmission.yaml",
+   "bytes": 1358,
+   "sha256": "31231ec45b36a651f6789a9ce6ac07c22fd5bd7698985713c7d814ac617690ff"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/VendorOrderSubmissionRequest.yaml",
+   "bytes": 1254,
+   "sha256": "b44c8d2a14593070b8c9678443a194064c9e30a36089753ff8ce607bd69d9bc1"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/VendorPlate.yaml",
+   "bytes": 767,
+   "sha256": "0dd054e10ccd3a81a6fde72a50d8354dc55068bb81c52631c212b1a3822e74fd"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/VendorPlateSubmission.yaml",
+   "bytes": 1526,
+   "sha256": "44d1c79dfe9cb8c759612c32ec887fa9ce456733ffe023e424f175c8ca6afc9d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/VendorPlateSubmissionId.yaml",
+   "bytes": 432,
+   "sha256": "86b6fdb6d1b8749ca9b33cbaab45c25688dd57b9f374c689b28e22b881442517"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/VendorPlateSubmissionRequest.yaml",
+   "bytes": 1835,
+   "sha256": "9f5cfa74c54156050ab820b39eea4cb28dc06dbc9a0ae0569a9019e39f0c8cdb"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/VendorResultFile.yaml",
+   "bytes": 1420,
+   "sha256": "82a2dba19d7f679130f5f03cb1bf02df2d6cceaec71a0508f53aeac1f1b20c48"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/VendorSample.yaml",
+   "bytes": 2658,
+   "sha256": "dff00ac7ee7ac19c235e575e109e5512d5816754954354487c3fb7b090cf5319"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/VendorSpecification.yaml",
+   "bytes": 795,
+   "sha256": "b15edb91e935169eb2ad5134c881f32e1f8e1af432a0b55f3feaecd80034476e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Genotyping/VendorSamples/Schemas/VendorSpecificationService.yaml",
+   "bytes": 2074,
+   "sha256": "f7541ab58fd23099a4e71e74ee86dc071cafd2bea60b51313fe508756d12a9ac"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/README.md",
+   "bytes": 2686,
+   "sha256": "3eb515e3e6acf25ad4a636ede0e7c45c8721c877990586868209da3f3b85e7d4"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/swaggerMetaData.yaml",
+   "bytes": 5970,
+   "sha256": "0bb0edadf84f686b73569fc800be1385cf3951c06e56c83e7ea59a670394aa1d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Crosses/Crosses_GET_POST_PUT.yaml",
+   "bytes": 6399,
+   "sha256": "525b5617978f991e40572d81715a3a07985e6ce4bac6b3e89e11eefb195aef03"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Crosses/GroupDescription.md",
+   "bytes": 17,
+   "sha256": "248ceffbe5eb99e659fac693c599641453118b14901c5601720aa63735878d0a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Crosses/README.md",
+   "bytes": 37548,
+   "sha256": "c22add00cc5b12bb38e453f6bc687ce94e1e70a966ee692a8d9a1e33761cc825"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Crosses/Schemas/Cross.yaml",
+   "bytes": 756,
+   "sha256": "39af974912faea68e70b45fd3f8f97dfb84e6dae81028a26994e67d96e4db621"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Crosses/Schemas/CrossNewRequest.yaml",
+   "bytes": 3696,
+   "sha256": "170536d7f1adacaaed82e76a47aa43d99b056fffea3ac75672bd8c4754fca3b7"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Crosses/Schemas/CrossParent.yaml",
+   "bytes": 1085,
+   "sha256": "430381fda62e382cd85e9b54bc922ffbd796e1f87130feeb97e51253dfba3d5b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/CrossingProjects/CrossingProjects_CrossingProjectDbId_GET_PUT.yaml",
+   "bytes": 2443,
+   "sha256": "b5c501653e570587db091a905b44c8b457123b084c34d3004b372cffd9e70024"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/CrossingProjects/CrossingProjects_GET_POST.yaml",
+   "bytes": 3592,
+   "sha256": "d89603405a3d8be0969672aeba6c1d7b555446f9860a888dc0a322bb7e4f91df"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/CrossingProjects/GroupDescription.md",
+   "bytes": 27,
+   "sha256": "f85436055b1539ad32c65691b888acc466d10b76f9288726a3ee5898eb2890cf"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/CrossingProjects/README.md",
+   "bytes": 34517,
+   "sha256": "c72c306cf878038e42fa65bacb423d5aad09b2b9d3c376eceef59ba610288088"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/CrossingProjects/Schemas/CrossingProject.yaml",
+   "bytes": 747,
+   "sha256": "903899a37b5f2da96f153b600275dc8ccbc282280df782d185c4ce3ee067fa9f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/CrossingProjects/Schemas/CrossingProjectNewRequest.yaml",
+   "bytes": 1995,
+   "sha256": "61bd735b8966900a71cbebe588cbd42be20cae697dd378647245d859af435b62"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/BreedingMethods_BreedingMethodDbId_GET.yaml",
+   "bytes": 1431,
+   "sha256": "dda9436aa90c41c62341d5eab96075c7894fccc60aa16ecf25fdbeb3ef36a50f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/BreedingMethods_GET.yaml",
+   "bytes": 1833,
+   "sha256": "c88b4a8e1d746838c4a891745fe4e5955b961fbe53dbc814544522736cc7ee04"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Germplasm_GermplasmDbId_GET_PUT.yaml",
+   "bytes": 2548,
+   "sha256": "2176202e6d60bb849dadea549ac723b3496f7b887dc80c2fd1c3636dc0256ac1"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Germplasm_GermplasmDbId_MCPD_GET.yaml",
+   "bytes": 1812,
+   "sha256": "fbb47cfcb2173cfdbde5d9914760114f9ca6b2bbf08005de8bb4f3cf5ff0daac"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Germplasm_GermplasmDbId_Pedigree_GET.yaml",
+   "bytes": 2009,
+   "sha256": "dd01113686f0b404f8544052da0b3663ada899ba8efab45ec92ffe7bb397f054"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Germplasm_GermplasmDbId_Progeny_GET.yaml",
+   "bytes": 1916,
+   "sha256": "213440e96fcd2f9ce0bf48db327709e47c99d22897ca32caa2795cb6ee889fc1"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Germplasm_GET_POST.yaml",
+   "bytes": 5022,
+   "sha256": "fcbd0688f6011faf86b1c0e04ceda84f0cf5bf64f8b1320c04b0d318087b2ed9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/GroupDescription.md",
+   "bytes": 76,
+   "sha256": "ddfa1d085fdceb57eab793ea6d1b41bb5d899810923a39be0394c13455c8e65a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/README.md",
+   "bytes": 222912,
+   "sha256": "3761d87daf2c4ead3054883f33e45f08178375d89859d07a3872ece375692e52"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Search_Germplasm_POST.yaml",
+   "bytes": 1423,
+   "sha256": "01a50e60c317de2546019dd71f0da0e4405dbb6c7e7a0eb96b8e03e51a7c8e3a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Search_Germplasm_SearchResultsDbId_GET.yaml",
+   "bytes": 1589,
+   "sha256": "126977a4310687ace1a28b8e5e96930867a7aa0ac851441392a5cf47ef2617a0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Schemas/BreedingMethod.yaml",
+   "bytes": 1089,
+   "sha256": "1dc073231ab10b79d78c550f908ab4e638fde6d72b759a8bff5e2893cfff897a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Schemas/Germplasm.yaml",
+   "bytes": 1481,
+   "sha256": "2750caea1200612ebbcc38717f5d53d507d0d309f03ec2a2ecd3252450c11014"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Schemas/GermplasmMCPD.yaml",
+   "bytes": 22562,
+   "sha256": "e5128fff0c56b9e11cd9ba0b7ca887793e4141323c977065412c1ae4f0de5d4d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Schemas/GermplasmNewRequest.yaml",
+   "bytes": 17362,
+   "sha256": "da0b9fe53902923a305e0bc179b35563856e1accdf4861fe8660c857f7410ce5"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Schemas/GermplasmOrigin.yaml",
+   "bytes": 875,
+   "sha256": "d2a6df46648d719eca3feeb7b515b690e815b973eecb3cc00fad64d2c71306d6"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Schemas/GermplasmSearchRequest.yaml",
+   "bytes": 4121,
+   "sha256": "166c26f5b41891335e2b8be4765b8508f16aad9c86e74cd6b311b187157f4da2"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Schemas/ParentTypeDEP.yaml",
+   "bytes": 958,
+   "sha256": "d883f7e4b0cb0cb396786f41b6177d90cac376de19c4f0864be109a46e0b9724"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Schemas/PedigreeNodeDEP.yaml",
+   "bytes": 2708,
+   "sha256": "131d5e89c602084b5ebb2eb9f5f01a3ba740696490b443df35599e2aabfd95f9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Schemas/ProgenyNodeDEP.yaml",
+   "bytes": 1551,
+   "sha256": "ef2dd8ff0f21eea0d3fe8e47c3f8c7fc7eb8820e1fd71f77d071084385aa061e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm/Schemas/TaxonID.yaml",
+   "bytes": 499,
+   "sha256": "56ffa8cc56b89fa0aeb8c78f6f846139d6526b9537238c9fc9d8b35a1f8e9083"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/Attributes_AttributeDbId_GET_PUT.yaml",
+   "bytes": 2413,
+   "sha256": "0b72b513a937600045aefac40559d5f91668b0249b5562bc69f8afa2442c0620"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/Attributes_Categories_GET.yaml",
+   "bytes": 1933,
+   "sha256": "87acdb932d82cbec2710b2c6af3cd3d8d53ba5c260b0e293715f560012403284"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/Attributes_GET_POST.yaml",
+   "bytes": 4135,
+   "sha256": "54f4dc6f562ebd45b970043ebad33ae740ae94e0c723927691f4cbec9d32eba3"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/GroupDescription.md",
+   "bytes": 333,
+   "sha256": "2b181f8c277246a64f940fa90c58fb5587134f475f3c7582ca2f3d04a5be3dbf"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/README.md",
+   "bytes": 134540,
+   "sha256": "a05bed635754767f13cdfec7a2e0ecf4d1e0b430251eb32a23c7279e2c872518"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/Search_Attributes_POST.yaml",
+   "bytes": 1476,
+   "sha256": "ebb2bfd1a2577292f6cab3af7d138b7953fb440af3a8ea3615a0b56bcb3d8962"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/Search_Attributes_SearchResultsDbId_GET.yaml",
+   "bytes": 1633,
+   "sha256": "ca466d03dcd7beb2dcb105ca92ebe6592d0a1e741c3a3effdea7e1af08954979"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/Schemas/GermplasmAttribute.yaml",
+   "bytes": 790,
+   "sha256": "74a4df28142465027b9104c7889171286b803952a88fb440b481f786b6f9d270"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/Schemas/GermplasmAttributeNewRequest.yaml",
+   "bytes": 1018,
+   "sha256": "951642ecfb85f0ca17cafe53404bf5fd9f4d82d1e84e15e8119a52a95647b80d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/Schemas/GermplasmAttributeSearchRequest.yaml",
+   "bytes": 1436,
+   "sha256": "866e88936de76720b6aaf711176ccd97ce4ff2a367f091221fde04671f8f23df"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/Schemas/Method.yaml",
+   "bytes": 443,
+   "sha256": "29ce2d38aafb64ff46ab1a9e851a993ee41168326eb35e9f0c4e0e8bbc121692"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/Schemas/Scale.yaml",
+   "bytes": 592,
+   "sha256": "28c5fc187e66c6f4c9bc72d49f0952df2b13001e4b99bcabebd3a81d21715fe7"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attributes/Schemas/Trait.yaml",
+   "bytes": 455,
+   "sha256": "c9b59c6ca6053a3b3b5d0a5e50085ab8b5a57e41c21f1d6d258fb8d2ff9cd039"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attribute_Values/AttributesValues_GET_POST.yaml",
+   "bytes": 3520,
+   "sha256": "1c1540082fcaba9f99fdbd0abb02df7514562596e80c95f2eade77c29309f330"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attribute_Values/AttributeValues_AttributeValueDbId_GET_PUT.yaml",
+   "bytes": 2499,
+   "sha256": "9e48b6446356c28b4f6d86435a13eedf85a267fa5a9a9725383dd407eab11535"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attribute_Values/GroupDescription.md",
+   "bytes": 339,
+   "sha256": "e48db7fd2a064a4ec6e349b8212984dcca278d2c37734f314abc5e8607b9821a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attribute_Values/README.md",
+   "bytes": 44613,
+   "sha256": "de0a559150026d2bdc8c37a96f6c0fa56f01063120c9247fca10290651c32b79"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attribute_Values/Search_AttributeValues_POST.yaml",
+   "bytes": 1513,
+   "sha256": "46654a3cb3516aabdf8db4fc8d4e02085851f4dee3badafdb6189c29f62076cb"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attribute_Values/Search_AttributeValues_SearchResultsDbId_GET.yaml",
+   "bytes": 1665,
+   "sha256": "af0fbb8a0966829a54f655a6db978e108440e554a4dee071be25cbd5fe9abda9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attribute_Values/Schemas/GermplasmAttributeValue.yaml",
+   "bytes": 835,
+   "sha256": "2965258999a98403bc5bd0b4b9478d63a5728ee150dbc1a846b6fea07e947372"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attribute_Values/Schemas/GermplasmAttributeValueNewRequest.yaml",
+   "bytes": 1776,
+   "sha256": "e32dac13eeabed5f66e66e3b48f992cad4dffa5aa58cb1cf101ae0354cd915c0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Germplasm_Attribute_Values/Schemas/GermplasmAttributeValueSearchRequest.yaml",
+   "bytes": 2768,
+   "sha256": "fbe9ccb7f0df8104d912f89ef9ac33a2b1471488e0279dd2ca7d83bc4a8cc317"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Pedigree/GroupDescription.md",
+   "bytes": 415,
+   "sha256": "9dae8997eda9c03954da1cd3dc31773517183b838d449d5abf8ecc448bd0766a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Pedigree/Pedigree_GET_POST_PUT.yaml",
+   "bytes": 9056,
+   "sha256": "fc2d4f79556174affa773592ad4e4b82950b20f4dfd594cd64b85f12160b8b1d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Pedigree/README.md",
+   "bytes": 91911,
+   "sha256": "aaabf055c988e0fc2a3c1ed47965c8102f9abf457b3f7fc6fdf26ed9e0c3380a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Pedigree/Search_Pedigree_POST.yaml",
+   "bytes": 1417,
+   "sha256": "b32751e2522dfb664a9df4bf382573769986b14629e81c65e08dd98f1f9b3e40"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Pedigree/Search_Pedigree_SearchResultsDbId_GET.yaml",
+   "bytes": 1584,
+   "sha256": "194d19d2b90adf94a9478d877f24a321920b70e7c14156bc8e5d7e6e1862cf8a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Pedigree/Schemas/ParentType.yaml",
+   "bytes": 955,
+   "sha256": "e83e54403e1ad1969f0e61b6528eb5fc3a8730854f62193f71243d1ffe8e317a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Pedigree/Schemas/PedigreeNode.yaml",
+   "bytes": 8170,
+   "sha256": "600a9aac0e1c254096ac84b50f632417c06e89259f6796e530575fb8fb7ce35f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/Pedigree/Schemas/PedigreeSearchRequest.yaml",
+   "bytes": 4989,
+   "sha256": "1012fdffc8642b33780c416562530dc84b7077629449d9ff348b9dc5ecbccd8d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/PlannedCrosses/GroupDescription.md",
+   "bytes": 25,
+   "sha256": "ea72f51dd0c5f79494cd1d8a30e3b51d100b2d4ce27f061d095f8ea4a92b9639"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/PlannedCrosses/PlannedCrosses_GET_POST_PUT.yaml",
+   "bytes": 6952,
+   "sha256": "6e5d20b092e6d2eef76006c2de22a0c7c3cba0e1c3a75af25fde919225a8103e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/PlannedCrosses/README.md",
+   "bytes": 29762,
+   "sha256": "321fd418f716e3993e7f31bd98e6da10c7eb1492e48c9a6973814a7725340c7f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/PlannedCrosses/Schemas/PlannedCross.yaml",
+   "bytes": 788,
+   "sha256": "a24da45f87b03dad149b673df7960edfe1a0e9c3134eb86de260f49a8a71bc08"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/PlannedCrosses/Schemas/PlannedCrossNewRequest.yaml",
+   "bytes": 1986,
+   "sha256": "18b7757d7c5c5a569abe1580a23470564b7c228b96e34f2182f7514c01c6d87d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/SeedLots/GroupDescription.md",
+   "bytes": 18,
+   "sha256": "d0bd0585177d44d93da0227a8e9ed71885c2c5cbe4ddde4df3b40a5be9ceae46"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/SeedLots/README.md",
+   "bytes": 65036,
+   "sha256": "0587fa14ce7cbb2bdb9c9578bb101176fa5cfad556c55e4ee48432085525384e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/SeedLots/SeedLots_GET_POST.yaml",
+   "bytes": 3490,
+   "sha256": "a96fdf06d8ded4c8e97125284e0f2f800b1e2701e825e7a5dc29ab027c422cd4"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/SeedLots/SeedLots_SeedLotDbId_GET_PUT.yaml",
+   "bytes": 2271,
+   "sha256": "3896471f813b659a6e2c9a6618943fa46127198bf825fbc7e23822d0450a3395"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/SeedLots/SeedLots_SeedLotDbId_Transactions_GET.yaml",
+   "bytes": 1559,
+   "sha256": "224fa44431ff05365423ff7731140b9651879667566b59f5fe0a7cd85d7787ba"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/SeedLots/SeedLots_Transactions_GET_POST.yaml",
+   "bytes": 3721,
+   "sha256": "66a4cbba62d6210a0b72a7ca97b62df32ecf821ae29cfb16476515988a83dfa2"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/SeedLots/Schemas/SeedLot.yaml",
+   "bytes": 807,
+   "sha256": "f070f6520d93b75471f9a6b6e210c329bebe2c5646393c699fbe196cbb33829b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/SeedLots/Schemas/SeedLotNewRequest.yaml",
+   "bytes": 4755,
+   "sha256": "c23b53de00df8354eec48417f758b1b81d56e40dc5277bfecc0d055b209a0a3a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/SeedLots/Schemas/SeedLotTransaction.yaml",
+   "bytes": 647,
+   "sha256": "803dae22a8e3d3165671fd0a5feccad609060c0ce6a9e37810c5e7aacbfd72ce"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Germplasm/SeedLots/Schemas/SeedLotTransactionNewRequest.yaml",
+   "bytes": 1759,
+   "sha256": "acf8c399701b8cb7d2e133d3bf39d288245fab80b6d6a4ea58701850be68b584"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/README.md",
+   "bytes": 2688,
+   "sha256": "a2a50a921c2164623f83bb9b84bbc0a3eb546420c2e54d7b6cad51c300c45ef0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/swaggerMetaData.yaml",
+   "bytes": 6784,
+   "sha256": "25cd6cfffd110fe640f50c61a7fbaad9548b7ae50c24a98031571ddb454178f4"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Events/Events_GET.yaml",
+   "bytes": 2698,
+   "sha256": "a9669012044928065f5564489507d597da3952660c824c5cac14a43f6a5a5253"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Events/GroupDescription.md",
+   "bytes": 569,
+   "sha256": "a5b2dae8ca7fdc73547967030cc026630934c4d5a22b82f50a746b21ee6c48a9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Events/README.md",
+   "bytes": 11696,
+   "sha256": "728bf0e9946cc574d9c689a21a2aae963288c8d642be3447371777ccf6174009"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Events/Schemas/Event.yaml",
+   "bytes": 9594,
+   "sha256": "f79aca75b424584e1f7bffd76f30fcf294fd22fad1e038258ea9b60d62994317"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Images/Delete_Images_POST.yaml",
+   "bytes": 1637,
+   "sha256": "2f4cbbf511fd2f81db59c4d083ae6c965907d43a3d173691afb090ab4f830978"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Images/GroupDescription.md",
+   "bytes": 759,
+   "sha256": "9f84825baaa55477cad1b427675cf6d0d64b78b3cc94ad51abb12f8623fa161f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Images/Images_GET_POST.yaml",
+   "bytes": 5407,
+   "sha256": "14ca261027b552bfb40d5e22ab423093b539f1ef9be8185b4d690e69d201cf53"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Images/Images_ImageDbId_GET_PUT.yaml",
+   "bytes": 4127,
+   "sha256": "b7b7004f51900b3f2dbfc1a8cd84821e6f19a27c50ffaf997dc6500674f3f0bf"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Images/Images_ImageDbId_ImageContent_PUT.yaml",
+   "bytes": 2165,
+   "sha256": "182bb889b94923d9d6d0de67bb9411e36549d8408fbed5abb24871499a562fb8"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Images/README.md",
+   "bytes": 91044,
+   "sha256": "b698a0827d6fdb515e01dcec4e8a7c10681e5538864ad7778c020f36a7f2579a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Images/Search_Images_POST.yaml",
+   "bytes": 1958,
+   "sha256": "f6907dfdae481e8e4a45c7f8e0c614929f966303e77abb48b2a8387de0f7df30"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Images/Search_Images_SearchResultsDbId_GET.yaml",
+   "bytes": 2012,
+   "sha256": "fe7878d6a47c8bf7219506548722b63e3899ba44d8b3c9e9cf531d51cf921fb0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Images/Schemas/Image.yaml",
+   "bytes": 593,
+   "sha256": "19843b854acf6314d194b923bf955f45db3d5f4d33499fff7d99452ec382645d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Images/Schemas/ImageNewRequest.yaml",
+   "bytes": 3409,
+   "sha256": "2baae1fbe194c9cc0958eac4ecbeae50977bfed6e71df68d81adea4f2297e6e3"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Images/Schemas/ImageSearchRequest.yaml",
+   "bytes": 3389,
+   "sha256": "6c4092692848885855eba07173b089dd31f1764a54a78b7c4499f7e5b14c6665"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Methods/GroupDescription.md",
+   "bytes": 489,
+   "sha256": "25ad0eebeb353d1d11db7e5e33b19cdeecd7498dd71f8b24a3018b2d33316068"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Methods/Methods_GET_POST.yaml",
+   "bytes": 3416,
+   "sha256": "d28de876acd85975c11fe526cbe1d9ec66dbc542a4ccb0d336cbad46acb98fd9"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Methods/Methods_MethodDbId_GET_PUT.yaml",
+   "bytes": 2502,
+   "sha256": "1f8c733b3226cbe732d1b8efa892b1b64831482e25a3ef6329e5396eef763b37"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Methods/README.md",
+   "bytes": 42177,
+   "sha256": "06409800eb8d79b87ba829bfc3ebe7f91f259b1fd12cf68f98bc01d668a0ba68"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Methods/schemas/Method.yaml",
+   "bytes": 482,
+   "sha256": "90515a55eb3d1e658b9e948b9efd05b5f501dfb9d475f58593f1c51da17762b1"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Methods/schemas/MethodNewRequest.yaml",
+   "bytes": 157,
+   "sha256": "e554ee65515527ad938f3137ad5bb9196887fa859f3f75235b549b603c61e447"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/Delete_Observations_POST.yaml",
+   "bytes": 1703,
+   "sha256": "db84ed1133cb6442a16c9921294efc6057cd43f44a3b589964b401c245106487"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/GroupDescription.md",
+   "bytes": 198,
+   "sha256": "376185bd96c5f6c6d8d58090caca146a62e0551aa5c4aa8b3c855757ecd03513"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/Observations_GET_POST_PUT.yaml",
+   "bytes": 7917,
+   "sha256": "f69d34ea30b1d3ef1c7a3e62df7dc173a73eeb7df3b1aab161e9f7458c393eae"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/Observations_ObservationDbId_GET_PUT.yaml",
+   "bytes": 2436,
+   "sha256": "d01554e852ed7e3b9cca1f66825a1e30440a206a461f490c004167692caf1c20"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/Observations_Table_GET.yaml",
+   "bytes": 11431,
+   "sha256": "0d3a0c81df440d4e0b02e771bb4984d0adbd565f733c43ee05c8ea92dc0d7d75"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/README.md",
+   "bytes": 128062,
+   "sha256": "9598edfc3d52d3d66005905d5cda606f4e7168a09e332cbaa5f4cf335698325b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/Search_Observations_POST.yaml",
+   "bytes": 1540,
+   "sha256": "6f32dd19aa469370e999e74da52b4f7a8f99d2ed538f2b520d21c4ea9160d82f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/Search_Observations_SearchResultsDbId_GET.yaml",
+   "bytes": 1606,
+   "sha256": "41cf9a3f29c74eb8601f57996feea2b59333c15ee157fcc375d7f8889497f7a8"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/Schemas/Observation.yaml",
+   "bytes": 647,
+   "sha256": "11eacd1c537d037195f20ff3fb4c65ff4bb63d55f6dc42622308c950d29eed54"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/Schemas/ObservationNewRequest.yaml",
+   "bytes": 2803,
+   "sha256": "8c869be99bac6cf5100d19fbbb55efa290fb54e6bc566b3c571d70c244338080"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/Schemas/ObservationSearchRequest.yaml",
+   "bytes": 2791,
+   "sha256": "cb2093c63dd7b7e63e2b04764705c1b081dba2094b46f290ef92b754506cbc2d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/Schemas/ObservationTable.yaml",
+   "bytes": 6359,
+   "sha256": "be7ab9f2bdd0e1e06afb897edf2f2243e65ef1c25ef2107c2118160988105bf4"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Observations/Schemas/SeasonObs.yaml",
+   "bytes": 1025,
+   "sha256": "175811b48ce71bcef0f9079baa977d8be775a6e9f5f7b24e4feac3bf475b5875"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/GroupDescription.md",
+   "bytes": 474,
+   "sha256": "b49710b579c4ae1e04a5ebd912d31560615ea6f3c9ab76c4e3338ca3d435f53b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/ObservationLevels_GET.yaml",
+   "bytes": 3162,
+   "sha256": "c8f89f0ec24359fcd5f6d71445c600a9fc43bae2cb49d2cd69ac7de48cb45ecb"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/ObservationUnits_GET_POST_PUT.yaml",
+   "bytes": 9639,
+   "sha256": "3003a1bf6f8310b9c42551d09a142126ef9fa3001dca419bf60632907379432a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/ObservationUnits_ObservationUnitDbId_GET_PUT.yaml",
+   "bytes": 2427,
+   "sha256": "80f0e76c95b5cc14df8bc27ac434cec078a1c9d219fbde90f222fc50df1e332b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/ObservationUnits_Table_GET.yaml",
+   "bytes": 8274,
+   "sha256": "ea1bbfb05a092d83579c3ef19b31e754678424c912ee817fcf74bca812eb7b1b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/README.md",
+   "bytes": 270017,
+   "sha256": "810507b180f248a983c6d6659f184d4e70db1428a7501b99b5b6157f1a42b9a3"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/Search_ObservationUnits_POST.yaml",
+   "bytes": 1471,
+   "sha256": "bb10be2ce7524cd30f94bb833d8331ce9e687b26a1b887b135f75f7e2eec75e5"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/Search_ObservationUnits_SearchResultsDbId_GET.yaml",
+   "bytes": 1631,
+   "sha256": "0ac99c13792bf4e2e82039c23d867e1457aa8ae52086aa35f491efd2bed396e0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/Schemas/ObservationTreatment.yaml",
+   "bytes": 969,
+   "sha256": "9bcd6604af9c51c12e5c679a005dc5653d3f33e90f8e558760569cad35d0d047"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/Schemas/ObservationUnit.yaml",
+   "bytes": 1448,
+   "sha256": "fd2564edc6909469ffb75779e8056811372c02e4302c48f58e5255b97735f15c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/Schemas/ObservationUnitLevel.yaml",
+   "bytes": 1754,
+   "sha256": "cb752b3e6a77e9b0356be047457436be02b762769202c80ed6cc54d3f3b772ce"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/Schemas/ObservationUnitLevelRelationship.yaml",
+   "bytes": 1655,
+   "sha256": "15ee1c81882da5dedc1c30e90aed16c0da5eb0d0437c11f9ebdc1615e052466c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/Schemas/ObservationUnitNewRequest.yaml",
+   "bytes": 4208,
+   "sha256": "fe59d0407f1f071ffb0563b7c8cc625b229be246245bff913923d0a9a3b8a13e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/Schemas/ObservationUnitPosition.yaml",
+   "bytes": 6323,
+   "sha256": "c810a01880fdf7b30e1f84a6abbf6c1164f14728a4292d6c4bec165378469161"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/Schemas/ObservationUnitSearchRequest.yaml",
+   "bytes": 2932,
+   "sha256": "b244b2bfbfc50dcce182dbeb0ff5d1c38a072df118412be696e0a488013f9f5d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationUnits/Schemas/ObservationUnitTable.yaml",
+   "bytes": 5049,
+   "sha256": "16dcd7ca64313b7ee7ccaf8adee87b7392219f4c9e3378675064ee766c4cd6ac"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationVariables/GroupDescription.md",
+   "bytes": 192,
+   "sha256": "c750b65bdbe9e73f734380c90e807dc4efb886537aebc2e986af1fd6e62d749a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationVariables/README.md",
+   "bytes": 131795,
+   "sha256": "e3b6204efa4222d851731c1823015755ad8a9aa5e8955b7d44df08a18f5b7b0d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationVariables/Search_Variables_POST.yaml",
+   "bytes": 1479,
+   "sha256": "224bbe03ffc259d3758321e1dc7f7c40e8d25189b00424115743d0d67a8d3805"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationVariables/Search_Variables_SearchResultsDbId_GET.yaml",
+   "bytes": 1635,
+   "sha256": "57181515deaa0a6554dc408492fa23dac97febf78b73997e843c40feb15c5c2f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationVariables/Variables_GET_POST.yaml",
+   "bytes": 4341,
+   "sha256": "a8908e94cf4eaed7b8b3eb46fa4bfd2bc51063c44caa19a0d57074bdfde7d7cf"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationVariables/Variables_ObservationVariableDbId_GET_PUT.yaml",
+   "bytes": 2419,
+   "sha256": "22e2d0a15d11254ab8ac5724a60ef3e06e1b23e419862e30eff44e1f5d3beb8f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationVariables/Schemas/ObservationVariable.yaml",
+   "bytes": 1362,
+   "sha256": "623fbdfc0ccc658bc50203780afb312e316d11d47a63b356d835b6a89db272c2"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationVariables/Schemas/ObservationVariableNewRequest.yaml",
+   "bytes": 811,
+   "sha256": "697246d7d8249eebc7e6f54fa42a49adb5646cff3939e02ccbe477a5d06a82d7"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/ObservationVariables/Schemas/ObservationVariableSearchRequest.yaml",
+   "bytes": 295,
+   "sha256": "597c9c9b5569ccd8813a8c870416fda30b89f8ce8a3c1c1e0d7584c874e21445"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Ontologies/GroupDescription.md",
+   "bytes": 144,
+   "sha256": "be9e4fd5edf6a136883c0933e525d3251150c33c1d6357b8b4615f61f6ed6cfa"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Ontologies/Ontologies_GET_POST.yaml",
+   "bytes": 3140,
+   "sha256": "a3b4c82825571ca688560111154eeb22fec6686040ecb7fabfdcfb43919fdc02"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Ontologies/Ontologies_OntologyDbId_GET_PUT.yaml",
+   "bytes": 3046,
+   "sha256": "71e75dec45b721764c7162886b731817513bdc0164360098a9850e07a6f48e54"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Ontologies/README.md",
+   "bytes": 18561,
+   "sha256": "3a4189b5f000789afce050fea63697e81452250376a170633aa3c758ec1d337c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Ontologies/Schemas/Ontology.yaml",
+   "bytes": 607,
+   "sha256": "1b12be99b36c24c46f1f4a12045eab98452f472546f0481b0f37ee4813368564"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Ontologies/Schemas/OntologyNewRequest.yaml",
+   "bytes": 1715,
+   "sha256": "514e575fce0b8f526055529c62ef77c62b9cacdc41f2d5a3ce85fc43190d9272"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Scales/GroupDescription.md",
+   "bytes": 469,
+   "sha256": "126d6324cd0613d8e63b135f564d3389cdd8b9f62fa5294ec470f228a42fe555"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Scales/README.md",
+   "bytes": 59131,
+   "sha256": "4a0303ac679cfb39ff8a09d4595586ae405a428b0218b728655d4efc5560c775"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Scales/Scales_GET_POST.yaml",
+   "bytes": 3393,
+   "sha256": "6c11e369aa83c5537b9a1cb56725e4248c456824e4ef416eece7e02c323d74af"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Scales/Scales_ScaleDbId_GET_PUT.yaml",
+   "bytes": 2475,
+   "sha256": "b38611eca9bd76df0aa703c42dd553a4a12ade388b23399ea2b9d215fe0181a8"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Scales/schemas/Scale.yaml",
+   "bytes": 592,
+   "sha256": "28c5fc187e66c6f4c9bc72d49f0952df2b13001e4b99bcabebd3a81d21715fe7"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Scales/schemas/ScaleNewRequest.yaml",
+   "bytes": 155,
+   "sha256": "afc439a16e2586427bd78b437a73fbe8a6a56a9b957a1132f5daaefeafc02e5b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Traits/GroupDescription.md",
+   "bytes": 466,
+   "sha256": "bb487c6de6bdec15b5ec6f94cbf32d83d90979e4fdbefbf14d4a55f0fe61c52f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Traits/README.md",
+   "bytes": 53133,
+   "sha256": "a713c990692e0f62de4015d271654490beb2446dc8b6a491e698c3ee6d357a54"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Traits/Traits_GET_POST.yaml",
+   "bytes": 3436,
+   "sha256": "e2a895ec03d9998d4f94f6e065179fc57aa077044d6fad30ceb88562b5bdb71f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Traits/Traits_TraitDbId_GET_PUT.yaml",
+   "bytes": 2467,
+   "sha256": "02cf089aa20ebf14a8f615301acc019ae711402b2cb183022423494fda47269d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Traits/Schemas/Trait.yaml",
+   "bytes": 493,
+   "sha256": "42599bd3661a5e61a7126f794c2564e3c82b029170a098621d12b07a16f34deb"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Phenotyping/Traits/Schemas/TraitNewRequest.yaml",
+   "bytes": 155,
+   "sha256": "5cea422010eb6c32fbf33c2df079df96ace48b54fe5aeb49417c0dc41e5b5662"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/README.md",
+   "bytes": 652,
+   "sha256": "347ab1dd994ef6e5b88b4988a1673acb1e6a2b68a709d96481f5de01ef0dd1c8"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Common/AdditionalInfo.json",
+   "bytes": 963,
+   "sha256": "c3d2084a05414ed3e3a01d703c23406db6d4f9e9e074869108ddeeeb36fbee47"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Common/Attribute.json",
+   "bytes": 2197,
+   "sha256": "86ce3a400a3d2d1da0dcbc10092e245c91fc960ff7887981b4025247df507ee6"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Common/ExternalReference.json",
+   "bytes": 1168,
+   "sha256": "c016fd77a99475ef493a29315ff6a4d1f2e190f955f1e69ccad37efc9615297e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Common/GeoJSON.json",
+   "bytes": 2621,
+   "sha256": "458ff4db7fc585a62123e3116ecfb7d3398588e5744c4f8180abcf8b7664628a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Common/GeoJSONGeometry.json",
+   "bytes": 3375,
+   "sha256": "08378c8254d63a90fdf0dcfad9d71a37cad52359a91a15f755087971a97c6641"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Common/ObservationUnitHierarchyLevel.json",
+   "bytes": 2508,
+   "sha256": "9c0b3ae58178abdcb0817aa053ea32975d95d4d745a625b1d50a0eed54ba9220"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Common/OntologyTerm.json",
+   "bytes": 1846,
+   "sha256": "2d9fbc23b0686bdecaeacf2d6c562f2790de08c61227b20faa5fdf2cecc7d231"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Common/TraitDataType.json",
+   "bytes": 1736,
+   "sha256": "e1403d2a63f4ca5ad4c83821147d690c8b45f5eb463c6cf8af427547a54d5c3a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Common/Variable.json",
+   "bytes": 7428,
+   "sha256": "f204d51a4058a972fd74e07c5ce3d5924720ff95115c662709c6b70aacd3cf59"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Core/Contact.json",
+   "bytes": 2643,
+   "sha256": "4cb9c25e3a96574d53dced23cdc3d5682d65ed198e61d52105b11be5d9e10c7a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Core/DataLink.json",
+   "bytes": 4130,
+   "sha256": "c31dc83e02b0fdb4a55a8fdf7a44c0f02e8d059e0600dc4d3143a3d26f20e024"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Core/List.json",
+   "bytes": 4806,
+   "sha256": "677a526243d5b15f3def71d7f247b472dfa9ec2e6f8f31eecb1afa5644cb268b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Core/ListType.json",
+   "bytes": 647,
+   "sha256": "08770b6fb53034cade1324c5a57712bd0f2bd864f1b79bc6357ee39608b372ea"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Core/Location.json",
+   "bytes": 10761,
+   "sha256": "2d74cfa7eec9beddac7e838306a1764067f336be155bfebdb11f9dce88a2811b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Core/Person.json",
+   "bytes": 4870,
+   "sha256": "2fccaf8b0f83785d7641d9e46798dfe28833c20743dbda16ef89259a042fdcb3"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Core/Program.json",
+   "bytes": 8002,
+   "sha256": "835ec839e5c6a5311fe53cfe2623c9104e19e38d7665cdea0b369e83df5f3a98"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Core/Season.json",
+   "bytes": 1615,
+   "sha256": "955459d8127d80c0f164a092f68ee836b9278805121571725bd9ddc5f83bac1a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Core/Study.json",
+   "bytes": 23792,
+   "sha256": "bd6e14a34452673850cd8104cf667052e7c46e8f845fd770b7cbc992164c20c6"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Core/Trial.json",
+   "bytes": 12016,
+   "sha256": "66b6b5ac86b2d038aa55e6cc65f14418cc5e362e438876c3958eda9f03b23729"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Genotyping/AlleleMatrix.json",
+   "bytes": 10614,
+   "sha256": "6516293017a014cd6f410d899bab3a1b21a246495a980a94363d7c392e1cceee"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Genotyping/Call.json",
+   "bytes": 8058,
+   "sha256": "648a9af0457c99f2b63861c69d660995f76beaf8ee5c6fe42f4c6ea6a317855b"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Genotyping/CallSet.json",
+   "bytes": 5265,
+   "sha256": "8b0ad584fd02e28668aaf3077a4399458c93ebe684fb9eba6d791701f3ba74db"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Genotyping/GenomeMap.json",
+   "bytes": 7357,
+   "sha256": "db3c0fba0169f1ed8577f57cb1bb43e7bf3b3f8bbcdd001a698796782b5a8f5a"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Genotyping/MarkerPosition.json",
+   "bytes": 2553,
+   "sha256": "a56f64db2510bec3a221a8f683d55c987a3fe13eecf119aa997462261b9e9b4e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Genotyping/Plate.json",
+   "bytes": 5641,
+   "sha256": "9d2b466c0a616da8d81679a750c92c7c4c8417896c91aba2e3cbe6dcfe0a3ff1"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Genotyping/Reference.json",
+   "bytes": 10496,
+   "sha256": "8774b236c0f6f7991658207f5a24318d2e8dc859d2f181a98bcc971a3ba00771"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Genotyping/ReferenceSet.json",
+   "bytes": 6902,
+   "sha256": "1207acc6da5b264050cd77f290daa4b6d332a2d50e04e4dce3b901dcafd11b18"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Genotyping/Sample.json",
+   "bytes": 9958,
+   "sha256": "baf7feaf0f39ce978988f0be1e834e13beefa721014a2e92e409d2c446e5c680"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Genotyping/Variant.json",
+   "bytes": 11229,
+   "sha256": "af219f0258415baf53b2f33e66c69cbec028cebcd8df2b40ccd8d567809ee687"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Genotyping/VariantSet.json",
+   "bytes": 16341,
+   "sha256": "93f88627d83d9abb61a99f157dc8e2cb2212e0ad742cc62787554fed7cec80e3"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/BreedingMethod.json",
+   "bytes": 2675,
+   "sha256": "0514bc8733ff2cdda1c66de995e34ae426452043fbf8505f8038a0d80f817a61"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/Cross.json",
+   "bytes": 8716,
+   "sha256": "fad1a8c26911bcdb21fea99bb3dab9e6bd6f9f1eac81decdc33885c9f46f269f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/CrossingProject.json",
+   "bytes": 5435,
+   "sha256": "c03b7afc2f48bd70609038d18c93497d53b04d86147ed2d1539ab25bd0631b89"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/CrossParent.json",
+   "bytes": 1495,
+   "sha256": "d276aca2d03f0d16dbd82603248642e41c7962a89ed61804464cd4d0d6317909"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/CrossType.json",
+   "bytes": 722,
+   "sha256": "0046d0289a2ecd74399347d9785a813f8c278f2e599be8369596e521536d7f70"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/Germplasm.json",
+   "bytes": 59298,
+   "sha256": "cc8fcd2deff5fd3939952166c15e1755750d37ed021aadc7da7ce21131757779"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/GermplasmAttribute.json",
+   "bytes": 1565,
+   "sha256": "0a9af41ef67851e0eef37d692bd4982b92379b0259d5422ce9a6bf78cca429be"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/GermplasmAttributeValue.json",
+   "bytes": 3740,
+   "sha256": "f81f2e40dfebfc4cbf094e70756357510d250fe5b2faa6ad59c94bcf1f08ca84"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/ParentType.json",
+   "bytes": 1107,
+   "sha256": "e8821593843a564042e12ac109a3d4b69ded62ee1323cceecb56d9ae95f572c0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/PedigreeNode.json",
+   "bytes": 10998,
+   "sha256": "9e85fddd46e518e99a92bad3b350aa88b13ce7f4e2c6a1bc86a4e730aafa52f0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/PlannedCross.json",
+   "bytes": 5061,
+   "sha256": "1db334f18fc823390ebbc704862d1258b28205805e0a1f1fe5ae9c259b6d5485"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/SeedLot.json",
+   "bytes": 9930,
+   "sha256": "e3a9308eb1f660b17f4205fbabdc30ae57794083b5109086d82b27a6114001f2"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Germplasm/SeedLotTransaction.json",
+   "bytes": 3993,
+   "sha256": "329f0b34e557332306f48af6866311f959da4a2554de1a021655ccaf63f9ecf0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Phenotyping/Event.json",
+   "bytes": 12455,
+   "sha256": "99a5a353ab7a150b5979479c28c234011b772f5a91d550ce11ac724e5a7efa15"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Phenotyping/Image.json",
+   "bytes": 6974,
+   "sha256": "d586747c69c04db959069680246978688dd6f2562ce1209445e1fb9806644f25"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Phenotyping/Method.json",
+   "bytes": 4889,
+   "sha256": "f267070b953e333963b4ad62444d251299ce97c56bec86f07f8ac9c7e58e9732"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Phenotyping/Observation.json",
+   "bytes": 20161,
+   "sha256": "f549582034b55f6767affbed245f31e12e8edb26e411432c41c13f5751a862d8"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Phenotyping/ObservationUnit.json",
+   "bytes": 27974,
+   "sha256": "533a3271b61e1cb0a6fed841762a9e445a8a5ec3a609d936a1e560bf7657f58c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Phenotyping/ObservationUnitLevel.json",
+   "bytes": 2175,
+   "sha256": "087473c0a3a425e75463fbfc5961bd104c4c53df971647cec5fd6e3e1994c313"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Phenotyping/ObservationUnitLevelRelationship.json",
+   "bytes": 1962,
+   "sha256": "8a971ef4ac8f2c344a4c6d61cdac4ec6aa839af74290606c6d9e29fa33f94ff5"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Phenotyping/ObservationVariable.json",
+   "bytes": 3454,
+   "sha256": "b43746776fb756d52f0958f2d7e0b61474160a54e75c9d6e72cbf09d92b6b2b2"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Phenotyping/Ontology.json",
+   "bytes": 2888,
+   "sha256": "ef361649b45fa2720526c19f13e2492325712111143d8f169b79fe6b886bd1aa"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Phenotyping/OntologyReference.json",
+   "bytes": 3752,
+   "sha256": "3ad3e039823453a2e49a3722d111bf95b19e0cb8306ff9a3806815b60736ccf2"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Phenotyping/Scale.json",
+   "bytes": 9215,
+   "sha256": "d0782b6cae58c205552a970f13da20bd37772093b878ae93ca30b29b8bb9ddcd"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/BrAPI-Phenotyping/Trait.json",
+   "bytes": 7198,
+   "sha256": "ac2581dd271d4d80e83ed99d7402f426ed769a2e9840cd3c53a9f6246c69b524"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/AlleleMatrixRequest.json",
+   "bytes": 9338,
+   "sha256": "b10ea445682e7b1f3af634294b8f0a8f06b6ee7db4bb447d5bc62902a389a695"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/CallRequest.json",
+   "bytes": 3195,
+   "sha256": "97a0bc1134a5b2613457171624bbf63f5ba862e9e5def4db15a001de91502350"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/CallSetRequest.json",
+   "bytes": 3863,
+   "sha256": "707477e6c5465bfb1979ff3d4954c2eee0b3643a75e699d3e91639f90ac0301f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/CrossingProjectRequest.json",
+   "bytes": 1726,
+   "sha256": "d138ebcc13ae5ec2f6acff2a08f189207d17879c47c0d3498ca0c3a2ba298c42"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/CrossRequest.json",
+   "bytes": 2027,
+   "sha256": "490c844ea9de6f687e8369b7af918a2c6249841c7f06090125b7b07e4e255661"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/EventRequest.json",
+   "bytes": 2346,
+   "sha256": "e90cdcc6f1d671ad517611adaa1e048bdaa2d02ba331d612553f7be1c1b69ecb"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/GenomeMapRequest.json",
+   "bytes": 2313,
+   "sha256": "216d5a563e97b2a14eef4a81bc1674791693d93e03ce9570f397244ba40a5d12"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/GermplasmAttributeRequest.json",
+   "bytes": 2888,
+   "sha256": "a0bf776139e907bd9f449d4bf60f0aa1d58129052293392c4c4295d45673c85f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/GermplasmAttributeValueRequest.json",
+   "bytes": 5492,
+   "sha256": "3e97bea0da0dc65ead56a3e4672c022cc09bdc3b1225f550ee0eaecb7c9fe28d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/GermplasmRequest.json",
+   "bytes": 7310,
+   "sha256": "17b2cc67089b8cb5fae1bb692b48f9d978734b9c9a4fa8e0878e9ce5ab2cdeb8"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/ImageRequest.json",
+   "bytes": 6571,
+   "sha256": "faa5f723e5dcad7d69fb3241dcd1aff6d82fb250e1bcb2a1462fc16914392f62"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/ListRequest.json",
+   "bytes": 5070,
+   "sha256": "528e6fece72b4403458cd787f70278a1d9cc9ec654cba36701f5662ba74a36a0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/LocationRequest.json",
+   "bytes": 6297,
+   "sha256": "46152bbaf93dc5da24ab4bb3442a386a089b9bac505b72b316ba23339317e5ab"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/MarkerPositionRequest.json",
+   "bytes": 2564,
+   "sha256": "565c332086757fed5a6fd0396c3df89546fd75d532966caa644c652fb3adcd4e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/MethodRequest.json",
+   "bytes": 1825,
+   "sha256": "9308aa77318775f05bc1e50b43eb4701fd8c059bdbce1162d2356dfa6b186efc"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/ObservationRequest.json",
+   "bytes": 10487,
+   "sha256": "bb653320ca69f756190b94cedfa61e8138b0ed9bc56e59f065dbd0e4fb7178bd"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/ObservationUnitHierarchyLevelRequest.json",
+   "bytes": 741,
+   "sha256": "0aa4583fa9056419232e27942ad1962f5f8dede92f0949402e49003ee142a668"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/ObservationUnitRequest.json",
+   "bytes": 10497,
+   "sha256": "a23a5a90aac163170f78aa7acf41a9841dff683f7f6f44b56f6caa8b4551022e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/ObservationVariableRequest.json",
+   "bytes": 647,
+   "sha256": "47fea681cbd7821e72fcddd926c235906060d5fb68f5be08b0f3ab94c71f9806"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/OntologyRequest.json",
+   "bytes": 926,
+   "sha256": "1ee0660610702b3a4b74a17886c2b1420f5b5862589f6019d7a4325f242981b3"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/PedigreeNodeRequest.json",
+   "bytes": 8183,
+   "sha256": "42893863053d21660e8387e095563946dc5000bea6d67c189724d880f5b976a1"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/PersonRequest.json",
+   "bytes": 4603,
+   "sha256": "331f7a772ddec46d15211744f473de8cbfefdaebfd94a3a33545126ef61181ea"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/PlannedCrossRequest.json",
+   "bytes": 2779,
+   "sha256": "bcc173f9d41218768315e60a20721945036a67492f471d696210e3069dd2b2f0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/PlateRequest.json",
+   "bytes": 4566,
+   "sha256": "7fc5cd6a93c292efd5e45c591f65641129687b2a175e1ea00517a36c380c1c0c"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/ProgramRequest.json",
+   "bytes": 3854,
+   "sha256": "613ab87f8f1149b0601b48b04322717dd73b308b09101f4245275b2019fb4df3"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/ReferenceBasesRequest.json",
+   "bytes": 1225,
+   "sha256": "589a70d337002bd183cc6b19e08037456cf438428f8aa431d17c9e380fcb5c7f"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/ReferenceRequest.json",
+   "bytes": 4339,
+   "sha256": "8bda0b6010d2eedcdcecabb81ac43e343acd686ad45c61277bbfe6527100a86e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/ReferenceSetRequest.json",
+   "bytes": 3281,
+   "sha256": "b7157b25f23f5287b4df0007bc6558e45ef9ae73b504e0180048b69c88f29786"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/SampleRequest.json",
+   "bytes": 4082,
+   "sha256": "2de0e26f237dfcbfa9b67b5b6f92ebacd590df6c6b905806c9379f84dc92e3dd"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/ScaleRequest.json",
+   "bytes": 1821,
+   "sha256": "75aa119c16935c007d46034960d16c745308c8752c8bcc2ac3197a521ee5910d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/SeasonRequest.json",
+   "bytes": 2077,
+   "sha256": "e9f86857913d32b001ab37e9ab71230fa3b6a8ed4d38c84cbdbe29f8d39519da"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/SeedLotRequest.json",
+   "bytes": 1811,
+   "sha256": "a0f34ea8b24c0d724be760d7e81a29be16c1f6b45ccb0e060c4fd8eceb9b1cde"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/SeedLotTransactionRequest.json",
+   "bytes": 2947,
+   "sha256": "fd52f8f98a8de738e174fe1e79bb1c5e68eaa76817626d2933316c5a6cbd5938"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/StudyRequest.json",
+   "bytes": 5041,
+   "sha256": "35ceec5a5de1a0e2e4af63fbffefab5321cd67e4f2053205fa611af7654bd1e3"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/TraitRequest.json",
+   "bytes": 1821,
+   "sha256": "7642bdc23d75c202ae1c5efcb81c719467f6633e51a090b12412d096211153d6"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/TrialRequest.json",
+   "bytes": 4959,
+   "sha256": "c8ee90f4509c8e037af03f59d196f0517ac5b7f4d36b066014cf9eef728989dd"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/VariantSetsExtractRequest.json",
+   "bytes": 3320,
+   "sha256": "607e9fe86f289524f458f3534c13f384d2cac41f79618ca99e1bca290720c1e5"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/VarientRequest.json",
+   "bytes": 5360,
+   "sha256": "8dfd9edf574d137d661b4601671d02ca4ff0a1fb2251947be1e287df12578e05"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/VarientSetRequest.json",
+   "bytes": 3425,
+   "sha256": "69356a36ab0aea9b47f28e1c7c95deaf67201817ab4694be2351e148afe02ed7"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/CommonCropNamesParameters.json",
+   "bytes": 1199,
+   "sha256": "596fb868c728c35a3e8c97fe35913b0799bde83317ed899ba138de12830c9865"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/ExternalReferencesParameters.json",
+   "bytes": 1994,
+   "sha256": "4470674469f86874224084cb6f88f7bb1d99347708572d81576fdfb4dd83268e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/GermplasmParameters.json",
+   "bytes": 1233,
+   "sha256": "c8342ea380b9f12525f27047184f3c4a2e38ea4d5b868b78c0a89416dc2cf41d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/LocationParameters.json",
+   "bytes": 1175,
+   "sha256": "cbb39cc605a199d24926785b23a2bc305113a7b13ba97f777a862d69a2ffae71"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/ObservationVariableParameters.json",
+   "bytes": 1743,
+   "sha256": "6aa11872833e65fc78e22021f3ce6654ec37f186c4e029f8134dfe1b12c887df"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/OntologyParameters.json",
+   "bytes": 806,
+   "sha256": "df668f659aba9c2cec421e0aad11822203eaf788efc3e49bd7f36e62c1cfab7d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/PagingParameters.json",
+   "bytes": 863,
+   "sha256": "1823ce80fccefe883afd6ae2f5a806a386a6a809319429aae70a18bd4f83395d"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/ProgramParameters.json",
+   "bytes": 1668,
+   "sha256": "c5b23ca3c2ceff5250e86995f410a489a2b6106fd5d5a6c991356e11dd50dda3"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/README.md",
+   "bytes": 91,
+   "sha256": "f9cd217587271d88a0251b486a060b1cb72fbf4c77108f9f79577cbdc03d2695"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/StudyParameters.json",
+   "bytes": 1186,
+   "sha256": "d2d0f4bde977a6566163c9cd02c3184f2858f58c80cee44e8e71eb385c7d8c83"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/TokenPagingParameters.json",
+   "bytes": 1447,
+   "sha256": "6abacda967c0fedbe1baebb0071ce03e7022652ee8da00e7cf37959aca340958"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/TrialParameters.json",
+   "bytes": 1222,
+   "sha256": "c8ed0c7d9c07c7541e1890d2a50872173c1231b06751801e7d66eb7b928462e0"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Parameters/VariableBaseClassParameters.json",
+   "bytes": 10737,
+   "sha256": "797988bef2f807c9d773f8688b7098695475f430d6e3e6b86b89057e3227fb65"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Schemas/GeoJSONSearchArea.json",
+   "bytes": 1972,
+   "sha256": "3791c7aa444fe291b9a24d0c2698c6b50249c145def2d1b2bb3eab68689afc1e"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Requests/Schemas/README.md",
+   "bytes": 106,
+   "sha256": "54ef4e8409206eeec3403c2c533c017aac22675eacfd1720802051373fc86e70"
+  },
+  {
+   "name": "brapi/Specification/BrAPI-Schema/Responses/CallListResponse.json",
+   "bytes": 2458,
+   "sha256": "e2c0ea889e7f3a484281a73e0bfe5e3d1a2034e210d487291803aa4d741ede2c"
+  },
+  {
+   "name": "brapi/Specification/Components/GroupDescription.md",
+   "bytes": 111,
+   "sha256": "f7e52c9fdd951c9e44b7a0b713d20d801279da20ed71c7a0f6af6c579ae6c45a"
+  },
+  {
+   "name": "brapi/Specification/Components/README.md",
+   "bytes": 113,
+   "sha256": "8bca6389b75c0e9de6d9681857749521be218fc4236cc7cf7fe3f3de10e4902a"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/acceptHeader.yaml",
+   "bytes": 446,
+   "sha256": "8d2da275fdd54a382a2f4780c55f7edc9b0fb863a15a0cc57b731c391a0def37"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/authorizationHeader.yaml",
+   "bytes": 378,
+   "sha256": "3aefef177a166e3f15ec24ab8d24c8bd255fe6248769c87c2e8703b710f1fcb9"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/commonCropName.yaml",
+   "bytes": 696,
+   "sha256": "aa1beb7b355b3e40892824c6fcd31f3dea60f705358513072e91fc38374e9f32"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/externalReferences.yaml",
+   "bytes": 1004,
+   "sha256": "b0d02862db0fbb3f42d20dc2266b865cb7ad231dc90a5e9f461f3ea52d901531"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/Germplasm.yaml",
+   "bytes": 1127,
+   "sha256": "8d0b73901f1f95a5956104a45e65d8f1fc6f245d0accc1fd5f1a360c874536a7"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/observationLevel.yaml",
+   "bytes": 4641,
+   "sha256": "6a64f1b6c0c2893fe69b72cc497244dbca1f872d29bd4b90da943abbad83ebe6"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/ontologyDbId.yaml",
+   "bytes": 435,
+   "sha256": "2d3445f665eeb65ff6243d9704c80c8d3861d54f38d0b528c1473d269cb1aa05"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/page.yaml",
+   "bytes": 388,
+   "sha256": "82758ce2935de2bf1fbf001f75db9ee738e6d586ec1be18aba9f32e30a931215"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/pageSize.yaml",
+   "bytes": 292,
+   "sha256": "79b25b577d27137896812a347e7c0ba1d009037a86eeb110378ca460a5bd13b6"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/pageToken.yaml",
+   "bytes": 656,
+   "sha256": "7f50dd6fa10ab824fd8ec2fdd1dd194fad24c89b70076445bd2a8fe0271cd3aa"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/ProgramTrialStudy.yaml",
+   "bytes": 2052,
+   "sha256": "7ba73989a9a98608900ad9421a684a141a67c97b26ff211ec3f6919bc740e76a"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/searchResultsDbId.yaml",
+   "bytes": 284,
+   "sha256": "ff179c66c56f00cfe60760f72707e5dd75787e0c71eb9616eebe2c6a9e4b7e00"
+  },
+  {
+   "name": "brapi/Specification/Components/Parameters/variables.yaml",
+   "bytes": 1922,
+   "sha256": "f45140b47143e5c932e7798a39b57b6de2492250925f0948558f4313e210235c"
+  },
+  {
+   "name": "brapi/Specification/Components/Responses/202AcceptedSearchResponse.yaml",
+   "bytes": 660,
+   "sha256": "ae9b67c14ef9f68d3be954764d005ac52733d8fd937c6cb0832f6c36177cb88e"
+  },
+  {
+   "name": "brapi/Specification/Components/Responses/400BadRequest.yaml",
+   "bytes": 474,
+   "sha256": "28ce4f2490a3f8c5dab08766e413aaace5a943d94c4826956d38c8a2c664eaca"
+  },
+  {
+   "name": "brapi/Specification/Components/Responses/401Unauthorized.yaml",
+   "bytes": 330,
+   "sha256": "7b3202176da95f6ff1357cc0f6342c405515948d98390da513997a61a2950a0b"
+  },
+  {
+   "name": "brapi/Specification/Components/Responses/403Forbidden.yaml",
+   "bytes": 338,
+   "sha256": "b2874ea02da85e9fa43e57c145a4246d1588e6af67c5ed4d7ed12cc374061535"
+  },
+  {
+   "name": "brapi/Specification/Components/Responses/404NotFound.yaml",
+   "bytes": 322,
+   "sha256": "c7440314049565038660cc7913a8956aa785647abab5d5e017d93674343ebe9a"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/Context.yaml",
+   "bytes": 570,
+   "sha256": "b918959e06e5bdd4032cd709e03ba7766cfa12b31bf0a153e33de59069c3b399"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/DataTypes.yaml",
+   "bytes": 1667,
+   "sha256": "497a3e2df407799848ac81a3e844d946a27244a901107dcb552be22373de655e"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/ExternalReferences.yaml",
+   "bytes": 1144,
+   "sha256": "3553eb26811ebd71733cd529342ed91330e7372bc9151594af5329e93fdad254"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/geoJSON.yaml",
+   "bytes": 3610,
+   "sha256": "d3cc5c00ac1148987faf2a828ead1627b27c28d25413efa7b6c10ab0cd3908d8"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/geoJSONSearchArea.yaml",
+   "bytes": 791,
+   "sha256": "d9978ab178d8721c52834c649a13973ac5a4b138de35a34ce02be71fabfb8c47"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/metadata.yaml",
+   "bytes": 6676,
+   "sha256": "537caaa92688e03e276164a43418395f8d84f7f77a7e6462ad9946158c7ea0c9"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/MethodBaseClass.yaml",
+   "bytes": 2749,
+   "sha256": "c6bc2316675ceb7a0e6b1821ca98430b32f9c4123839bba4cd1d7d2eebc19a51"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/ObservationUnitHierarchyLevel.yaml",
+   "bytes": 1914,
+   "sha256": "337676f447bb732044f0540d5f58ac8853eef8a401f5553ec944670699445f64"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/OntologyReference.yaml",
+   "bytes": 1699,
+   "sha256": "e06b903430f73ad3555f3c41430898aff33aa91cff7acdb42c27c1ac98b5916f"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/ScaleBaseClass.yaml",
+   "bytes": 4140,
+   "sha256": "e41d37da0f4190bc802e78b5988801b61473bdc786e9cd0dce7d0b82dbb5adbd"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/TraitBaseClass.yaml",
+   "bytes": 4479,
+   "sha256": "5aafbfc4742336142de62c7f1d2a938445b632e822e6d8ac6130d1cd0c6f8a1a"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/VariableBaseClass.yaml",
+   "bytes": 3895,
+   "sha256": "892335daeb0c269d7ceb091e1e669cebf6585fd3e84e3e528cfcb962ef35e961"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/SearchRequestSchemas/SearchRequestParametersCommonCropNames.yaml",
+   "bytes": 804,
+   "sha256": "43033d7c09f7534b444378513556f0db2a0bf04a7179ca72ea5e4ac133a26b9a"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/SearchRequestSchemas/SearchRequestParametersExternalReferences.yaml",
+   "bytes": 1186,
+   "sha256": "c2d70dbd65c89de47d5876c30ecdf203ee2b410215f0cdfc9ce865c669d62c9c"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/SearchRequestSchemas/SearchRequestParametersGermplasm.yaml",
+   "bytes": 644,
+   "sha256": "c528fd65bab7b2ab2c9b09d344eead0b7c9b18942baffb1ceef31bccce4c9653"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/SearchRequestSchemas/SearchRequestParametersLocations.yaml",
+   "bytes": 558,
+   "sha256": "7912af06d83d50efae7e769197bc743d54e0feacbb7c6218d606d766afc1a1bd"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/SearchRequestSchemas/SearchRequestParametersObservationVariables.yaml",
+   "bytes": 920,
+   "sha256": "97f67b2ebd381a33340f349398df192824b6ac65d37871146fae032e22d2fd4f"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/SearchRequestSchemas/SearchRequestParametersPaging.yaml",
+   "bytes": 493,
+   "sha256": "5172ae7c737fb97ad65e0f44502a00c8504a96f4fa49cbf764f8537394349e0a"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/SearchRequestSchemas/SearchRequestParametersPrograms.yaml",
+   "bytes": 1112,
+   "sha256": "c83dd5134783ce6b56fb91ef5c18495fa70a31b0fae4558ce0f8ff5e800177a3"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/SearchRequestSchemas/SearchRequestParametersStudies.yaml",
+   "bytes": 573,
+   "sha256": "52d0c5ba9d81f6ff7b2471038408f2b72e782f3b2710944468f65fbf2acd5d84"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/SearchRequestSchemas/SearchRequestParametersTokenPaging.yaml",
+   "bytes": 1021,
+   "sha256": "3d04da2ad7f038c71ebb3ad05d1179dd67054358d0e22dbdd31b5e6d2d1fac24"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/SearchRequestSchemas/SearchRequestParametersTrials.yaml",
+   "bytes": 608,
+   "sha256": "70cc39728ff94f279d08b09dc93356add50e9f90639992aef3c9f2b780dda0b4"
+  },
+  {
+   "name": "brapi/Specification/Components/Schemas/SearchRequestSchemas/SearchRequestParametersVariableBaseClass.yaml",
+   "bytes": 5796,
+   "sha256": "0fda481d4df94520c5bb1e922d0649171562bbd2512e8fabb1e8410c3c704aeb"
+  },
+  {
+   "name": "brapi/Specification/Components/securitySchemes/AuthorizationToken.yaml",
+   "bytes": 276,
+   "sha256": "c9237db9c2ca9abdcbbcd841d3bd432960cb8404df1a2f156dd2660d9ac08a38"
+  },
+  {
+   "name": "brapi/Specification/GeneralInfo/Date_Time_Encoding.md",
+   "bytes": 585,
+   "sha256": "656e00746d488945eb52f477a34071f62d6f7d9dac99436f63673b05fff809b5"
+  },
+  {
+   "name": "brapi/Specification/GeneralInfo/Error_Handling.md",
+   "bytes": 4545,
+   "sha256": "305581dd8f5fb1ec6f1bc1812cdb9ea5075b1e1fac7998345ed496eb6d6ece80"
+  },
+  {
+   "name": "brapi/Specification/GeneralInfo/Location_Encoding.md",
+   "bytes": 1418,
+   "sha256": "cbdfe3b82c87454e1a6fa4ced2375560d85a490991f549a211b9ada41ec3d935"
+  },
+  {
+   "name": "brapi/Specification/GeneralInfo/README.md",
+   "bytes": 2430,
+   "sha256": "7684d9bedc5a78fc6fe65455cb14a12a7f03d0c776fc6e29cf8ebc9605799bc9"
+  },
+  {
+   "name": "brapi/Specification/GeneralInfo/Response_Structure.md",
+   "bytes": 8459,
+   "sha256": "74b38cdd213f39ca5f9bee3e64be7b2ad37fcd34f0238641b72aee7d817b80ac"
+  },
+  {
+   "name": "brapi/Specification/GeneralInfo/Search_Services.md",
+   "bytes": 12778,
+   "sha256": "ec7bc0e61fcb9c2ca3ca913b2084673502fdd1f2716e2ba7bc47678b99991d7c"
+  },
+  {
+   "name": "brapi/Specification/GeneralInfo/URL_Structure.md",
+   "bytes": 679,
+   "sha256": "7be95a168fde1f50e4d3c3f7a3322f318db9db12e4a97eea558152f38df46722"
+  },
+  {
+   "name": "brapi/Specification/Generated/BrAPI-Core.yaml",
+   "bytes": 338098,
+   "sha256": "c6069264048d7b1719d86b33f6c24eb73b542d4df2ae8153a96649fc29cde747"
+  },
+  {
+   "name": "brapi/Specification/Generated/BrAPI-Genotyping.yaml",
+   "bytes": 398406,
+   "sha256": "5505b521ec3072655f21b85f86c0627e47fa5971ddde8d5b7a0dba8db62fb450"
+  },
+  {
+   "name": "brapi/Specification/Generated/BrAPI-Germplasm.yaml",
+   "bytes": 407577,
+   "sha256": "5513c84a3980b8ca5e158762ef1c2c924ae9ca5c94357a10f50460fc83894ccc"
+  },
+  {
+   "name": "brapi/Specification/Generated/BrAPI-Phenotyping.yaml",
+   "bytes": 409360,
+   "sha256": "f08cc3041177c78143f6448db9791afe1358fbcee94c91fe3e1de55fe711f4f0"
+  },
+  {
+   "name": "brapi/Specification/Generated/brapi_generated.graphqls",
+   "bytes": 402775,
+   "sha256": "210c997b53e4573ab6c595803d3cab201e7104e6954622cc2591c918df8522bd"
+  },
+  {
+   "name": "brapi/Specification/Generated/brapi_generated.json",
+   "bytes": 1444359,
+   "sha256": "a8a3f6c0fe3d93d1775b0f7bd1bbe66cc8da2c1990b921fc35016b9c9a238d5a"
+  },
+  {
+   "name": "brapi/Specification/Generated/brapi_generated.ttl",
+   "bytes": 333491,
+   "sha256": "794f983c0de0c8551ac89fd8ed768b5ce39a4c7c98a56f69599912225a704a1e"
+  },
+  {
+   "name": "brapi/Specification/Generated/brapi_openapi.json",
+   "bytes": 1534410,
+   "sha256": "52ae330a3a2694843eec7ed2e71546b4c9a78c15d741b579d3b329ac525381d8"
+  },
+  {
+   "name": "brapi/Specification/Generated/brapi_openapi_comparison.md",
+   "bytes": 74645,
+   "sha256": "dfdc792435c2cc218730e2b6bf45f04537f66079e4a159b8a4b105d31efbab93"
+  },
+  {
+   "name": "brapi/Specification/Generated/README.md",
+   "bytes": 1113,
+   "sha256": "a09dfbf9bffa79b3edef2b8a7055f89c710cb52fa0012f6fe939a9d47bdb7d47"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/README.md",
+   "bytes": 310,
+   "sha256": "3e198dee039f9e216f04b84e68469fea6a97ff77181f63406a1b2cf35ba619e6"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Parameters/acceptHeader.yaml",
+   "bytes": 446,
+   "sha256": "795b5380e0ca139c7434cd183dac3ef01a7e6b2de79d915c8c35258cdecf5fe7"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Parameters/authorizationHeader.yaml",
+   "bytes": 378,
+   "sha256": "26dd78038052b64d1acb6749ba886d371e592443c3586f7e090c732a6f399b07"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Parameters/externalReferences.yaml",
+   "bytes": 1004,
+   "sha256": "8bc06b6992a438cfe83d06f88eca26d9c0c931f377fa9479c6abc84b9b5971dd"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Parameters/page.yaml",
+   "bytes": 388,
+   "sha256": "66bfdea39e924b8b26b73bb61750063e9f6239e49c31ffe26bf13a61815a25da"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Parameters/pageSize.yaml",
+   "bytes": 292,
+   "sha256": "dd6507a3dde3559a4f06fa37c8be655fc643f629a3bc962122e98eb58b1f8109"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Parameters/pageToken.yaml",
+   "bytes": 656,
+   "sha256": "525c6dc5981bd03c8f895119402b03becfe7702d6cb8ad4d2c4502cab9ad02cc"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Parameters/searchResultsDbId.yaml",
+   "bytes": 284,
+   "sha256": "20c2f66fb14c2dd76c58428be5a166bfe5656032e4d8fe9dd4151acf868a748a"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Responses/202AcceptedSearchResponse.yaml",
+   "bytes": 660,
+   "sha256": "363174ea29daa004aca993f73ab48b38d93166e7dedbb0d7950f9e3953a4306f"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Responses/400BadRequest.yaml",
+   "bytes": 474,
+   "sha256": "7818f383ea8e78432c499654b8caf11c6e490f1f1620efe876bf98383adb908f"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Responses/401Unauthorized.yaml",
+   "bytes": 330,
+   "sha256": "ae51631184245b42c5d6ae520d0c77c611acb54f02220c13a9af913e85869ac3"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Responses/403Forbidden.yaml",
+   "bytes": 338,
+   "sha256": "77d53532d530fd62554d964a67954b2bbcd72c7da2fd8f9bc40da2bc537a5e8b"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Responses/404NotFound.yaml",
+   "bytes": 322,
+   "sha256": "d3d8465ebf42f12acecf919a01a303c4d604b97c0e135233cc5db5a88d508bb7"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Schemas/ContentTypes.yaml",
+   "bytes": 219,
+   "sha256": "0a5a4027a0a2e2594437af6c89271afce520e33f3f6997e6ff9f2c8f7b3d1ce4"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Schemas/Context.yaml",
+   "bytes": 613,
+   "sha256": "ab9b489f655d6569571598ee811727c0fb11f93d9c04f5a3776cf3a76a35a51b"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/Schemas/metadata.yaml",
+   "bytes": 6676,
+   "sha256": "d6a66a01729ef6ce7ab0b2d73abe044b2e135083659d3e4bf807fd951ee23254"
+  },
+  {
+   "name": "brapi/Specification/OpenAPI-Components/securitySchemes/AuthorizationToken.yaml",
+   "bytes": 276,
+   "sha256": "ec9ad9aeae06b73fb359ed71f0cafd3e5ee876b4b81db2836668fa037e97f832"
+  },
+  {
+   "name": "brapi/Wiki/Alternative Standards.wiki",
+   "bytes": 803,
+   "sha256": "15bcf28cf7b240ccc705ffe54a7321d751c759a073f8e28b41ace33afcdea6e8"
+  },
+  {
+   "name": "brapi/Wiki/Automated Sample Submission.wiki",
+   "bytes": 9673,
+   "sha256": "a7d0698ed67a81498641021da9cc54be8588e15666c0690dfb7a44681a43a70f"
+  },
+  {
+   "name": "brapi/Wiki/Best Practices.wiki",
+   "bytes": 1395,
+   "sha256": "39f71279af28ea6ae8d9d731b19e6c3c9dd83a987237c2536f3934bdf8a5349c"
+  },
+  {
+   "name": "brapi/Wiki/BMS - KDX Integration.wiki",
+   "bytes": 1151,
+   "sha256": "71f857f77469cad2db94b1b65847439e8d5728765238cf25bde8b7dd46b548aa"
+  },
+  {
+   "name": "brapi/Wiki/BrAPI Calls.wiki",
+   "bytes": 1263,
+   "sha256": "09a710c59663fab1800d5937446985db961ba3e09f6167c580d0f122591e5057"
+  },
+  {
+   "name": "brapi/Wiki/BrAPI Community.wiki",
+   "bytes": 360,
+   "sha256": "1218d3da7247a4561f0d5b5403e754d67ac57b31fec8784ef6c19473483828a9"
+  },
+  {
+   "name": "brapi/Wiki/BrAPI Objects.wiki",
+   "bytes": 6629,
+   "sha256": "f71beeeb1f5c1907534219348f9411998e7f777be1b9bd40e6e98782979682d4"
+  },
+  {
+   "name": "brapi/Wiki/BrAPI Test Suite.wiki",
+   "bytes": 2370,
+   "sha256": "285cc81fc7e166948c9027a6ead6f570497926d01a9527542dfae02ba38afaea"
+  },
+  {
+   "name": "brapi/Wiki/BrAPI.wiki",
+   "bytes": 3107,
+   "sha256": "7189d5a07c02493b7d2c65232534a4e690ec9203c86e7ebe4cde4e221f99c848"
+  },
+  {
+   "name": "brapi/Wiki/Concept Diagrams.wiki",
+   "bytes": 357,
+   "sha256": "6072373c76d1c6adbb2dd4d116a20f122dbf4bc143a02ea0c72e179a53a09bce"
+  },
+  {
+   "name": "brapi/Wiki/Convert to ICASA-AgMIP.wiki",
+   "bytes": 293,
+   "sha256": "5ec4c84d66e26f93ab5026e95c6f11c27040e5694df40f85b9d42bffe50313d7"
+  },
+  {
+   "name": "brapi/Wiki/CORS.wiki",
+   "bytes": 621,
+   "sha256": "88d8460bb6d8482d433e5027ea5c4f0fcc840db20cf6dd04616a495309c61c6f"
+  },
+  {
+   "name": "brapi/Wiki/Data analysis and visualization (HIDAP).wiki",
+   "bytes": 254,
+   "sha256": "9ee28fc3ce27b77ee6ec6abbea8f3d8c51a2e1bffe0f8a96712d3d57f6a9cb2b"
+  },
+  {
+   "name": "brapi/Wiki/Dates and Times.wiki",
+   "bytes": 611,
+   "sha256": "92408dfaeb9479b8174d87885017d0cde1575bb46f9a4dccb89c1aecc6bf2d2a"
+  },
+  {
+   "name": "brapi/Wiki/DbIds and Names.wiki",
+   "bytes": 3858,
+   "sha256": "e4c52d7e2ffbee7ed74059438dc23d76574571c69373713dc42f5f1c53fe4dc1"
+  },
+  {
+   "name": "brapi/Wiki/Elixir Excelerate phenotyping data discovery.wiki",
+   "bytes": 4131,
+   "sha256": "6242e686179cab473ab93ad782f9eaaa693b4ac64a4f1427128d007c90daf790"
+  },
+  {
+   "name": "brapi/Wiki/Error Handling.wiki",
+   "bytes": 4542,
+   "sha256": "3b217cbed1bc5d2811a53c5c9e1064f3e4fdcf8944c7bd2c29cec68b8b8fa1c9"
+  },
+  {
+   "name": "brapi/Wiki/Flapjack Genotype Visualization.wiki",
+   "bytes": 2465,
+   "sha256": "ad7424ab2c0879e2b53e3291d37faf87472259c4bef94abdaf8d5c76aa256cea"
+  },
+  {
+   "name": "brapi/Wiki/Genotyping Search Usecase.wiki",
+   "bytes": 716,
+   "sha256": "bc25e96a464826cba7124a245e098657a0bc61fcb279b02abe66b590ba92511c"
+  },
+  {
+   "name": "brapi/Wiki/Getting Started.wiki",
+   "bytes": 36,
+   "sha256": "9444caf701328994777a5cdcb1bbe7dd22dd26482176803f67c6c606f46b5935"
+  },
+  {
+   "name": "brapi/Wiki/GOBii and Flapjack Allele Matrix Data.wiki",
+   "bytes": 4182,
+   "sha256": "c091f471b0ecfad034b07d734cc4ee71ae8b075bff00b04d3843d8f030f093d8"
+  },
+  {
+   "name": "brapi/Wiki/Hackathons.wiki",
+   "bytes": 21818,
+   "sha256": "ecaa7d9e2c11f43e6fcc8518b440dcc9f58139f3d98a63090132d9899ce3473b"
+  },
+  {
+   "name": "brapi/Wiki/Is Germplasm Present.wiki",
+   "bytes": 970,
+   "sha256": "6e80841cf30b9ea19e887277d619224785c7842bf4eb859ec7a89efe0aea15d3"
+  },
+  {
+   "name": "brapi/Wiki/Location Coordinates.wiki",
+   "bytes": 2190,
+   "sha256": "486cb71c5178e4c2eedb58ddfd7c9ad077be771026f084de10955b554e28edbd"
+  },
+  {
+   "name": "brapi/Wiki/Main Page.wiki",
+   "bytes": 19,
+   "sha256": "d8bac92cb0032072c834aed1f9f5e3bcfaf95ccf2d4d37a489e2d428d4722996"
+  },
+  {
+   "name": "brapi/Wiki/MIAPPE Mapping.wiki",
+   "bytes": 2549,
+   "sha256": "811124b50cbf0855bfb0ff32e54f194c1c80ebde7fc635773316f1e0d4cb5ded"
+  },
+  {
+   "name": "brapi/Wiki/MIAPPE.wiki",
+   "bytes": 10949,
+   "sha256": "660d7975172777df27d40c626fef4ad69635f0644b831b7325fc43d2e0dfe39b"
+  },
+  {
+   "name": "brapi/Wiki/Observation Levels.wiki",
+   "bytes": 4636,
+   "sha256": "686694571f9fc155f2c6234e4c0a2b52fea63b023c2f75191d9b2f9fb2a96d60"
+  },
+  {
+   "name": "brapi/Wiki/Old Documentation.wiki",
+   "bytes": 462,
+   "sha256": "d8d0b6ca66b40892b457f32a6235593868c4e7e7b6aaf7fe0f008f97e7f1546e"
+  },
+  {
+   "name": "brapi/Wiki/Pagination.wiki",
+   "bytes": 2037,
+   "sha256": "7c36a88ab510ea42153d83ce7ed7675707b4e839777117a50474139b4bcef2e0"
+  },
+  {
+   "name": "brapi/Wiki/Phenotype Data Collection.wiki",
+   "bytes": 5682,
+   "sha256": "d5043e3b01dab1ecb5d14355bc7b61045afe8e502bf7e98b80db519cd8c5b610"
+  },
+  {
+   "name": "brapi/Wiki/Project Team Designations.wiki",
+   "bytes": 158,
+   "sha256": "6468b0ee69d923f86ac5cfc0ae61faabff4ae61455ebaf347b407adfd44f03f4"
+  },
+  {
+   "name": "brapi/Wiki/README.md",
+   "bytes": 274,
+   "sha256": "89f3696b4ed71c03d504d926c8a248243562dae94ef777be8b96b3716762f845"
+  },
+  {
+   "name": "brapi/Wiki/Request Objects.wiki",
+   "bytes": 44,
+   "sha256": "26a60a79f30abb68b08e8649b84d10fcb767d51fb1d170d64e59f1d71f9c6273"
+  },
+  {
+   "name": "brapi/Wiki/Required and Additional Fields.wiki",
+   "bytes": 116,
+   "sha256": "621c33b74d4e0c6701d97714c8e37c848e3e3918611170b9d6b7545c3dde7822"
+  },
+  {
+   "name": "brapi/Wiki/Response Objects.wiki",
+   "bytes": 110,
+   "sha256": "6435de3f9d26ecd6ab4d725b1d8e65ca1c4ef5b0588f0500396174a94d37adf1"
+  },
+  {
+   "name": "brapi/Wiki/RESTfulness.wiki",
+   "bytes": 1939,
+   "sha256": "0853ba50259145988a820a825167af4a783b34ca44a006a5d73dc9610eb5b285"
+  },
+  {
+   "name": "brapi/Wiki/Sample Collection.wiki",
+   "bytes": 23,
+   "sha256": "dbe943ea2db1c70273d062f39577056c88d424b0299799c3c4e9489e1339eb39"
+  },
+  {
+   "name": "brapi/Wiki/Sample Data To Lab.wiki",
+   "bytes": 41,
+   "sha256": "685d2b1ba1f49e76fc4e40bae44a26645e9abda98d5fdc8b952d0bdc2c247eca"
+  },
+  {
+   "name": "brapi/Wiki/Search Services.wiki",
+   "bytes": 16086,
+   "sha256": "a60c89ae8a29b0fabfb651ffe7f02c4ff8ad3a4d486e220e7c1db8b2a445f792"
+  },
+  {
+   "name": "brapi/Wiki/Service Registry.wiki",
+   "bytes": 160,
+   "sha256": "cf250bdfb006b38a70ea50607af806b34a9e8363c418819e4dde14e38a5bad52"
+  },
+  {
+   "name": "brapi/Wiki/Trial Search Usecase.wiki",
+   "bytes": 1708,
+   "sha256": "df03a176ae4a84e5071845bb8fa0f5d92fbdabb43013232b129515b4a7d8f103"
+  },
+  {
+   "name": "brapi/Wiki/TSV Expected Format.wiki",
+   "bytes": 850,
+   "sha256": "ec9921e9b8c539787d9af34a06faae009c515370be4188eb9b74b067561209a3"
+  },
+  {
+   "name": "brapi/Wiki/Use Cases.wiki",
+   "bytes": 741,
+   "sha256": "2707457807dd643eb22bbc578e7a632e5ba429a21757829fa872976317d4eb4b"
+  },
+  {
+   "name": "brapi/Wiki/V1.0.wiki",
+   "bytes": 95,
+   "sha256": "688845120eac038a294b520ab4633632727f6d4284d7deaba710d3224bba2e96"
+  },
+  {
+   "name": "brapi/Wiki/V1.1.wiki",
+   "bytes": 94,
+   "sha256": "6179983d5254d0186c1c1107bdfa5af011a71bcef723db0d2c57c45b36367c06"
+  },
+  {
+   "name": "brapi/Wiki/V1.2.wiki",
+   "bytes": 117,
+   "sha256": "0ceb25169017719c10c4bff921e5cb8be1f29623e359914dc3074f1b4319a188"
+  },
+  {
+   "name": "brapi/Wiki/V2 Suggestions.wiki",
+   "bytes": 1718,
+   "sha256": "58e1fcc2ef3d7f2da541da56fe7f536c3ce4211bbc7db93db7e8c3c8cecb0c80"
+  },
+  {
+   "name": "brapi/Wiki/Versioning.wiki",
+   "bytes": 31,
+   "sha256": "8e8cc8918c7b59785e8e6fe4791d783acb507db1cb3161910d5965bb45152f66"
+  },
+  {
+   "name": "brapi/Wiki/Weekly Meeting Notes.wiki",
+   "bytes": 36298,
+   "sha256": "f5a7ccea6bb74860dbd2cd8fb47f37e2e12f9b34885ea1238d73a12fb0f21233"
+  },
+  {
+   "name": "brapi/Wiki/images/Attention.png",
+   "bytes": 1081,
+   "sha256": "3cda2d63d659a16622414fd6a234fa36adb53b68b4a5358a3373a6171ccd3e14"
+  },
+  {
+   "name": "brapi/Wiki/images/AuthorizationCodeGrant.png",
+   "bytes": 52867,
+   "sha256": "ab7659128afc1f22e5bd34707229406070ea9fa21bb83e6d5a8ca08462d114ac"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration1.png",
+   "bytes": 28257,
+   "sha256": "2258ee19e361a3ced53423d7d13a94807744e23a768c7b0d8f947918edcdcb5d"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration10.png",
+   "bytes": 39572,
+   "sha256": "4a42866cf9dbb7e3e9328f6ef99bcc32d7ce3e6f06de10005fa734cfbb514702"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration11.png",
+   "bytes": 39742,
+   "sha256": "51bb14c6d988850c821fed144b57f3afde9a4dd1a738a323b1da81d97f9b71f5"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration12.png",
+   "bytes": 40665,
+   "sha256": "ea6fc3114cd8ef04da05af0ccbad585041e2ee1e745f08425e8a2e1ac1edeed8"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration13.png",
+   "bytes": 63362,
+   "sha256": "5ccc364daf2a6b4df40b49cc0c169f797739be7a4fe4b2f9deab6c8183104039"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration14.png",
+   "bytes": 31920,
+   "sha256": "5a62330f5a98ab6212e35d1a36ec8b454c4486fd8c7f4e7f0d249daa9f0c3d7f"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration15.png",
+   "bytes": 33597,
+   "sha256": "f8bf2abc6c261d04958e04a7216793558284a941add4bec143d32793606d955e"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration16.png",
+   "bytes": 28252,
+   "sha256": "2579039cd44ce9a8576f0abe2b29ac745c6e08cd774ce91e06551c7cd1c86b92"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration17.png",
+   "bytes": 37911,
+   "sha256": "3ff1800fad0b9773ef4aef8f6626fc4e2eb69e7ae935f5a44f8eddf911f98f82"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration18.png",
+   "bytes": 17343,
+   "sha256": "68da5b6828b7b1567f34babb6570808fd2fbb826f126d3ff7cb8e0c6f62a16e4"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration19.png",
+   "bytes": 43862,
+   "sha256": "f39d3ecd1a53d23897a6aefc961a42bb0574d72bea70dcdffb4b88c5dfd73ff3"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration2.png",
+   "bytes": 5187,
+   "sha256": "4f6abac02abac80e4c7e65a056e5d5c2854464a101661279abc373530c02efea"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration20.png",
+   "bytes": 14061,
+   "sha256": "b46fcab98156fb7746cbf0a0ac6bec9b619d17078e2f0fdf7b33bac42efe70af"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration21.png",
+   "bytes": 5042,
+   "sha256": "19649b0190031efa65a2dbbc09f32f5ec9c0c9b55b7b7fb78606bf1d711a1a30"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration22.png",
+   "bytes": 17824,
+   "sha256": "139909caaac90d0465b765e1a74e6abe0c3b56e7ea2edb77c4504bdd49bf1e0d"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration23.png",
+   "bytes": 5411,
+   "sha256": "093d38485eaab49cda7a625e0b75c5c565baf6721e2743a3f4f585a79af95603"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration24.png",
+   "bytes": 113169,
+   "sha256": "750f478fa6aac780f87acdb3e6c9fb8244b32293cb67dfe453efa5da1e4fe06d"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration25.png",
+   "bytes": 19323,
+   "sha256": "75320e4e0318affc7199701929cd6334a718d246494787b32071e86004e43648"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration26.png",
+   "bytes": 25454,
+   "sha256": "df30bdb7ebe0beb3e89da05d1097df01857a1b92a5bd291e8bac71c628c6ef35"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration3.png",
+   "bytes": 98738,
+   "sha256": "2246108387bd790433430401d0d6a0c814265a51b15f8393ce7d462356353c2e"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration4.png",
+   "bytes": 18617,
+   "sha256": "624e014b50647f647b057ed922a942f474ddc981d992a929358a0c8229fb1014"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration5.png",
+   "bytes": 96296,
+   "sha256": "3c1cf85274ac9d46e85e2fdab93d3b36f1a8bd3b5be86c6edbe9b72a2f8fb9b6"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration6.png",
+   "bytes": 5862,
+   "sha256": "a7a8cf9307dab21db8cfb0f4be42aa322f269f237ac197123b5a27557e681e90"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration7.png",
+   "bytes": 52662,
+   "sha256": "fcac76920e8711e35dc9e996c91b358254b65f81e80d8f3b9f232c2d8207e0b9"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration8.png",
+   "bytes": 34521,
+   "sha256": "91f35625a43909dadfabca6939ea43b0aedef94264943f262675e57f53babb98"
+  },
+  {
+   "name": "brapi/Wiki/images/BMS-KDX-integration9.png",
+   "bytes": 32510,
+   "sha256": "6a6f31423c6dd8e3449f723cc0ca223eab720e8eaf0d963b4fe6fafe292ee138"
+  },
+  {
+   "name": "brapi/Wiki/images/BrapiDiagram.jpg",
+   "bytes": 251235,
+   "sha256": "c363f68c850485310932a9808e9b545471b8bfde6a53e6769c7e5d3dd1744380"
+  },
+  {
+   "name": "brapi/Wiki/images/ClientCredentialstGrant.png",
+   "bytes": 24814,
+   "sha256": "a8fe4c1488676e8dfe8e19635b504cf5461c33f75e2fd030c246bd28b62b0649"
+  },
+  {
+   "name": "brapi/Wiki/images/Designations-chart-v1.jpg",
+   "bytes": 45690,
+   "sha256": "3f497443bf4c9b21341b0d1390d48e0393d09fbe6e82103788fcdbafc0d516bd"
+  },
+  {
+   "name": "brapi/Wiki/images/Designations-chart-v2.jpg",
+   "bytes": 46073,
+   "sha256": "54f642d184aef219d7ebd52a96d09105988108a70c98ba9b19194ac66953cd5a"
+  },
+  {
+   "name": "brapi/Wiki/images/Designations-table-v1.png",
+   "bytes": 78102,
+   "sha256": "5595b70d93be84eb43789e5b6139ab44a130a4c6d74e58898f3e70919dcb768d"
+  },
+  {
+   "name": "brapi/Wiki/images/ImplicitGrant.png",
+   "bytes": 47908,
+   "sha256": "9fae257a9d3df30d09bb19dc5e00d6cbf7b5397c6d308303c9028f2d75c8d409"
+  },
+  {
+   "name": "brapi/Wiki/images/Old_BrAPI_Dataset.png",
+   "bytes": 189507,
+   "sha256": "565e7ce7fc6d27c43b984dc740ab1ae6243a0b967b1c459de6bc00dd307c983f"
+  },
+  {
+   "name": "brapi/Wiki/images/ResourceOwnerPasswordCredentialsGrant.png",
+   "bytes": 42545,
+   "sha256": "7d03ebfdfe3bd30e71ec9fa0eebfa7b50929fe1a212257c88e6d81723607b89f"
+  },
+  {
+   "name": "brapi/Wiki/images/Trial_Design_V.1.0.0.jpg",
+   "bytes": 41686,
+   "sha256": "667ffd4926360efa45f307839f004df9913d1bfe2b264cabb6f5d245fc4a2289"
+  },
+  {
+   "name": "brapi/Wiki/images/V2_search_scenarios.png",
+   "bytes": 40888,
+   "sha256": "cf2ef5b522e5c9c15c2e39e06cfbabd5b7bf089b39e9a0f46a11427f7f18e670"
+  },
+  {
+   "name": "brapi/Wiki/images/Vendor_Sample_Submission_v2.png",
+   "bytes": 100959,
+   "sha256": "f905d351a075ec53ebf2757fd27703b102944e17bb5f6b99eafc37cdba579eca"
+  },
+  {
+   "name": "brapi/Wiki/images/Vendor_Sample_Submission_v3.png",
+   "bytes": 100959,
+   "sha256": "f905d351a075ec53ebf2757fd27703b102944e17bb5f6b99eafc37cdba579eca"
+  },
+  {
+   "name": "cropontology/CO_356-page.html",
+   "bytes": 14527,
+   "sha256": "9f1ec880c8ac3f90c1dceb926376aaf85de75b497ce47cffc627795fce12fc68"
+  },
+  {
+   "name": "cropontology/CO_356-variables.json",
+   "bytes": 350567,
+   "sha256": "06604a0136d2eada6ed377e50b472c4895b1c210ec5120042a7c9953c7aec2d2"
+  },
+  {
+   "name": "cropontology/CO_357-page.html",
+   "bytes": 14887,
+   "sha256": "bd63e6f01905f284c567779157b499637df8de53828d4b2c6aed809ebfcf4bb9"
+  },
+  {
+   "name": "cropontology/CO_357-variables.json",
+   "bytes": 548641,
+   "sha256": "7169954b9cc3667f068c6115499c3b4199589a78a34d83fc01139c8c79f07882"
+  },
+  {
+   "name": "cropontology/CO_370-apple-traits-v1.0.zip",
+   "bytes": 19531,
+   "sha256": "7983610738cef26c9cfca4331f30a35b9efb19cfa0a94f2021446134958b906d"
+  },
+  {
+   "name": "cropontology/CO_370-page.html",
+   "bytes": 15138,
+   "sha256": "d2408f790b5bf95b9af6fa87c6892f7bdea31e3ffc9bf945d614ad447a8499a1"
+  },
+  {
+   "name": "cropontology/CO_370-variables.json",
+   "bytes": 81104,
+   "sha256": "267311e4d373d99bcbba3832264ab1d634cf5ce16f3ce9351aa878725e000d70"
+  },
+  {
+   "name": "cropontology/CO_371-page.html",
+   "bytes": 15598,
+   "sha256": "c205d9026761a230205c9cfc164a47195d69e796af5abe1c180cbe2e5ff863d3"
+  },
+  {
+   "name": "cropontology/CO_371-variables.json",
+   "bytes": 251157,
+   "sha256": "58a1d17d519567bfe4a87b7192f0ff532b8ec6d8fee97f0cad50d5511c16c2a9"
+  },
+  {
+   "name": "cropontology/CO_372-page.html",
+   "bytes": 15813,
+   "sha256": "8691896d49cc2d3624344cc1a2387f25fc1fc823b3f5adb1fc6655e08c915fe0"
+  },
+  {
+   "name": "cropontology/CO_372-variables.json",
+   "bytes": 198242,
+   "sha256": "2be577de0995afda5bd319abf52c5793fb1e0b38306b3aa2d9d4b94b00e7af68"
+  },
+  {
+   "name": "cropontology/CO_370-apple-traits-v1.0/Planteome-CO_370-apple-traits-2e0464a/CO_370 TD.xlsx",
+   "bytes": 17269,
+   "sha256": "1233fa0b6ef0abd49a529d249e94d51ca8366a0b7c622933473b6205834d5927"
+  },
+  {
+   "name": "cropontology/CO_370-apple-traits-v1.0/Planteome-CO_370-apple-traits-2e0464a/LICENSE",
+   "bytes": 7048,
+   "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+   "name": "cropontology/CO_370-apple-traits-v1.0/Planteome-CO_370-apple-traits-2e0464a/README.md",
+   "bytes": 264,
+   "sha256": "01317b8d155aa35d53e929873b2c80c2c5ae1d906f7ccada2cc6c25bba9c119d"
+  },
+  {
+   "name": "ensembl_plants/release-57/Compara.110.protein_default.nh.emf.gz",
+   "bytes": 145484786,
+   "sha256": "skipped_large"
+  },
+  {
+   "name": "ensembl_plants/release-57/Prunus_persica.NCBIv2.57.gff3.gz",
+   "bytes": 7643402,
+   "sha256": "96f0f711fd1c95a455b7eb5003fb06ac47a6c798cef6c3150a6e0ef33f0575b1"
+  },
+  {
+   "name": "ensembl_plants/release-57/Prunus_persica.pep.all.fa.gz",
+   "bytes": 8659685,
+   "sha256": "1982cd9226619d21b22a76c8d80c72b331dc737cab53443b032c67e71ca57d7b"
+  },
+  {
+   "name": "ensembl_plants/release-57/Compara.110.protein_default.nh.emf.gz.parts/p0",
+   "bytes": 5111808,
+   "sha256": "e776a6947c809ca998f6d1e2c4759f92a16ccbdd06005d16a39f88ebfe27e1dd"
+  },
+  {
+   "name": "ensembl_plants/release-57/Compara.110.protein_default.nh.emf.gz.parts/p1",
+   "bytes": 4128768,
+   "sha256": "62128a21b65b26f29b020655fd5083623e67c852ff4c5977ca5c82d441e44270"
+  },
+  {
+   "name": "ensembl_plants/release-57/Compara.110.protein_default.nh.emf.gz.parts/p2",
+   "bytes": 4849664,
+   "sha256": "ae32a0aaa522b4127b8554e18af6e82c5b80da38197e7ae612a2ab23c92d7d4b"
+  },
+  {
+   "name": "ensembl_plants/release-57/Compara.110.protein_default.nh.emf.gz.parts/p3",
+   "bytes": 5046272,
+   "sha256": "8076063826175fd19af66600e1adaef5ac456840e44ded05d14473c9544525e9"
+  },
+  {
+   "name": "ensembl_plants/release-57/Compara.110.protein_default.nh.emf.gz.parts/p4",
+   "bytes": 3997696,
+   "sha256": "90b90c1700b117143088e84edc0dc619411e389140f08cf0c82e1a0284e061a1"
+  },
+  {
+   "name": "ensembl_plants/release-57/Compara.110.protein_default.nh.emf.gz.parts/p5",
+   "bytes": 4587520,
+   "sha256": "1ab54312439381f23af7683145531465cbed22beb60ce3d64d3ff06c5dd5a8a7"
+  },
+  {
+   "name": "ensembl_plants/release-57/Compara.110.protein_default.nh.emf.gz.parts/p6",
+   "bytes": 4587520,
+   "sha256": "7af0fef23639f7b8b2c9965b84c18e6878230b431b57343ff268431cbc269582"
+  },
+  {
+   "name": "ensembl_plants/release-57/Compara.110.protein_default.nh.emf.gz.parts/p7",
+   "bytes": 5832704,
+   "sha256": "f35fca62a76ffefda6f39ba3cec1cd4b4114bf5c8f9a230d0e752d8a9c4a6ab1"
+  },
+  {
+   "name": "europepmc/apple_traits_corpus.jsonl",
+   "bytes": 6787079,
+   "sha256": "82cb69f8e11fd075abdf5afca19638b54c57eeba4833ebd46d655ca2ae5a0801"
+  },
+  {
+   "name": "europepmc/literature_edges_v2.jsonl",
+   "bytes": 574788,
+   "sha256": "e96b1c466d804236f3072562f534a7556d851cfa2e870cfc8a3ed41b65b43c9c"
+  },
+  {
+   "name": "europepmc/shard_0.jsonl",
+   "bytes": 1722028,
+   "sha256": "9abfc215be441a42bc920416490cc398d7e71ae3972fe7c2baf02ad2d85e4804"
+  },
+  {
+   "name": "europepmc/shard_1.jsonl",
+   "bytes": 1647717,
+   "sha256": "f55c4705b669074eedef1b0d57e87e61a0abe78a11a856cfb2485676c83b870b"
+  },
+  {
+   "name": "europepmc/shard_2.jsonl",
+   "bytes": 2582768,
+   "sha256": "8708e330a2dec29ea0ad23e75df080ed63fb06056220edd94cc0e10d135f2b29"
+  },
+  {
+   "name": "europepmc/shard_3.jsonl",
+   "bytes": 1528600,
+   "sha256": "10f0660e2cbfae1355628e3053bfd6e787f6467fbe8fe120974b5ae34588ec77"
+  },
+  {
+   "name": "europepmc/shard_4.jsonl",
+   "bytes": 1724292,
+   "sha256": "979c08a3edb7da4aadb5e09a3bc1d80dc8f6d3247d2224bd54069fdbc95bc61a"
+  },
+  {
+   "name": "europepmc/shard_5.jsonl",
+   "bytes": 2361209,
+   "sha256": "7935e79ef890d6b16848f76c171908853af629a679b3058713d2eb973379a708"
+  },
+  {
+   "name": "gdr/480K_snp_pos_GDDH13.gff3",
+   "bytes": 47279021,
+   "sha256": "be0883c5f352b1cc746d5eeca057ff742e331dc5c862cc6bd33737d134647670"
+  },
+  {
+   "name": "gdr/9K_SNP_positions_DH_genome.xlsx",
+   "bytes": 419697,
+   "sha256": "723ce346211d48d1b5850ca3950b7c9b9196221d172bf93c46ad0edae72faabb"
+  },
+  {
+   "name": "gdr/GDDH13_v1.1_gene_models_20170612.gff3.gz",
+   "bytes": 8449969,
+   "sha256": "d1b77a4e6290d4c1185ac2d0dbec1c9a09efa03ba1eddb5cc0d15512e402044a"
+  },
+  {
+   "name": "gdr/GDDH13_v1.1_interpro.txt.tar.gz",
+   "bytes": 5376432,
+   "sha256": "1d388b088bf862060ed0d165bdd3f8922cff3a2c483f0b212ec8543176adf8da"
+  },
+  {
+   "name": "gdr/GDDH13_v1.1_KEGG-orthologs.txt.gz",
+   "bytes": 173089,
+   "sha256": "259a4d7521d868dcd35dee9b421d16c72391a8b8d56e5fc5f654a06913d8cc02"
+  },
+  {
+   "name": "gdr/GDDH13_v1.1_KEGG-pathways.txt.gz",
+   "bytes": 228534,
+   "sha256": "5b2337804f993599678edb55bb9089a215616114d9a3972fa05326185edddc07"
+  },
+  {
+   "name": "gdr/GDDH13_v1.1_mrna.fasta.gz",
+   "bytes": 20610759,
+   "sha256": "2113e56ba0b01fc1a0be5866234e428e6e2b2975051e2a0344528d1169b96b3b"
+  },
+  {
+   "name": "gdr/GDDH13_v1.1_prot.fasta.gz",
+   "bytes": 9881612,
+   "sha256": "d91488bbd0a3659ec73d29ce54325a322e141f01bd78acd51e89edd6e9902a90"
+  },
+  {
+   "name": "gdr/GDDH13_v1.1_vs_swissprot.xlsx",
+   "bytes": 4367627,
+   "sha256": "f01fefb78bbb7a529465046ee4dbdaeb0d8c8364f288430c2e5a915cad86181c"
+  },
+  {
+   "name": "gdr/gdr_germplasm_malus_x_domestica.tsv",
+   "bytes": 13711672,
+   "sha256": "63bdd1b7d758c540b09c5fd0ad6554d3e777083d35ef59bbccde101b6828a306"
+  },
+  {
+   "name": "gdr/gdr_markers_malus_x_domestica.tsv",
+   "bytes": 479915107,
+   "sha256": "skipped_large"
+  },
+  {
+   "name": "gdr/gdr_qtl_gwas_all_rosaceae.tsv",
+   "bytes": 16923172,
+   "sha256": "2e347d05c885b3e23a5d84245c71376162fe5cbf4077a2c63c0cef8a0eaa2360"
+  },
+  {
+   "name": "gdr/_gddh13_page.html",
+   "bytes": 41397,
+   "sha256": "0da52bd9e2ae07638042b54eb3a82ef36eb81267c0cb095e9808de4465a4e5cb"
+  },
+  {
+   "name": "genesys/genesys_passport_apple.tsv",
+   "bytes": 7703860,
+   "sha256": "1e2c468d90fc468949725aeccd1afd2928bb9ae5396091f07305c95f309e6312"
+  },
+  {
+   "name": "genesys/genesys_passport_fruit_trees.tsv",
+   "bytes": 2406832,
+   "sha256": "f666a967ecd121ddd64b9be0d4dac0a8ee1a7af2db2e910c6607e210ad64de06"
+  },
+  {
+   "name": "genesys/genesys_passport_genus_citrus.tsv",
+   "bytes": 1131525,
+   "sha256": "dbb201e3696e6a293a39d1b6202efeb8f5d60279b2841d8a11dce25977430892"
+  },
+  {
+   "name": "genesys/genesys_passport_genus_fragaria.tsv",
+   "bytes": 1645035,
+   "sha256": "63ed0a1598b5922d8e0ddfe9747f2b516d99269944ca56d15b2ebfd50ca3e82a"
+  },
+  {
+   "name": "genesys/genesys_passport_genus_malus.tsv",
+   "bytes": 12070376,
+   "sha256": "c0640c933f9b0db2e0239d4d7d8c6a345ee9e97208d7d4f6f28f0c4b83f64a7a"
+  },
+  {
+   "name": "genesys/genesys_passport_genus_musa.tsv",
+   "bytes": 1087207,
+   "sha256": "7168e8a4eee4dcb7b4ff03c1947b3684efedddb61523d58235d39b9c91a65da4"
+  },
+  {
+   "name": "genesys/genesys_passport_genus_prunus.tsv",
+   "bytes": 7565776,
+   "sha256": "971ba3ef1872171d4ac21735b2b9042f8a24a7444359b1a40404b43661945ec6"
+  },
+  {
+   "name": "genesys/genesys_passport_genus_pyrus.tsv",
+   "bytes": 4981741,
+   "sha256": "8b7cbdecfc7cf9dc6dee7dc9a39c6ce07d022a10054bc3cb26ab3f7b7fc5d860"
+  },
+  {
+   "name": "genesys/genesys_passport_genus_rubus.tsv",
+   "bytes": 1086356,
+   "sha256": "536f273fea9034150c8996d71922751deab427fa55cf7851e0d50b69fcd2ac8a"
+  },
+  {
+   "name": "genesys/genesys_passport_genus_vitis.tsv",
+   "bytes": 15318197,
+   "sha256": "5334492b43a93a51bddd0554c7e1aa6ed65ebef21d09ad1ef61fb54cabee6fb9"
+  },
+  {
+   "name": "go/go-basic.obo",
+   "bytes": 32227785,
+   "sha256": "b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc"
+  },
+  {
+   "name": "literature/europepmc_cache/11d0cf3ceb7ade12d6ea7ee3ca6b737b.json",
+   "bytes": 49690,
+   "sha256": "0dec58095fd967e72ee2647be9c401389a945f5c3313d5a7eea78cf6baf24c15"
+  },
+  {
+   "name": "literature/europepmc_cache/159008231d92f101273a3c62e82fd897.json",
+   "bytes": 42101,
+   "sha256": "b5fd2d0569b7cc6f6c2c258bcbcf59cb3b3d7079ca4b632eee2cbaad3e2fe50e"
+  },
+  {
+   "name": "literature/europepmc_cache/184e895ff6f6000d229d10d98f75ced7.json",
+   "bytes": 43147,
+   "sha256": "820298e7fe1fae8d3da3fcef07525a69abeba971d36b00b5b7c9c28353826a89"
+  },
+  {
+   "name": "literature/europepmc_cache/19a42f76f61651dd92149dea4385bb73.json",
+   "bytes": 37472,
+   "sha256": "b51c07b38e9f9e43692ff2e976708cb8cfd0620c4971d7279bad077b39a6aaff"
+  },
+  {
+   "name": "literature/europepmc_cache/215b2cd78e6eedc752ff927f9973a4f8.json",
+   "bytes": 44763,
+   "sha256": "16d4ca4b07fd5be8a8159336808e4526ed138313b13bcfdaaee497ff37aefbd6"
+  },
+  {
+   "name": "literature/europepmc_cache/229c17d3f0954b8ce146deb0e03e16a9.json",
+   "bytes": 10329,
+   "sha256": "4db3384087a4f229dc3d63276e7d5cd73913e61fbccaaca59442281b4f509507"
+  },
+  {
+   "name": "literature/europepmc_cache/51712734869615d2bf9da1f7feb0b120.json",
+   "bytes": 39682,
+   "sha256": "f67477eae217a90fcf5bb73106b8d9ee45149aae89b9ee67b5325146cd382ab8"
+  },
+  {
+   "name": "literature/europepmc_cache/739bb7fe23ded55addeaf17e03ccda4b.json",
+   "bytes": 222,
+   "sha256": "eea2823afbed29ac41ba1da90df85f91a4bfe36d0a4451629b26cf7532afe180"
+  },
+  {
+   "name": "literature/europepmc_cache/7aca26de7e37f8bf16d3e95c8f7471e3.json",
+   "bytes": 32635,
+   "sha256": "42c204c8e6b181a10e24255083678b4687e1802814a6816b45b7bf362849a9c5"
+  },
+  {
+   "name": "literature/europepmc_cache/7ec943cbfe409929bb3c51ff2dfe09dd.json",
+   "bytes": 6354,
+   "sha256": "63ef2bc560ce3c79e4a52645d232bfceae8965fb050fc2ef03cfa2433a36870e"
+  },
+  {
+   "name": "literature/europepmc_cache/7f6ceceb22f4ef9139e3da5855431869.json",
+   "bytes": 18438,
+   "sha256": "b7cd6bf27280cb3bdb70fff68a1094d4468959fcc88e1997e81c892fb89699a9"
+  },
+  {
+   "name": "literature/europepmc_cache/942b2f8c1ce7009489b0a795dd882013.json",
+   "bytes": 220,
+   "sha256": "0a06ef1335a841a916fb3cffb35d12a403d8c569840e17c691a29b52c5a19938"
+  },
+  {
+   "name": "literature/europepmc_cache/95b430327076cf13e88d0e585528d63d.json",
+   "bytes": 217,
+   "sha256": "6b77990b6310dee0e78a4c867092056b2c46e7192c97688f30e4532fb59bef73"
+  },
+  {
+   "name": "literature/europepmc_cache/9fd24f69514c4b708ace725a72c40c9d.json",
+   "bytes": 47793,
+   "sha256": "a6363b37248aa2dbb1cd4635c268c8d92d020997fa62859f0882b6fff4b20473"
+  },
+  {
+   "name": "literature/europepmc_cache/b85bbd065880766a3842d3ac432783d9.json",
+   "bytes": 32099,
+   "sha256": "b48c9a209358b4d2ea302f1c5a45b7c1ffb5ab45d5a8a6a5e04eccf1ee7bc616"
+  },
+  {
+   "name": "literature/europepmc_cache/bf8dd6fe21936c04fa3b0711afc76762.json",
+   "bytes": 38269,
+   "sha256": "1bf31cb92b6ca2cc1e4599abbe51b588c63242f719ff7a3985e37022de0e09c8"
+  },
+  {
+   "name": "literature/europepmc_cache/d05c430c97c77684f4a3e6953b86bf7d.json",
+   "bytes": 9266,
+   "sha256": "065c956b319a20a99792026f3555ceeea0f5ca846bd0154cebe22c2df89a6041"
+  },
+  {
+   "name": "literature/europepmc_cache/f1c3a057baa9ac623f036cbf9abc18b5.json",
+   "bytes": 47549,
+   "sha256": "b9c067e1fbe7cc7c9cb5918aa3ad93780eeebe214a88d38fa46d5952e350a7a3"
+  },
+  {
+   "name": "mcpd/FAOBIOVERSITY_MULTI-CROP_PASSPORT_DESCRIPTORS_V2.1_2015.pdf",
+   "bytes": 111557,
+   "sha256": "561211833da1cc7f51a1963d26bf8ad87344110382ab70f44c24b5a9fd01ccf2"
+  },
+  {
+   "name": "mcpd/mcpd-2.1-genesys-docs.html",
+   "bytes": 63214,
+   "sha256": "b8e0069bdbbf0f3fc796ee596b4e9ab000e6a08ce789d199be34913ca8b296ad"
+  },
+  {
+   "name": "miappe/MIAPPE_Appendix_Environment.tsv",
+   "bytes": 6416,
+   "sha256": "c10dee49a1fc3da4f5ad81f0a5a2b7d3c1f2f27dd8f3f957da189a761e064aa2"
+  },
+  {
+   "name": "miappe/MIAPPE_Appendix_Experimental_Factor.tsv",
+   "bytes": 5599,
+   "sha256": "4bed4fbedecf2a59a48afc8771bfb615957132b29f0846e0155d19237c4f9cad"
+  },
+  {
+   "name": "miappe/MIAPPE_Checklist_Data_Model.html",
+   "bytes": 208241,
+   "sha256": "d7dae2496a262a5f689f65255697aacb9a3b83a2f2943f1c63bdf3cf44d4a100"
+  },
+  {
+   "name": "miappe/MIAPPE_Checklist_Data_Model.pdf",
+   "bytes": 103508,
+   "sha256": "1146d1debad39093901f28b58fda960e09cd2123a97e63db0cf99c3e179fa990"
+  },
+  {
+   "name": "miappe/MIAPPE_Checklist_Data_Model.tsv",
+   "bytes": 26554,
+   "sha256": "2296c8c5897ee72177da50138679b513605f21c3d3f767d9b92c572c8002062b"
+  },
+  {
+   "name": "miappe/MIAPPE_Checklist_Data_Model.xlsx",
+   "bytes": 31321,
+   "sha256": "bc66541f23ce11bc4c0d88c1fd08670c3a3705d76081aafecacd964534fa6704"
+  },
+  {
+   "name": "miappe/README.md",
+   "bytes": 2197,
+   "sha256": "29171cca61054e49b870b81baebee233678035cc018eca8d186a70faa2a7448d"
+  },
+  {
+   "name": "miappe/RELEASE-NOTES.md",
+   "bytes": 3001,
+   "sha256": "421ce0e3d95891f19991c1f434821ba13f411f3fe9303a6db2c6287bef3fa761"
+  },
+  {
+   "name": "peco/peco.obo",
+   "bytes": 422850,
+   "sha256": "ec5d762eeeb5a5ab04a52fb696ef5fb1ab16fbeb791ecee3e6e822777962d20d"
+  },
+  {
+   "name": "peco/peco.owl",
+   "bytes": 1653874,
+   "sha256": "5a75230cb6ec03a5ceb04b7ae5665d65530fdaa8691e6729c3d120261085dbfe"
+  },
+  {
+   "name": "po/po.obo",
+   "bytes": 1338438,
+   "sha256": "d90949737a9925bdb775ba7dd4a9521cb63ca4acd40211e4c7661655f379f4c9"
+  },
+  {
+   "name": "po/po.owl",
+   "bytes": 5426306,
+   "sha256": "a066a2091b96dc6c960683a67936ccda4926afd96e4edb22df9e30feec16e9e0"
+  },
+  {
+   "name": "string/3750.protein.aliases.v12.0.txt.gz",
+   "bytes": 2202296,
+   "sha256": "257b8cfda46f53f36e9bb1487ace8cf6c704450943bdd6678afac9c980cc3e7d"
+  },
+  {
+   "name": "string/3750.protein.links.v12.0.txt.gz",
+   "bytes": 97872132,
+   "sha256": "skipped_large"
+  },
+  {
+   "name": "string/3750.protein.sequences.v12.0.fa.gz",
+   "bytes": 10106510,
+   "sha256": "f49037c6151d1ba1be16c3481cc49805f7cb93843cb2139381d4601f726b43c8"
+  },
+  {
+   "name": "taxonomy/malus_species_esummary.json",
+   "bytes": 30239,
+   "sha256": "7c91aca98dbafd1edbf32c802bfe2282999dcb28a87a44508efb6ecfebaa3565"
+  },
+  {
+   "name": "taxonomy/taxid_3749_malus_genus.xml",
+   "bytes": 4608,
+   "sha256": "a71eb74d707b7389713fca26cceb1764a8e4d96f5e4c2bf8b156057e753e6401"
+  },
+  {
+   "name": "taxonomy/taxid_3750_malus_domestica.xml",
+   "bytes": 6000,
+   "sha256": "03f11b1e3351621895309a115aa6fd62265806a5230bc79f6f5dabe949f40aa9"
+  },
+  {
+   "name": "to/to.obo",
+   "bytes": 946875,
+   "sha256": "e8c8ca6304cf51118605d356a02ec13213f205f5df747bc022df17c23ce8137a"
+  },
+  {
+   "name": "to/to.owl",
+   "bytes": 3219310,
+   "sha256": "369d261d9262fe750c5b1593f92ee3028111e77104b2cfd5a03551cbcb2a16bd"
+  },
+  {
+   "name": "uo/LICENSE.md",
+   "bytes": 18652,
+   "sha256": "cce5d01fa4a83b794271bd2c28cffdf99afd43c803e6ddefddae39b591ea7448"
+  },
+  {
+   "name": "uo/uo.obo",
+   "bytes": 124858,
+   "sha256": "ade7be5a515551d3d653bda8ad256563df322e83c96b41da4f848e8a470c2846"
+  },
+  {
+   "name": "uo/uo.owl",
+   "bytes": 647954,
+   "sha256": "6b29d48454d1e8b6ec07a1d3e7e22012c0e4933a5fb1ef7c0beaa106e7367e10"
+  }
+ ],
+ "counts": {
+  "raw_files": 842,
+  "tables": 38
+ }
+}

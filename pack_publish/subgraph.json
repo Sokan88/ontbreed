@@ -1,0 +1,5110 @@
+{
+ "nodes": {
+  "method:hybridization": {
+   "id": "method:hybridization",
+   "type": "method",
+   "label_zh": "杂交育种",
+   "label_en": "hybridization breeding",
+   "alt_labels": [
+    "有性杂交育种",
+    "组合育种"
+   ],
+   "subMethodOf": null,
+   "definition": "按特定的育种目标选配亲本，通过杂交获得杂种，继而在杂种后代中进行选择以育成符合生产和消费要求的新品种的方法；具体世代路线依作物繁殖体系而变化。对于适于无性繁殖的果树，入选的优良杂交基因型可通过嫁接等无性繁殖维持——无性繁殖维持不等于使其遗传纯合。",
+   "inputs": [
+    "parent:female",
+    "parent:male"
+   ],
+   "outputs": [
+    "outcome:F1",
+    "population:segregating",
+    "outcome:cultivar"
+   ],
+   "preconditions": [
+    "亲本可正常开花且有性亲和",
+    "掌握授粉操作；去雄仅对两性花且自交可育类型必要（依花器结构与自交亲和性判定，自交不亲和或雄性不育材料无需去雄）",
+    "有足够的隔离条件"
+   ],
+   "reproductive_system": [
+    "self-pollinated",
+    "cross-pollinated"
+   ],
+   "key_terms": [
+    "去雄",
+    "套袋",
+    "隔离",
+    "F1",
+    "分离世代",
+    "单交",
+    "复交",
+    "授粉"
+   ],
+   "combines_with": [
+    "method:haploid",
+    "technique:mas",
+    "method:hybridization-backcross"
+   ],
+   "failure_modes": [
+    "花期不遇",
+    "杂交不亲和",
+    "后代表型受环境干扰难选"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "procedure": "proc:hybridization",
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1889",
+     "quote": "按特定的育种目标选配亲本，通过杂交获得杂种，继而在杂种后代中进行选择以育成符合生产和消费要求的新品种，称为杂交育种",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1893",
+     "quote": "优良的基因组合毋需分离纯化，杂种优势也可以通过无性繁殖稳定地保持，不发生分离和衰退",
+     "grade": "A",
+     "note": "果树杂交育种程序不同于一年生作物：优良基因组合毋需分离纯化"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "葡萄育种-育种途径-杂交育种-杂交方式@00:24",
+     "quote": "用有核的跟无核杂交产生的F1代",
+     "grade": "C"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "checked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28",
+    "scientific_by": "expert:Mingxuan-Sun",
+    "scientific_at": "2026-11-01T12:03:23.171092+00:00",
+    "scientific_claim_id": "claim:textbook-hybridization-definition",
+    "scientific_evidence_id": "ev:4ac659c5e121375e",
+    "scientific_endorsement_id": "e-20261101200322-textbook-hybridization-definition"
+   },
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 8,
+    "opinion": "REVISE",
+    "priority": "MEDIUM",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "通过有性杂交使不同亲本的基因重组，再对分离世代选择，育成兼具双亲优良性状的新品种。",
+    "reason": "原文可支持“人工授粉过程”，但不能直接证明所有品种必兼具双亲优点。",
+    "raw_quote_audit": "RAW_EXACT_MATCH",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "RAW_EXACT_MATCH",
+   "previous_definition": "杂交育种通过有性杂交重组亲本遗传变异，并在后代中选择目标性状组合。后代的遗传分离和选择世代因作物及亲本杂合度而异。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "杂交育种根据育种目标选配亲本，通过有性杂交获得后代并进行选择，期望培育符合目标的材料或品种；具体后代世代路线依作物繁殖体系变化。",
+    "reason": "“F2分离世代”和“必定兼具双亲优良性状”不应成为通用定义。",
+    "evidence_level": "C,D",
+    "next_check": "保留通用+苹果等分支",
+    "applied_at": "2026-11-01T10:01:30.286444+00:00",
+    "scientific": "pending_expert"
+   },
+   "reviewed_by": "expert:Mingxuan-Sun",
+   "reviewed_at": "2026-11-01T12:03:23.171092+00:00",
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "去雄降为可选操作（按花器/自交亲和判定）；outputs 去重改用 population:segregating"
+   },
+   "relations": [
+    {
+     "p": "requiresRole",
+     "o": "role:female-parent",
+     "condition": "sexual-cross-scheme",
+     "note": "有性杂交须有雌配子来源方；去雄非普遍必要条件（依花结构/自交亲和性而定）",
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a",
+      "src:openstax-concepts-biology-8-1"
+     ]
+    },
+    {
+     "p": "requiresRole",
+     "o": "role:male-parent",
+     "condition": "sexual-cross-scheme",
+     "note": "有性杂交须有雄配子（花粉）来源方；正反交下父母本方向可互换",
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a",
+      "src:openstax-concepts-biology-8-1"
+     ]
+    }
+   ],
+   "owner_revision_edges": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "applied_by": "agent:s2-edges",
+    "applied_at": "2026-11-04",
+    "source": "OntBreeding_batch2_共同科学审核建议_32项.jsonl"
+   }
+  },
+  "method:selection": {
+   "id": "method:selection",
+   "type": "method",
+   "label_zh": "选择育种",
+   "label_en": "selection breeding",
+   "alt_labels": [
+    "系统育种",
+    "纯系育种"
+   ],
+   "subMethodOf": null,
+   "definition": "选择育种是利用已有遗传变异，通过对个体或群体按目标性状进行选择而改良材料的方法；变异可来自自然或其他育种过程。",
+   "inputs": [
+    "具备遗传变异的原始群体"
+   ],
+   "outputs": [
+    "outcome:strain",
+    "outcome:cultivar"
+   ],
+   "preconditions": [
+    "群体内存在可遗传变异",
+    "目标性状可稳定鉴定"
+   ],
+   "reproductive_system": [
+    "any"
+   ],
+   "key_terms": [
+    "单株选择",
+    "混合选择",
+    "选择差",
+    "纯系",
+    "实生选种",
+    "入选品系",
+    "选种圃"
+   ],
+   "combines_with": [
+    "method:mutation",
+    "technique:mas"
+   ],
+   "failure_modes": [
+    "原始群体变异不足→选择无效",
+    "性状受环境影响大→误选"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "procedure": null,
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1399",
+     "quote": "与杂交育种相比，实生选种是利用现存变异，省去了人工创造变异的过程",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1548",
+     "quote": "混合选择法和集团选择法的共同特点是简单易行",
+     "grade": "A"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "枇杷育种-育种途径-实生选种-实生选种的方法@00:00",
+     "quote": "通过比较鉴定就得到了入选的品系",
+     "grade": "C"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 12,
+    "opinion": "REVISE",
+    "priority": "HIGH",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "在现有品种或自然变异群体中，按目标性状连续定向选择，育成新品种的方法；不发生人工创造的有性重组。",
+    "reason": "原定义排除人工重组背景，误把选择局限于自然群体。",
+    "raw_quote_audit": "RAW_EXACT_MATCH",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "RAW_EXACT_MATCH",
+   "previous_definition": "选择育种依据可遗传变异与目标表现筛选个体或品系，可在自然种质、实生后代或人工杂交群体开展；“选择”本身不等于产生新杂交，但常与杂交联用。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "选择育种是利用已有遗传变异，通过对个体或群体按目标性状进行选择而改良材料的方法；变异可来自自然或其他育种过程。",
+    "reason": "“不发生人工创造的有性重组”不应被当成选择操作本身的一般前提。",
+    "evidence_level": "C,D",
+    "next_check": "实生/芽变/人工杂交后的选择分类",
+    "applied_at": "2026-11-01T10:01:30.286435+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "partially_supported",
+    "rationale": "选择育种利用已有变异、按目标性状选择改良材料；教材有选择章节但未给统一形式定义，部分支持。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:16:15.841366+00:00"
+   },
+   "review_resolution": {
+    "id": "method:selection",
+    "assessment": "partially_supported",
+    "rationale": "选择育种利用已有变异、按目标性状选择改良材料；教材有选择章节但未给统一形式定义，部分支持。",
+    "source": "corpus/literature/raw/果树育种学1-150.md",
+    "quote": "杂种的选择",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:16:15.841334+00:00",
+    "scientific": "not_expert"
+   },
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "一般选择育种定义保持（方向获独立审核认可）；证据仍为教材选择育种章节"
+   },
+   "note": "v0.6.2 S1：核心定义保留；教材『实生选种』（L1399/L1548）为选择育种在果树上的主要实例形式的证据，与一般选择育种定义的证据范围区分（负责人共同审核 2026-11-04）。",
+   "relations": [
+    {
+     "p": "combinesWith",
+     "o": "technique:grafting-propagation",
+     "condition": "clonal-selection-and-propagation",
+     "note": "仅无性系果树选育/扩繁场景下结合（选中单株无性固定）；非全部选择育种的固有组成",
+     "evidence": [
+      "src:msstate-extension-grafting",
+      "src:umn-apple-breeding"
+     ]
+    }
+   ],
+   "owner_revision_edges": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "applied_by": "agent:s2-edges",
+    "applied_at": "2026-11-04",
+    "source": "OntBreeding_batch2_共同科学审核建议_32项.jsonl"
+   }
+  },
+  "role:female-parent": {
+   "id": "role:female-parent",
+   "type": "role",
+   "label_zh": "母本",
+   "label_en": "female parent",
+   "definition": "在指定有性杂交组合中提供雌性生殖器官及胚珠的一方；依据物种和杂交方式可采用去雄、隔离、雄性不育等措施。",
+   "instance_of": "breed:FemaleParent",
+   "key_terms": [
+    "去雄",
+    "套袋"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L2211",
+     "quote": "通常雌性繁殖器官不健全，不能正常受精或不能形成正常杂交种子的品种类型，不能作为母本",
+     "grade": "A"
+    },
+    {
+     "src": "src:openstax-concepts-biology-8-1",
+     "locator": "Concepts of Biology §8.1 Mendel's Crosses",
+     "quote": "the organs producing the larger ova are called female reproductive organs",
+     "grade": "A",
+     "note": "雌性亲本角色的通用遗传学直接定义（OpenStax 原文）"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 26,
+    "opinion": "REVISE",
+    "priority": "MEDIUM",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "提供雌配子、去雄后接受花粉的一方。",
+    "reason": "原定义错误地把“去雄后接受花粉”视为母本的必要条件。",
+    "raw_quote_audit": "RAW_EXACT_MATCH",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "RAW_EXACT_MATCH",
+   "previous_definition": "母本是在有性杂交中提供雌配子并形成受精种子的一方；人工去雄是否需要，取决于花结构、自交能力及育种流程。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "在指定有性杂交组合中提供雌性生殖器官及胚珠的一方；依据物种和杂交方式可采用去雄、隔离、雄性不育等措施。",
+    "reason": "“母本=去雄后受粉”将去雄误设为定义性必需步骤。",
+    "evidence_level": "C,D",
+    "next_check": "作物和授粉方式条件",
+    "applied_at": "2026-11-01T10:01:30.285988+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "partially_supported",
+    "rationale": "沈德绪教材中出现母本用法但未给定义；保留条件化定义，正式定义证据仍缺，部分支持。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:10:20.657016+00:00"
+   },
+   "review_resolution": {
+    "id": "role:female-parent",
+    "assessment": "partially_supported",
+    "rationale": "沈德绪教材中出现母本用法但未给定义；保留条件化定义，正式定义证据仍缺，部分支持。",
+    "source": "corpus/literature/raw/果树育种学1-150.md",
+    "quote": "母本",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:10:20.656988+00:00",
+    "scientific": "not_expert"
+   },
+   "note": "v0.6.2 R2：去雄只是部分物种/杂交方式的母本处理措施，不是母本定义的必要条件（教材以雌性器官健全性界定母本资格）。",
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "补 OpenStax 直接术语定义原文（原 L2211 仅为反例）"
+   }
+  },
+  "role:male-parent": {
+   "id": "role:male-parent",
+   "type": "role",
+   "label_zh": "父本",
+   "label_en": "male parent",
+   "definition": "提供花粉的一方。",
+   "instance_of": "breed:MaleParent",
+   "key_terms": [
+    "采粉",
+    "授粉"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L2211",
+     "quote": "花药萎缩，不能产生正常花粉，都不能作为父本",
+     "grade": "A"
+    },
+    {
+     "src": "src:openstax-concepts-biology-8-1",
+     "locator": "Concepts of Biology §8.1 Mendel's Crosses",
+     "quote": "The organs producing the smaller pollen are called male reproductive organs",
+     "grade": "A",
+     "note": "雄性亲本角色的通用遗传学直接定义（OpenStax 原文）"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 27,
+    "opinion": "KEEP_SCOPE",
+    "priority": "LOW",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "提供花粉的一方。",
+    "reason": "课程可作为术语例子，但定义来源还应补教材或权威标准。",
+    "raw_quote_audit": "RAW_EXACT_MATCH",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "RAW_EXACT_MATCH",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "S",
+    "suggestion": "在指定有性杂交组合中提供花粉的一方。",
+    "reason": "定义正确；现有片段仅是父本用法示例，建议补术语出处。",
+    "evidence_level": "C,D",
+    "next_check": "教材父本定义",
+    "applied_at": "2026-11-01T10:01:30.286054+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "partially_supported",
+    "rationale": "教材中出现父本用法但未给定义；保留草案，正式定义证据仍缺，部分支持。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:10:21.211630+00:00"
+   },
+   "review_resolution": {
+    "id": "role:male-parent",
+    "assessment": "partially_supported",
+    "rationale": "教材中出现父本用法但未给定义；保留草案，正式定义证据仍缺，部分支持。",
+    "source": "corpus/literature/raw/果树育种学1-150.md",
+    "quote": "父本",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:10:21.211605+00:00",
+    "scientific": "not_expert"
+   },
+   "note": "v0.6.2 S1：父本资格示例（L2211）单独不足以完成定义引证，OpenStax 8.1 补通用记法层（负责人 2026-11-04）。",
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "补 OpenStax 直接术语定义原文（原 L2211 仅为反例）"
+   }
+  },
+  "generation:P": {
+   "id": "generation:P",
+   "type": "generation",
+   "label_zh": "亲本世代",
+   "label_en": "parental generation",
+   "definition": "P 为指定交配设计中的亲本世代记号，用于标记参与杂交的亲本组合；并非所有交配设计都使用 P 记号，本地教材未使用该记号，属遗传学通用记法约定。",
+   "instance_of": "breed:Generation",
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "S",
+    "suggestion": "P 指按具体谱系定义的亲本世代；应记录交配组合、世代和谱系。",
+    "reason": "概念成立但来源占位。",
+    "evidence_level": "D",
+    "next_check": "教材世代符号",
+    "applied_at": "2026-11-01T10:01:30.286105+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "insufficient",
+    "rationale": "本地教材未定义P世代记号；P为通用亲本世代符号，需遗传学教材页码，不以课程片段认证。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T12:34:25.607246+00:00"
+   },
+   "review_resolution": {
+    "id": "generation:P",
+    "assessment": "insufficient",
+    "rationale": "本地教材未定义P世代记号；P为通用亲本世代符号，需遗传学教材页码，不以课程片段认证。",
+    "source": "none",
+    "quote": "none",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T12:34:25.607219+00:00",
+    "scientific": "not_expert"
+   },
+   "previous_definition": "参与杂交的亲本世代。",
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "OpenStax §8.1 原文句补齐（quote 非空）；P#producesGeneration#F1 边移交 event:mating 主语"
+   },
+   "evidence_refs": [
+    {
+     "src": "src:openstax-concepts-biology-8-1",
+     "locator": "Concepts of Biology §8.1 Mendel's Crosses",
+     "quote": "Plants used in first-generation crosses were called P, or parental generation, plants",
+     "grade": "A",
+     "note": "负责人 2026-11-04 在线核对原文；P=亲本世代记法"
+    }
+   ],
+   "relations": [],
+   "owner_revision_edges": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "applied_by": "agent:s2-edges",
+    "applied_at": "2026-11-04",
+    "source": "OntBreeding_batch2_共同科学审核建议_32项.jsonl"
+   }
+  },
+  "generation:F1": {
+   "id": "generation:F1",
+   "type": "generation",
+   "label_zh": "杂种一代",
+   "label_en": "first filial generation",
+   "definition": "F1 为一次指定亲本交配所产生的第一代有性后代。其遗传均一性取决于亲本基因型及繁殖体系，不能仅以自花授粉作物判断。",
+   "instance_of": "breed:Generation",
+   "key_terms": [
+    "杂交种",
+    "优势",
+    "一代杂种"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1969",
+     "quote": "杂种一代 TtPt 全部为紫色",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1893",
+     "quote": "优势育种的任务是把综合程度很大的杂种一代直接用之于生产",
+     "grade": "A"
+    },
+    {
+     "src": "src:openstax-concepts-biology-8-1",
+     "locator": "Concepts of Biology §8.1 Mendel's Crosses",
+     "quote": "These offspring were called the F1, or the first filial (filial = daughter or son), generation.",
+     "grade": "A",
+     "note": "负责人 2026-11-04 在线核对原文；F1=第一子代记法；纯系 F1 均一性不推广到杂合果树亲本"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "葡萄育种-育种途径-杂交育种-杂交方式@00:24",
+     "quote": "用有核的跟无核杂交产生的F1代",
+     "grade": "C"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "alt_labels": [
+    "一代杂种",
+    "F1 代"
+   ],
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 3,
+    "opinion": "REVISE",
+    "priority": "HIGH",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "两个亲本杂交产生的第一代，基因型高度一致（自花授粉作物）。",
+    "reason": "原定义“基因型高度一致”不能泛用于苹果、葡萄等杂合果树。",
+    "raw_quote_audit": "RAW_EXACT_MATCH",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "RAW_EXACT_MATCH",
+   "previous_definition": "F1 是两个亲本杂交获得的第一代后代。若双亲高度纯合，F1 通常遗传相对一致；高度杂合的果树亲本产生的 F1 个体常存在明显基因型分离。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "F1 为一次指定亲本交配所产生的第一代有性后代。其遗传均一性取决于亲本基因型及繁殖体系，不能仅以自花授粉作物判断。",
+    "reason": "“基因型高度一致（自花授粉作物）”不是F1定义，也不能泛化至果树。",
+    "evidence_level": "C,D",
+    "next_check": "显式条件：亲本纯合度、交配方式",
+    "applied_at": "2026-11-01T10:01:30.286118+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "partially_supported",
+    "rationale": "教材有F1应用与分离实例，但未给统一F1定义；保留‘不能默认均一’的条件化定义，部分支持。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:10:21.707330+00:00"
+   },
+   "review_resolution": {
+    "id": "generation:F1",
+    "assessment": "partially_supported",
+    "rationale": "教材有F1应用与分离实例，但未给统一F1定义；保留‘不能默认均一’的条件化定义，部分支持。",
+    "source": "corpus/literature/raw/果树育种学1-150.md",
+    "quote": "杂种一代",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:10:21.707306+00:00",
+    "scientific": "not_expert"
+   },
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "OpenStax §8.1 原文句补齐；F1 的两条 producesGeneration 边移交 event:mating 主语"
+   },
+   "relations": [],
+   "owner_revision_edges": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "applied_by": "agent:s2-edges",
+    "applied_at": "2026-11-04",
+    "source": "OntBreeding_batch2_共同科学审核建议_32项.jsonl"
+   }
+  },
+  "generation:F2": {
+   "id": "generation:F2",
+   "type": "generation",
+   "label_zh": "杂种二代",
+   "label_en": "second filial generation",
+   "definition": "F2 为通过F1自交或适当的F1个体间交配得到的第二代有性后代；在适当群体中可表现分离，但不是所有果树选育的默认起点。",
+   "instance_of": "breed:Generation",
+   "key_terms": [
+    "分离",
+    "选择",
+    "F2",
+    "分离世代"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1949",
+     "quote": "得杂种二代216株，其中乔型与矮型，白肉与黄肉均符合3:1的分离比率",
+     "grade": "A"
+    },
+    {
+     "src": "src:openstax-concepts-biology-8-1",
+     "locator": "Concepts of Biology §8.1 Mendel's Crosses",
+     "quote": "He then collected and grew the seeds from the F1 plants to produce the F2, or second filial, generation.",
+     "grade": "A",
+     "note": "负责人 2026-11-04 在线核对原文；F2=F1 自交所得第二子代（孟德尔示例）；果树方案限定保留"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "葡萄育种-育种途径-杂交育种-杂交方式@03:13",
+     "quote": "产生的F2代",
+     "grade": "C"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "alt_labels": [
+    "F2",
+    "F2 代",
+    "杂种二代"
+   ],
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 4,
+    "opinion": "REVISE",
+    "priority": "MEDIUM",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "F1 自交或互交产生的分离世代，是选择的主要起点。",
+    "reason": "原断言“选择的主要起点”带有作物偏差；不能自动套用一年生纯系育种模式。",
+    "raw_quote_audit": "RAW_EXACT_MATCH",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "RAW_EXACT_MATCH",
+   "previous_definition": "F2 通常由 F1 自交或 F1 个体间交配产生；其遗传组成与分离情况取决于亲本、倍性及交配设计。在杂合果树中，F1 也可成为直接选择群体。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "F2 为通过F1自交或适当的F1个体间交配得到的第二代有性后代；在适当群体中可表现分离，但不是所有果树选育的默认起点。",
+    "reason": "果树杂合亲本产生的F1也可分离；不能默认F2才选择。",
+    "evidence_level": "C,D",
+    "next_check": "果树与自花授粉作物对比",
+    "applied_at": "2026-11-01T10:01:30.286154+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "partially_supported",
+    "rationale": "教材有杂种二代分离实例，但未定义F2为所有果树选择起点；保留条件化定义，部分支持。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:10:22.216244+00:00"
+   },
+   "review_resolution": {
+    "id": "generation:F2",
+    "assessment": "partially_supported",
+    "rationale": "教材有杂种二代分离实例，但未定义F2为所有果树选择起点；保留条件化定义，部分支持。",
+    "source": "corpus/literature/raw/果树育种学1-150.md",
+    "quote": "杂种二代",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:10:22.216217+00:00",
+    "scientific": "not_expert"
+   },
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "OpenStax §8.1 原文句补齐"
+   }
+  },
+  "constraint:reproductive-system": {
+   "id": "constraint:reproductive-system",
+   "type": "constraint",
+   "label_zh": "繁殖方式约束",
+   "label_en": "reproductive system constraint",
+   "definition": "繁殖系统对育种的影响由三个需分别记录、且可能相互作用的维度构成：①交配系统（自交/异交习性、自交亲和性）；②交配亲和性（品种间及种间杂交亲和、配子兼容性）；③无性繁殖方式（嫁接等营养繁殖对基因型固定与程序的影响）。三个维度分别作用于育种方法的可行性、操作步骤和成本，维度之间可能相互作用（如自交不亲和会同时改变交配系统与品种间交配亲和性的表现）；需结合物种和育种目标分别判断，不能合并成单一条件。",
+   "instance_of": "breed:Constraint",
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "evidence_gap": "课程讲了自交不亲和/去雄等操作，但未讨论「繁殖方式是选择育种途径的首要判别条件」这一建模断言；保留为建模约定，不冒充课程结论",
+   "previous_definition": "自花/异花/无性繁殖方式决定可行的育种途径与去雄、隔离成本。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "繁殖系统（自交、异交、无性繁殖、配子兼容性等）影响育种方法的可行性、操作步骤和成本；需结合物种和育种目标判断。",
+    "reason": "“决定”过强，忽略物种与操作条件。",
+    "evidence_level": "D",
+    "next_check": "分类与适用范围",
+    "applied_at": "2026-11-01T10:01:30.286230+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "insufficient",
+    "rationale": "繁殖方式影响育种可行性的表述合理，但缺少直接定义来源；保留 evidence_gap，不把常识写成已证事实。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T12:39:08.605526+00:00"
+   },
+   "review_resolution": {
+    "id": "constraint:reproductive-system",
+    "assessment": "insufficient",
+    "rationale": "繁殖方式影响育种可行性的表述合理，但缺少直接定义来源；保留 evidence_gap，不把常识写成已证事实。",
+    "source": "none",
+    "quote": "none",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T12:39:08.605491+00:00",
+    "scientific": "not_expert"
+   },
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L2211",
+     "quote": "凡是自交结实率高的种类如桃、葡萄等不存在品种间杂交不亲和现象，而自交结实率低的种类，如梨、甜樱桃等都常出现品种间杂交不亲和现象",
+     "grade": "A",
+     "note": "自交结实率/杂交亲和性因树种而异，直接支持‘繁殖系统影响杂交可行性，需按物种判断’"
+    }
+   ],
+   "note": "v0.6.2 S1（负责人 2026-11-04）：三维独立因素写清；后续版本可拆分为 mating_system / cross_compatibility / vegetative_propagation 三个子约束。",
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "“三个相互独立”修正为“分别记录且可能相互作用”（独立审核 REVISE 项）"
+   }
+  },
+  "outcome:cultivar": {
+   "id": "outcome:cultivar",
+   "type": "outcome",
+   "label_zh": "品种",
+   "label_en": "cultivar (as outcome)",
+   "definition": "栽培品种是从物种内选出的、具有共同特征组合的栽培植物群体，经选择、培育或发现，并按既定繁殖方式维持其特征；登记/审定与是否推广不是品种定义的必要条件（对齐 UPOV 品种定义）。",
+   "instance_of": "breed:Outcome",
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "evidence_refs": [
+    {
+     "src": "src:upov-convention-1991",
+     "locator": "UPOV 1991 Act Article 1(vi)（经 UPOV 官方 FAQ 页核对原文）",
+     "quote": "\"variety\" means a plant grouping within a single botanical taxon of the lowest known rank, which grouping, irrespective of whether the conditions for the grant of a breeder's right are fully met, can be defined by the expression of the characteristics resulting from a given genotype or combination of genotypes",
+     "grade": "A",
+     "note": "品种定义不以获授权保护为前提；法律保护、审定登记与市场准入互不混淆"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "枇杷育种-育种途径-实生选种-实生选种的方法@00:00",
+     "quote": "形成新的品种",
+     "grade": "C"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 15,
+    "opinion": "REVISE",
+    "priority": "MEDIUM",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "通过育种途径最终获得的、可推广的品种。",
+    "reason": "“可推广”不是科学定义的充分条件；不宜凭课程短引文认证品种身份。",
+    "raw_quote_audit": "RAW_EXACT_MATCH",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "RAW_EXACT_MATCH",
+   "previous_definition": "经选择、培育或发现并以相对稳定可识别特征维持的栽培品种；不必都由现代育种程序产生，也不必都已推广。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "经选择、培育或发现并以相对稳定可识别特征维持的栽培品种；不必都由现代育种程序产生，也不必都已推广。",
+    "reason": "“最终获得、可推广”混淆品种定义与商业化/法律状态。",
+    "evidence_level": "C,D",
+    "next_check": "UPOV cultivar/variety范围",
+    "applied_at": "2026-11-01T10:01:30.286249+00:00",
+    "scientific": "pending_expert"
+   },
+   "human_review": {
+    "batch": "v061-content-review-2026-11-01",
+    "reviewer": "expert:Mingxuan-Sun",
+    "decision": "content_approved",
+    "scientific": "pending_expert",
+    "approved_at": "2026-11-01"
+   },
+   "machine_assessment": {
+    "assessment": "model_supported",
+    "rationale": "UPOV 官方 FAQ 原文：品种是从物种内选出、具有共同特征组合的植物群体；与定义一致。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:11:23.666143+00:00"
+   },
+   "review_resolution": {
+    "id": "outcome:cultivar",
+    "assessment": "model_supported",
+    "rationale": "UPOV 官方 FAQ 原文：品种是从物种内选出、具有共同特征组合的植物群体；与定义一致。",
+    "source": "https://www.upov.int/en/plant-variety-protection/learn/faqs",
+    "quote": "A plant variety represents a more precisely defined group of plants, selected from within a species, with a common set of characteristics.",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:11:23.666110+00:00",
+    "scientific": "not_expert"
+   },
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "UPOV Art.1(vi) 原文句经官方 FAQ 页核对补齐"
+   },
+   "note": "v0.6.2 S1：苹果 DUS 指南（TG/14/10）占位证据已替换为 UPOV 1991 公约第1条(vi)；TG/14/10 仅在 DUS 审查语境引用。"
+  },
+  "outcome:segregating-population": {
+   "id": "outcome:segregating-population",
+   "type": "outcome",
+   "label_zh": "分离群体",
+   "label_en": "segregating population (as outcome)",
+   "definition": "【历史别名，禁推理】本对象为 population:segregating（type=population）的历史别名。分离群体的唯一规范实体是 population:segregating；推理、依赖引用与发布均以该节点为准。保留本别名仅为向后兼容旧引用，不作为独立群体类型参与推理（避免重复类型产生错误推理）。",
+   "instance_of": "breed:Outcome",
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1913",
+     "quote": "在基因背景极其复杂的果树杂种群体中出现较多偏离孟德尔比率的情况",
+     "grade": "A",
+     "note": "果树杂种群体广泛分离"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L2110",
+     "quote": "由于基因重组后代发生分离",
+     "grade": "A",
+     "note": "柚类经基因重组后代发生分离，含天然种间杂种——支持来源不限于人工杂交"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "柑橘育种-育种方法-杂交育种-杂交育种概述@06:29",
+     "quote": "F1代出现较大的性状分离",
+     "grade": "C"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 22,
+    "opinion": "KEEP_SCOPE",
+    "priority": "LOW",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "由杂交或回交产生、性状正在分离的群体。",
+    "reason": "与 population:segregating 的同义/层级关系需要合并，不能重复当作两种独立群体。",
+    "raw_quote_audit": "RAW_EXACT_MATCH",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "RAW_EXACT_MATCH",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "S",
+    "suggestion": "由有性杂交或其他遗传过程形成、在指定性状或位点上发生分离的群体；与population:segregating共享概念，建议统一ID。",
+    "reason": "内容合理，但与已有population节点重复，优先合并。",
+    "evidence_level": "C,D",
+    "next_check": "实体去重",
+    "applied_at": "2026-11-01T10:01:30.286276+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "aliased_deprecated",
+    "rationale": "与 population:segregating 定义高度重叠；按独立审核 2026-11-04 去重：population 为规范实体，本节点禁推理。",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-04"
+   },
+   "review_resolution": {
+    "id": "outcome:segregating-population",
+    "assessment": "partially_supported",
+    "rationale": "杂交/回交产生、性状分离的群体；与 population:segregating 语义重复，建议后续合并，部分支持。",
+    "source": "corpus/literature/raw/果树育种学1-150.md",
+    "quote": "分离群体",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:12:12.909783+00:00",
+    "scientific": "not_expert"
+   },
+   "previous_definition": "由杂交或回交产生、性状正在分离的群体。",
+   "note": "v0.6.2 R2 按裁决修订：定义不再限于杂交/回交来源；与 population:segregating 的同义合并建议保留待后续版本处理。",
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "去重：转为 population:segregating 的别名并禁推理"
+   },
+   "same_as": "population:segregating",
+   "deprecated_for_inference": true
+  },
+  "technique:grafting-propagation": {
+   "id": "technique:grafting-propagation",
+   "type": "technique",
+   "label_zh": "嫁接繁殖",
+   "label_en": "grafting (propagation)",
+   "alt_labels": [
+    "嫁接",
+    "高接",
+    "芽接",
+    "枝接",
+    "高接鉴定"
+   ],
+   "definition": "把接穗嫁接到砧木上，使二者愈合形成新植株的无性繁殖技术。它固定并繁殖接穗基因型，通常保持接穗的遗传组成（不排除芽变等稀有变异）；高接还常用于提早结果与品种鉴定。",
+   "instance_of": "breed:Technique",
+   "key_terms": [
+    "接穗",
+    "砧木",
+    "亲和性",
+    "高接鉴定"
+   ],
+   "combines_with": [
+    "method:hybridization",
+    "method:rootstock-breeding",
+    "method:selection"
+   ],
+   "evidence": [
+    "src:course-fruit-breeding-2020"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "枇杷育种-育种途径-实生选种-实生选种的方法@00:00",
+     "quote": "嫁接繁殖这些苗主要在进入选种圃",
+     "grade": "C"
+    },
+    {
+     "src": "src:msstate-extension-grafting",
+     "locator": "Basic Grafting Techniques (Extension Publication 3402)",
+     "quote": "Grafting is a method of asexual plant propagation that joins plant parts from different plants together so they will heal and grow as one plant.",
+     "grade": "A",
+     "note": "负责人 2026-11-04 在线核对原文：嫁接=无性繁殖方法"
+    },
+    {
+     "src": "src:umn-apple-breeding",
+     "locator": "mnhardy.umn.edu/apples",
+     "quote": null,
+     "grade": "B",
+     "note": "负责人在线核对（2026-11-04）：苹果育种实例：选中基因型经嫁接繁殖与进一步试验；原文句待抓取后补"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "state": "derived",
+   "status": "draft",
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 30,
+    "opinion": "KEEP_SCOPE",
+    "priority": "LOW",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "把接穗嫁接到砧木上，使二者愈合形成新植株的无性繁殖技术。它固定并繁殖已有基因型，不改变接穗的遗传组成；高接还常用于提早结果与品种鉴定。",
+    "reason": "绝对的“遗传组成不改变”应避免；原始转录位置需核对。",
+    "raw_quote_audit": "PARTIAL_OR_NO_RAW_QUOTE",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "PARTIAL_OR_NO_RAW_QUOTE",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "S",
+    "suggestion": "嫁接繁殖通过砧木与接穗愈合建立复合植株，可繁殖并维持接穗品种的一般遗传身份，适用于无性系利用和试验。",
+    "reason": "保留，避免“不改变接穗遗传组成”作为无例外的绝对断言。",
+    "evidence_level": "C,C",
+    "next_check": "嫁接繁殖原文",
+    "applied_at": "2026-11-01T10:01:30.286615+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "model_supported",
+    "rationale": "USDA ARS 原文：嫁接/芽接把接穗品种接到砧木上，形成新植株；与嫁接繁殖定义一致。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:18:18.732604+00:00"
+   },
+   "review_resolution": {
+    "id": "technique:grafting-propagation",
+    "assessment": "model_supported",
+    "rationale": "USDA ARS 原文：嫁接/芽接把接穗品种接到砧木上，形成新植株；与嫁接繁殖定义一致。",
+    "source": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=363705",
+    "quote": "grafted or budded on another cultivar",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:18:18.732580+00:00",
+    "scientific": "not_expert"
+   },
+   "previous_definition": "把接穗嫁接到砧木上，使二者愈合形成新植株的无性繁殖技术。它固定并繁殖已有基因型，不改变接穗的遗传组成；高接还常用于提早结果与品种鉴定。",
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "MSU Extension 原文句补齐（quote 非空）"
+   },
+   "note": "v0.6.2 S1：高接提早评价仅特定物种与条件下可用（负责人 2026-11-04）。"
+  },
+  "method:hybridization-backcross": {
+   "id": "method:hybridization-backcross",
+   "type": "method",
+   "label_zh": "回交育种",
+   "label_en": "backcross breeding",
+   "alt_labels": [
+    "回交转育"
+   ],
+   "subMethodOf": "method:hybridization",
+   "definition": "分两个层级：①回交事件——由两亲本产生的杂种与亲本之一再次交配的单次操作；②回交育种——以目标基因导入或受体背景恢复为目标、反复回交并结合选择的育种程序。轮回亲本与供体亲本角色属于回交育种程序层，不强制套用于单次回交事件；单次回交事件与回交育种不能混同。",
+   "inputs": [
+    "parent:recurrent",
+    "parent:donor"
+   ],
+   "outputs": [
+    "outcome:BCnF1",
+    "outcome:near-isogenic-line"
+   ],
+   "preconditions": [
+    "目标性状由少数基因控制",
+    "轮回亲本农艺性状优良",
+    "每代能准确鉴定目标性状"
+   ],
+   "reproductive_system": [
+    "self-pollinated",
+    "cross-pollinated"
+   ],
+   "key_terms": [
+    "轮回亲本",
+    "供体亲本",
+    "背景回复率",
+    "近等基因系",
+    "回交后代"
+   ],
+   "combines_with": [
+    "technique:mas"
+   ],
+   "failure_modes": [
+    "目标基因与不良基因连锁（连锁累赘）",
+    "背景回复不彻底",
+    "鉴定手段不准导致误选"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "procedure": "proc:hybridization-backcross",
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L2259",
+     "quote": "由两亲本产生的杂种，再与亲本之一进行杂交的称为回交",
+     "grade": "A"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "枇杷育种-育种途径-杂交育种-成功范例@06:54",
+     "quote": "用瑞穗做母本跟田中进行回交，得到了黄光这个品种",
+     "grade": "C"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "checked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28",
+    "scientific_by": "expert:Mingxuan-Sun",
+    "scientific_at": "2026-11-01T12:03:30.797447+00:00",
+    "scientific_claim_id": "claim:textbook-simple-cross-then-backcross-strategy",
+    "scientific_evidence_id": "ev:3c20c62cf534cc5d",
+    "scientific_endorsement_id": "e-20261101200330-textbook-simple-cross-then-backcross-strategy"
+   },
+   "taxonomy": "leaf",
+   "taxonomy_note": "回交按目标基因数与背景选择策略区分，但课程未给子类型；proc:hybridization-backcross 已覆盖通用流程，不拆",
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 9,
+    "opinion": "REVISE",
+    "priority": "HIGH",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "以轮回亲本与杂种后代反复回交，将供体亲本的单个目标基因转入轮回亲本背景。",
+    "reason": "“单个目标基因”过窄；某个枇杷品种例子不充分支持一般定义。",
+    "raw_quote_audit": "RAW_EXACT_MATCH",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "RAW_EXACT_MATCH",
+   "previous_definition": "回交育种通过将杂交后代与指定亲本进一步交配，按目标性状与遗传背景进行选择；可用于导入一个或多个目标区段，实施次数依目标而定。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "回交育种通过将杂交后代与指定亲本进一步交配，按目标性状与遗传背景进行选择；可用于导入一个或多个目标区段，实施次数依目标而定。",
+    "reason": "不能限定必然反复回交或仅单个目标基因。",
+    "evidence_level": "C,D",
+    "next_check": "回交策略教材",
+    "applied_at": "2026-11-01T10:01:30.286468+00:00",
+    "scientific": "pending_expert"
+   },
+   "human_review": {
+    "batch": "v061-content-review-2026-11-01",
+    "reviewer": "expert:Mingxuan-Sun",
+    "decision": "content_approved",
+    "scientific": "pending_expert",
+    "approved_at": "2026-11-01"
+   },
+   "reviewed_by": "expert:Mingxuan-Sun",
+   "reviewed_at": "2026-11-01T12:03:30.797447+00:00",
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "补无性系背景恢复限制（独立审核 REVISE 项）；事件/程序两层级定义保持"
+   },
+   "relations": [
+    {
+     "p": "requiresRole",
+     "o": "role:recurrent-parent",
+     "condition": "repeated-backcross-program",
+     "note": "重复回交育种（背景恢复/基因导入）的必要角色；不套用于单次回交事件",
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a",
+      "src:iastate-pbea-mabc"
+     ]
+    },
+    {
+     "p": "requiresRole",
+     "o": "role:donor-parent",
+     "condition": "introgression-program",
+     "note": "目标导入的回交育种方案须有供体；供体提供目标性状/遗传材料",
+     "evidence": [
+      "src:breeding-plantation-part2",
+      "src:iastate-pbea-mabc"
+     ]
+    }
+   ],
+   "owner_revision_edges": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "applied_by": "agent:s2-edges",
+    "applied_at": "2026-11-04",
+    "source": "OntBreeding_batch2_共同科学审核建议_32项.jsonl"
+   },
+   "clonal_background_note": "传统回交恢复轮回亲本遗传背景的方法对纯系品种最直接；对高度杂合的无性系果树，背景恢复更困难——不能宣称 BCn 个体经嫁接即获得与轮回亲本遗传背景等同的近等基因材料（Iowa State PBEA MABC 教材明确此限制）。回交导入、遗传背景恢复与无性系选育须分别说明；单次回交事件与回交育种程序不得混同（定义已分层）。"
+  },
+  "role:recurrent-parent": {
+   "id": "role:recurrent-parent",
+   "type": "role",
+   "label_zh": "轮回亲本",
+   "label_en": "recurrent parent",
+   "definition": "回交中反复使用、用于恢复受体背景基因组的亲本。纯系（自交）品种经重复回交恢复背景的效果最直接；对高度杂合的无性系果树，背景恢复更困难且不能保证与原克隆基因型背景等同（Iowa State PBEA MABC 教材明确此限制），轮回亲本角色的背景恢复预期须按繁殖体系分别说明。",
+   "instance_of": "breed:RecurrentParent",
+   "key_terms": [
+    "背景回复"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "S",
+    "suggestion": "在回交方案中反复作为交配亲本、其遗传背景通常是主要恢复目标的亲本。",
+    "reason": "基本正确，只有D级占位证据。",
+    "evidence_level": "D",
+    "next_check": "回交章权威定义",
+    "applied_at": "2026-11-01T10:01:30.286073+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "insufficient",
+    "rationale": "未找到开放教材/标准的直接定义；专利文本仅说明回交中反复使用的亲本，不能作为科学定义来源。保留 evidence_gap。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T12:34:18.341213+00:00"
+   },
+   "review_resolution": {
+    "id": "role:recurrent-parent",
+    "assessment": "insufficient",
+    "rationale": "未找到开放教材/标准的直接定义；专利文本仅说明回交中反复使用的亲本，不能作为科学定义来源。保留 evidence_gap。",
+    "source": "https://patents.google.com/patent/US9351454B1/en",
+    "quote": "repeated crossing of a hybrid progeny back to one of the parental corn plants",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T12:34:18.341178+00:00",
+    "scientific": "not_expert"
+   },
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L2259",
+     "quote": "其目的是为了加强回交亲本优良性状的传递，从而获得育种上期望的类型",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L2259",
+     "quote": "以回交亲本 A 作为父本",
+     "grade": "A"
+    },
+    {
+     "src": "src:iastate-pbea-mabc",
+     "locator": "Marker-Assisted Backcrossing",
+     "quote": null,
+     "grade": "B",
+     "note": "负责人在线核对（2026-11-04）：轮回亲本(recurrent parent)术语：重复回交导入方案的必要角色，不套用于偶发回交；原文句待抓取后补"
+    }
+   ],
+   "note": "v0.6.2 R2：教材未出现‘轮回亲本’一词，以‘回交亲本’术语及回交方案描述支持该角色定义。",
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "补纯系 vs 无性系背景恢复区别（独立审核 CONTENT_ACCEPT_PENDING_SOURCE 要求强调）"
+   }
+  },
+  "role:donor-parent": {
+   "id": "role:donor-parent",
+   "type": "role",
+   "label_zh": "供体亲本",
+   "label_en": "donor parent",
+   "definition": "回交中提供目标基因或性状的一方。",
+   "instance_of": "breed:DonorParent",
+   "key_terms": [
+    "目标基因"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "S",
+    "suggestion": "在导入目标等位基因、基因组区段或性状的回交设计中提供目标遗传变异的亲本。",
+    "reason": "合理；不应仅限单个基因，目前无直接出处。",
+    "evidence_level": "D",
+    "next_check": "回交/渗入育种原文",
+    "applied_at": "2026-11-01T10:01:30.286092+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "insufficient",
+    "rationale": "未找到开放教材/标准的直接定义；专利文本仅说明提供目标基因的亲本，需教材/综述补证。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T12:34:19.124428+00:00"
+   },
+   "review_resolution": {
+    "id": "role:donor-parent",
+    "assessment": "insufficient",
+    "rationale": "未找到开放教材/标准的直接定义；专利文本仅说明提供目标基因的亲本，需教材/综述补证。",
+    "source": "https://patents.google.com/patent/US20140259210",
+    "quote": "nonrecurrent or donor parent",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T12:34:19.124391+00:00",
+    "scientific": "not_expert"
+   },
+   "evidence_refs": [
+    {
+     "src": "src:breeding-plantation-part2",
+     "locator": "Breeding_Plantation_Tree_Crops_Temperate_Species90-290.md#L5425",
+     "quote": "a single dominant gene from J. hindsii confers hypersensitivity",
+     "grade": "A",
+     "note": "核桃回交实例：J. hindsii 为供体，J. regia 为轮回亲本"
+    },
+    {
+     "src": "src:iastate-pbea-mabc",
+     "locator": "Marker-Assisted Backcrossing",
+     "quote": null,
+     "grade": "B",
+     "note": "负责人在线核对（2026-11-04）：供体亲本(donor parent)术语：目标性状/遗传材料来源方；核桃例子为实例而非术语定义本身；原文句待抓取后补"
+    }
+   ],
+   "note": "v0.6.2 R2：删除专利 US20140259210 引文（非科学定义来源）与原生质体融合 donor/recipient 异语境引文（见 v062_rejections.jsonl）；供体亲本定义以核桃回交专著实例支持。",
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "定义保持（供体=提供目标基因或性状的一方）；Iowa State MABC 来源已绑定位"
+   }
+  },
+  "generation:BC1": {
+   "id": "generation:BC1",
+   "type": "generation",
+   "label_zh": "回交一代",
+   "label_en": "first backcross generation",
+   "definition": "BC1 指杂交后代与指定轮回亲本完成第一次回交所获得的后代世代；必须在系谱中指明具体轮回亲本。",
+   "instance_of": "breed:Generation",
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "draft",
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L2259",
+     "quote": "由两亲本产生的杂种，再与亲本之一进行杂交的称为回交",
+     "grade": "A",
+     "note": "BC1 由回交定义+计数惯例推出（一次回交所得世代）；条件性世代名，系谱须注明轮回亲本"
+    },
+    {
+     "src": "src:iastate-pbea-mabc",
+     "locator": "Marker-Assisted Backcrossing",
+     "quote": null,
+     "grade": "B",
+     "note": "负责人在线核对（2026-11-04）：BC1 回交一代术语：特定回交方案的第一代后代；原文句待抓取后补"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 2,
+    "opinion": "REVISE",
+    "priority": "MEDIUM",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "F1 与轮回亲本回交产生的世代。",
+    "reason": "课程短引文只出现 BC1 名称，未定义亲本与回交方向；需教材或完整上下文。",
+    "raw_quote_audit": "RAW_EXACT_MATCH",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "RAW_EXACT_MATCH",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "S",
+    "suggestion": "BC1 为首次回交所得后代，需注明回交对象以及参与交配的杂种材料；在典型A×B方案中常由F1×亲本之一产生。",
+    "reason": "基本正确但原句局限典型F1方案；补来源。",
+    "evidence_level": "C,D",
+    "next_check": "回交世代符号",
+    "applied_at": "2026-11-01T10:01:30.286164+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "partially_supported",
+    "rationale": "BC1 为首次回交后代，系谱需注明轮回亲本；本地教材未见 BC1 统一记号定义，部分支持。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:10:37.609272+00:00"
+   },
+   "review_resolution": {
+    "id": "generation:BC1",
+    "assessment": "partially_supported",
+    "rationale": "BC1 为首次回交后代，系谱需注明轮回亲本；本地教材未见 BC1 统一记号定义，部分支持。",
+    "source": "corpus/literature/raw/果树育种学1-150.md",
+    "quote": "回交",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:10:37.609249+00:00",
+    "scientific": "not_expert"
+   },
+   "owner_revision": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "source": "OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）",
+    "decision_ref": "CONTENT_SUPPORT_WITH_SCOPE（负责人 2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s1-coreview",
+    "applied_at": "2026-11-04"
+   }
+  },
+  "generation:BCn": {
+   "id": "generation:BCn",
+   "type": "generation",
+   "instance_of": "breed:Generation",
+   "label_zh": "回交n代",
+   "label_en": "BCn (nth backcross generation)",
+   "definition": "BCn 表示回交育种中完成第 n 轮回交所得后代的参数化世代统称（BC1、BC2…BC4…）；n 为依育种目标与背景回复要求确定的正整数，没有适用于所有目标的固定回交代数。BCn 是统称而非某一独立世代。",
+   "key_terms": [
+    "回交",
+    "世代",
+    "背景回复"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:breeding-plantation-part2",
+     "locator": "Breeding_Plantation_Tree_Crops_Temperate_Species90-290.md#L5426",
+     "quote": "Currently we are evaluating the BC4 generation",
+     "grade": "A",
+     "note": "BCn 术语的直接实例：核桃回交育种的 BC4 世代"
+    },
+    {
+     "src": "src:iastate-pbea-mabc",
+     "locator": "Marker-Assisted Backcrossing",
+     "quote": null,
+     "grade": "B",
+     "note": "负责人在线核对（2026-11-04）：BCn 回交世代记号术语（回交育种教学材料）；原文句待抓取后补"
+    }
+   ],
+   "note": "v0.6.2 S1（负责人 2026-11-04）：type 由 concept 改为 generation；补 BCn 直接术语依据（核桃 BC4 实例 + Iowa State MABC）。",
+   "state": "derived",
+   "status": "draft",
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v062",
+    "at": "2026-11-02"
+   },
+   "previous_definition": "回交育种中第 n 轮回交的世代统称（BC1、BC2…）；n 视背景回复要求而定，一般 3–5 代。",
+   "owner_revision": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "source": "OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）",
+    "decision_ref": "REVISE（负责人 2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s1-coreview",
+    "applied_at": "2026-11-04"
+   }
+  },
+  "population:segregating": {
+   "id": "population:segregating",
+   "type": "population",
+   "label_zh": "分离群体",
+   "label_en": "segregating population",
+   "definition": "在指定遗传位点或性状上表现出可遗传变异分离的群体，可包括杂合双亲的F1、F2、回交后代和部分衍生群体。",
+   "instance_of": "breed:Population",
+   "key_terms": [
+    "RIL",
+    "DH 群体",
+    "F2",
+    "分离世代"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "accepted",
+   "evidence_refs": [
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "柑橘育种-育种方法-杂交育种-杂交育种概述@06:29",
+     "quote": "F1代出现较大的性状分离",
+     "grade": "C"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "alt_labels": [
+    "分离世代",
+    "分离群体"
+   ],
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 25,
+    "opinion": "REVISE",
+    "priority": "HIGH",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "性状与基因型发生分离的群体（F2、BC1、RIL 等），是选择与标记定位的基础材料。",
+    "reason": "对杂合苹果后代不能默认必须 F2；与 outcome 节点去重。",
+    "raw_quote_audit": "RAW_EXACT_MATCH",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "RAW_EXACT_MATCH",
+   "previous_definition": "分离群体是后代个体在遗传或表型性状上发生分离的群体，可包括 F2、BC、杂合果树 F1 等；RIL 是特定作物和建群方案的群体类型，不能默认存在。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "在指定遗传位点或性状上表现出可遗传变异分离的群体，可包括杂合双亲的F1、F2、回交后代和部分衍生群体。",
+    "reason": "原句遗漏果树F1分离，并把所有列举群体视为每性状均分离。",
+    "evidence_level": "C,D",
+    "next_check": "分离对象与标记",
+    "applied_at": "2026-11-01T10:01:30.286176+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "partially_supported",
+    "rationale": "教材多处使用‘分离群体’，但未给统一形式定义；保留条件化定义，部分支持。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:10:38.090278+00:00"
+   },
+   "review_resolution": {
+    "id": "population:segregating",
+    "assessment": "partially_supported",
+    "rationale": "教材多处使用‘分离群体’，但未给统一形式定义；保留条件化定义，部分支持。",
+    "source": "corpus/literature/raw/果树育种学1-150.md",
+    "quote": "分离群体",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:10:38.090244+00:00",
+    "scientific": "not_expert"
+   },
+   "dedup_note": "分离群体的唯一规范实体；outcome:segregating-population 为其历史别名（禁推理）。可来自人工杂交、回交、自交、互交或天然有性过程（如杂合亲本的 F1、F2、BC1、天然杂种实生群体）。",
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "确认为规范实体（去重裁决）；定义保留果树 F1 分离的情形"
+   }
+  },
+  "event:mating": {
+   "id": "event:mating",
+   "type": "concept",
+   "label_zh": "交配事件",
+   "label_en": "mating event",
+   "definition": "两个指定亲本（或同一亲本自交）发生有性交配并产生种子/后代的事件。世代记号（F1、F2、BC1 等）只有绑定到具体交配事件与谱系时才有推理意义；脱离事件的世代→世代自动演替不得用于推理（独立审核 2026-11-04：关系主语应为事件而非世代节点）。",
+   "instance_of": "breed:Concept",
+   "key_terms": [
+    "杂交事件",
+    "自交事件",
+    "回交事件",
+    "谱系"
+   ],
+   "relations": [
+    {
+     "p": "producesGeneration",
+     "o": "generation:F1",
+     "condition": "designated-parent-cross-event",
+     "note": "由指定亲本组合的交配事件产生 F1；无事件验证不得推理",
+     "evidence": [
+      "src:openstax-concepts-biology-8-1"
+     ]
+    },
+    {
+     "p": "producesGeneration",
+     "o": "generation:F2",
+     "condition": "F1-self-or-intercross-event",
+     "note": "F1 自交或适当 F1 互交事件产生 F2；无性系果树选育可停在 F1 不进 F2",
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a",
+      "src:openstax-concepts-biology-8-1"
+     ]
+    },
+    {
+     "p": "producesGeneration",
+     "o": "generation:BC1",
+     "condition": "F1-by-designated-recurrent-parent-event",
+     "note": "F1 与指定轮回亲本的回交事件产生 BC1；谱系须注明轮回亲本与方向",
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a",
+      "src:iastate-pbea-mabc"
+     ]
+    }
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:openstax-concepts-biology-8-1",
+     "locator": "Concepts of Biology §8.1 Mendel's Crosses",
+     "quote": "Mendel performed hybridizations, which involve mating two true-breeding individuals that have different traits.",
+     "grade": "A",
+     "note": "交配事件产生后代的经典定义性描述（孟德尔杂交）"
+    }
+   ],
+   "state": "derived",
+   "status": "draft",
+   "machine_assessment": {
+    "assessment": "sufficient_with_conditions",
+    "rationale": "类级公理：交配事件产生目标世代，三条边均携带事件条件；条件键需在 DSH 上下文提供事件类型才可推理。",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-04"
+   },
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "新建：世代产生边的合法主语（独立审核 REVISE_BEFORE_SIGN 三项的落地方案）"
+   }
+  },
+  "technique:mas": {
+   "id": "technique:mas",
+   "type": "technique",
+   "label_zh": "分子标记辅助选择",
+   "label_en": "marker-assisted selection",
+   "alt_labels": [
+    "MAS",
+    "分子标记",
+    "分子标记辅助选择"
+   ],
+   "subMethodOf": null,
+   "definition": "分子标记辅助选择基于经验证的目标位点、功能标记或连锁标记辅助筛选材料，可在适当阶段辅助表型评价；适用性依性状及群体而定。",
+   "inputs": [
+    "population:segregating",
+    "marker:linked-marker"
+   ],
+   "outputs": [
+    "outcome:selected-genotype"
+   ],
+   "preconditions": [
+    "标记与目标基因紧密连锁且可重复",
+    "具备目标标记的可靠检测能力（低通量单标记检测亦可成立；高通量平台非普遍必要条件）"
+   ],
+   "reproductive_system": [
+    "any"
+   ],
+   "key_terms": [
+    "连锁标记",
+    "前景选择",
+    "背景选择",
+    "MAS",
+    "分子标记",
+    "早期鉴定",
+    "辅助选择"
+   ],
+   "combines_with": [
+    "method:hybridization-backcross",
+    "method:hybridization"
+   ],
+   "failure_modes": [
+    "标记与基因重组导致误选",
+    "群体规模不足"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "accepted",
+   "procedure": null,
+   "evidence_refs": [
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "绪论育种-果树育种途径@07:10",
+     "quote": "可以采用分子标记辅助选择",
+     "grade": "C"
+    },
+    {
+     "src": "src:demori-cipriani-2023-mas-review",
+     "locator": "IJMS 24(10):8984, DOI 10.3390/ijms24108984",
+     "quote": null,
+     "grade": "B",
+     "note": "果树 MAS 综述（独立审核指定来源）：标记验证与群体适用条件"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 31,
+    "opinion": "REVISE",
+    "priority": "MEDIUM",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "利用与目标基因紧密连锁的分子标记在早世代进行基因型选择，替代或辅助表型选择。",
+    "reason": "原“替代或辅助表型选择”过宽，且应区分单主效位点和 GS。",
+    "raw_quote_audit": "PARTIAL_OR_NO_RAW_QUOTE",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "PARTIAL_OR_NO_RAW_QUOTE",
+   "previous_definition": "分子标记辅助选择（MAS）使用与目标位点或基因具有可靠关联的标记选择候选个体；应说明标记的验证群体、连锁/因果状态和适用范围。对复杂多基因性状不能替代所有表型鉴定。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "分子标记辅助选择基于经验证的目标位点、功能标记或连锁标记辅助筛选材料，可在适当阶段辅助表型评价；适用性依性状及群体而定。",
+    "reason": "不是一律早世代，更不能默认替代表型。",
+    "evidence_level": "C,D",
+    "next_check": "MAS适用条件",
+    "applied_at": "2026-11-01T10:01:30.286544+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "partially_supported",
+    "rationale": "现代果树繁育技术设‘分子标记辅助选择’节；MAS 基于经验证标记辅助筛选的概念一致，但未取得统一定义原文，部分支持。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:18:17.095640+00:00"
+   },
+   "review_resolution": {
+    "id": "technique:mas",
+    "assessment": "partially_supported",
+    "rationale": "现代果树繁育技术设‘分子标记辅助选择’节；MAS 基于经验证标记辅助筛选的概念一致，但未取得统一定义原文，部分支持。",
+    "source": "corpus/literature/raw/现代果树繁育技术.md",
+    "quote": "分子标记辅助选择",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:18:17.095611+00:00",
+    "scientific": "not_expert"
+   },
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "删除高通量平台普适必要性（改为可靠检测能力）；补 De Mori & Cipriani 2023"
+   }
+  },
+  "technique:genomic-selection": {
+   "id": "technique:genomic-selection",
+   "type": "technique",
+   "label_zh": "基因组选择",
+   "label_en": "genomic selection",
+   "alt_labels": [
+    "GS"
+   ],
+   "subMethodOf": null,
+   "definition": "基因组选择使用全基因组标记和训练群体建立预测模型，估计目标性状的遗传价值或表现，用于适合的筛选设计；应附预测适用范围。",
+   "inputs": [
+    "population:training-set",
+    "population:candidate-set"
+   ],
+   "outputs": [
+    "outcome:predicted-breeding-value"
+   ],
+   "preconditions": [
+    "有足够规模的训练群体与可靠表型",
+    "有全基因组标记数据"
+   ],
+   "reproductive_system": [
+    "any"
+   ],
+   "key_terms": [
+    "育种值",
+    "训练群体",
+    "预测准确性",
+    "GEBV",
+    "全基因组选择",
+    "早期鉴定",
+    "育种周期"
+   ],
+   "combines_with": [
+    "method:hybridization"
+   ],
+   "failure_modes": [
+    "训练群体与目标群体遗传背景差异大→预测失准"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "derived",
+   "status": "accepted",
+   "procedure": null,
+   "evidence_refs": [
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "绪论育种-果树育种途径@07:10",
+     "quote": "可以采用分子标记辅助选择跟前基因组选择来提高早期鉴定的效果",
+     "grade": "C"
+    },
+    {
+     "src": "src:kumar-2012-apple-gs",
+     "locator": "PLoS ONE 7(4):e36674, DOI 10.1371/journal.pone.0036674",
+     "quote": null,
+     "grade": "A",
+     "note": "苹果基因组选择原始研究（独立审核指定来源）：方法核心与果树实例"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "seq": 29,
+    "opinion": "REVISE",
+    "priority": "MEDIUM",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert",
+    "previous_definition": "用全基因组标记构建预测模型估计育种值，对未测表型的个体做早期选择。",
+    "reason": "明确 GS≠MAS、预测关联≠已证明选择收益；对于果树杂合群体可预测遗传表现而不自动宣称纯加性育种值。",
+    "raw_quote_audit": "PARTIAL_OR_NO_RAW_QUOTE",
+    "next_evidence": "权威教材或同行评审综述/标准定义（精确版本+章节或 DOI），ASR 仅作线索"
+   },
+   "evidence_audit": "PARTIAL_OR_NO_RAW_QUOTE",
+   "previous_definition": "基因组选择利用全基因组标记与具有目标表型的参考群体建立预测模型，对候选个体的遗传表现或育种值进行预测；其用途与可信度取决于训练数据、验证设计和育种目标。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "基因组选择使用全基因组标记和训练群体建立预测模型，估计目标性状的遗传价值或表现，用于适合的筛选设计；应附预测适用范围。",
+    "reason": "原句把所有GS等同GEBV和未测表型早期选择。",
+    "evidence_level": "C,D",
+    "next_check": "Kumar/Muranty数据",
+    "applied_at": "2026-11-01T10:01:30.286553+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "partially_supported",
+    "rationale": "苹果基因组选择论文（Kumar 等）支持用全基因组标记建立预测模型；本节点为方法定义，未逐字引用，部分支持。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:18:17.709688+00:00"
+   },
+   "review_resolution": {
+    "id": "technique:genomic-selection",
+    "assessment": "partially_supported",
+    "rationale": "苹果基因组选择论文（Kumar 等）支持用全基因组标记建立预测模型；本节点为方法定义，未逐字引用，部分支持。",
+    "source": "corpus/literature/raw/GenomicSelectionforFruitQualityT.md",
+    "quote": "Genomic Selection for Fruit Quality Traits in Apple",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:18:17.709662+00:00",
+    "scientific": "not_expert"
+   },
+   "owner_revision": {
+    "batch": "v070-batch3-final-2026-11-04",
+    "source": "OntBreeding_batch3_独立审核与发布前检查.md + 35项独立预审建议.jsonl（2026-11-04）",
+    "requires_owner_resign": true,
+    "applied_by": "agent:s7-final",
+    "applied_at": "2026-11-04",
+    "changes": "登记 Kumar et al. 2012 苹果 GS 原始论文 DOI"
+   }
+  },
+  "method:bud-sport-selection": {
+   "id": "method:bud-sport-selection",
+   "type": "method",
+   "label_zh": "芽变选种",
+   "label_en": "bud sport selection",
+   "alt_labels": [
+    "芽变育种",
+    "体细胞突变选种"
+   ],
+   "subMethodOf": "method:selection",
+   "definition": "利用枝条或芽上发生的体细胞突变（芽变），经标记、分离、鉴定育成新品种的方法。果树与观赏植物中用于低成本改良单一性状（如着色、成熟期、短枝型）。",
+   "inputs": [
+    "germplasm:existing-variety-tree"
+   ],
+   "outputs": [
+    "outcome:cultivar"
+   ],
+   "preconditions": [
+    "已观察到可鉴定的芽变材料（变异枝/芽/珠芽，bud_sport_observed=true）；仅凭想改某个性状不构成芽变选种前提（负责人 M1 Q7 裁决 2026-11-05）",
+    "目标性状可通过体细胞突变产生",
+    "有稳定的无性繁殖体系（嫁接/扦插）",
+    "能多年多点鉴定突变稳定性"
+   ],
+   "reproductive_system": [
+    "vegetatively-propagated"
+   ],
+   "key_terms": [
+    "芽变",
+    "枝条变异",
+    "高接鉴定",
+    "突变稳定性",
+    "环境饰变",
+    "短枝型芽变"
+   ],
+   "combines_with": [
+    "method:grafting",
+    "method:selection"
+   ],
+   "failure_modes": [
+    "突变不稳定或属环境饰变",
+    "伴随不良性状",
+    "鉴定周期长"
+   ],
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "state": "predicted",
+   "status": "draft",
+   "consequence_of": "体细胞突变",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "S",
+    "suggestion": "芽变选种通过发现、鉴别和无性繁殖植物芽或枝条的体细胞变异，筛选具有目标性状的材料与品种。",
+    "reason": "概念可留；删除“低成本”绝对评价，补教材原文。",
+    "evidence_level": "D",
+    "next_check": "芽变章节",
+    "applied_at": "2026-11-01T10:01:30.286575+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "model_supported",
+    "rationale": "中国农科院文献摘要明确芽变是体细胞突变，发生于芽分生组织，可用变异枝/芽无性繁殖固定并选育新品种；与定义一致。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T12:53:36.749047+00:00"
+   },
+   "review_resolution": {
+    "id": "method:bud-sport-selection",
+    "assessment": "model_supported",
+    "rationale": "中国农科院文献摘要明确芽变是体细胞突变，发生于芽分生组织，可用变异枝/芽无性繁殖固定并选育新品种；与定义一致。",
+    "source": "https://caas.agriir.cn/coat/resources/detail/1/CP201904804.html",
+    "quote": "芽变是体细胞突变的一种形式,发生于植物体芽的分生组织细胞中",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T12:53:36.749014+00:00",
+    "scientific": "not_expert"
+   }
+  },
+  "trait:fruit-ssc": {
+   "id": "trait:fruit-ssc",
+   "type": "trait",
+   "instance_of": "breed:Trait",
+   "label_zh": "可溶性固形物",
+   "label_en": "soluble solids content",
+   "alt_labels": [
+    "可溶固形物",
+    "溶性固形物",
+    "TSS",
+    "SSC",
+    "糖度",
+    "固形物"
+   ],
+   "definition": "果实可溶性固形物（SSC）的折光法测定是一种操作性测量：在规定条件下，以与样品折射率相同的蔗糖水溶液浓度（蔗糖当量，°Brix）报告果蔬汁液的可溶性固形物（ISO 2173:2003），不是化学特异的总糖定量。苹果果实可溶性糖包括果糖、葡萄糖、蔗糖及山梨醇等，各组分占比随品种与发育阶段变化（成熟苹果果实中果糖通常为主要可溶性糖组分，Zhen et al. 2018）。样品含其他溶解物质（糖、有机酸、无机盐等）时折光结果仅为近似并约定俗成地按 SSC 表达（ISO 2173 Scope）；°Brix 读数不得与蔗糖/果糖/葡萄糖/山梨醇任一单糖或四糖之和直接数值互换，但可与糖含量存在相关性（不可直接转换 ≠ 完全不反映含糖趋势）。测量构念与色谱法糖组分测定分离：实证例 Zhen et al. 2018 同批苹果材料以手持折光仪测 SSC、HPLC 分测糖组分（该实例不得推广为'所有糖组分测定必须 HPLC'）。",
+   "canonical_unit": "°Brix",
+   "measurement_method": "手持折光仪/数字糖度计测果实汁液（方法未在来源中统一）",
+   "definition_basis": "ISO 2173:2003 官方摘要（折光法/蔗糖标度/近似约定）；UMD FS-1180（非糖溶质）；Zhen 2018 方法节（折光/HPLC 分离实例）；ECPGR 2022 §5.3.2（苹果规程作用域）",
+   "comparability_note": "跨研究比较前必须核对：测量方法（折光法/其他）、样品温度、取样部位与成熟度、单位（°Brix / % / g/100g）。苹果种质描述另有 ECPGR 2022 §5.3.2 实验室规程（适食期、至少六个代表性果实、取汁、室温、°Brix，仅限苹果描述符语境，与田间'六滴'方案分开，不得推广到所有果树与研究）；其 Table 46 分级仅为苹果适食成熟期甜味评价参考，不是跨物种/跨阶段/感官甜度的统一阈值。近似性警示不构成'仪器不可用'判断，也不存在统一校正系数。",
+   "key_terms": [
+    "糖度",
+    "TSS",
+    "折光仪",
+    "成熟度"
+   ],
+   "evidence": [
+    "src:course-fruit-breeding-2020",
+    "src:cgris-germplasm",
+    "src:iso-2173-2003",
+    "src:umd-fs-1180",
+    "src:zhen-2018-sweet-apple"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "桃育种-主要性状的遗传-果实品质的遗传@06:33",
+     "quote": "至于可溶性固形物的高低，这些都是属于数量性状基因所控制的",
+     "grade": "C"
+    },
+    {
+     "src": "src:cgris-germplasm",
+     "locator": "苹果.jsonl:可溶固形物 / 梨.jsonl:可溶固形物 / 葡萄.jsonl:可溶固形物",
+     "grade": "B"
+    },
+    {
+     "src": "src:iso-2173-2003",
+     "locator": "Official abstract (verbatim from ISO public page) > para 0",
+     "quote": "ISO 2173:2003 specifies a refractometric method for the determination of the soluble solids in fruit and vegetable products.",
+     "grade": "A"
+    },
+    {
+     "src": "src:iso-2173-2003",
+     "locator": "Official abstract (verbatim from ISO public page) > para 1",
+     "quote": "If the products contain other dissolved substances, the results will be only approximate; nevertheless, for convenience the result obtained by this method can be considered conventionally as the soluble solids content.",
+     "grade": "A"
+    },
+    {
+     "src": "src:umd-fs-1180",
+     "locator": "Soluble Solids Concentration (SSC) or Sugar Concentration Changes > para 0",
+     "quote": "The SSC measures sugars (mainly sucrose), organic acids, and inorganic salts.",
+     "grade": "B"
+    },
+    {
+     "src": "src:zhen-2018-sweet-apple",
+     "locator": "Measurement of soluble sugar content > para 0",
+     "quote": "the measurement of soluble solid content (SSC) was conducted using a pocket refractometer (Atago, Tokyo, Japan)",
+     "grade": "A"
+    },
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "5.3.2 Refractometer method (Priority 2) > para 0",
+     "quote": "In a laboratory: this should be carried out at optimal eating time on a sample of at least six representative fruits.",
+     "grade": "A"
+    },
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "5.3.2 Refractometer method (Priority 2) > para 2",
+     "quote": "Scores should be expressed as °Brix and can be compared to Table 46.",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "state": "derived",
+   "status": "accepted",
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert"
+   },
+   "previous_definition": "果实可溶性固形物（SSC）通常以折光读数（°Brix）估计果汁中可溶性成分的总体水平，不等同单一糖含量或精确的各组分总质量。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "果实可溶性固形物（SSC）通常以折光读数（°Brix）估计果汁中可溶性成分的总体水平，不等同单一糖含量或精确的各组分总质量。",
+    "reason": "折光估计值不等同“所有溶质质量总量”；甜度与成熟度的相关性依作物和条件。",
+    "evidence_level": "C,B",
+    "next_check": "ECPGR 5.3.2",
+    "applied_at": "2026-11-01T10:01:30.286644+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "partially_supported",
+    "rationale": "ECPGR 苹果描述符给出果汁折光测量方法；SSC 以°Brix估计总体可溶性成分，不等同单一糖含量，定义边界成立但无直接定义句。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:20:22.605826+00:00"
+   },
+   "review_resolution": {
+    "id": "trait:fruit-ssc",
+    "assessment": "partially_supported",
+    "rationale": "ECPGR 苹果描述符给出果汁折光测量方法；SSC 以°Brix估计总体可溶性成分，不等同单一糖含量，定义边界成立但无直接定义句。",
+    "source": "corpus/literature/raw/2022_ECPGR_Malus_descriptors_final.md",
+    "quote": "refractometer at room temperature",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:20:22.605788+00:00",
+    "scientific": "not_expert"
+   },
+   "definition_history": [
+    "果实可溶性固形物（SSC/TSS）指在规定取样和折光测量条件下估计的可溶物含量，常用 °Brix 表示；是多种可溶物质（含糖类）的总体折光读数，不是葡萄糖、果糖、蔗糖或总糖等任一单一糖的直接定量，也不等同于感官甜度。"
+   ],
+   "boundary_clauses": [
+    "蔗糖当量，非化学总糖定量（m2p0-003）",
+    "非糖溶质→近似约定；无统一校正系数（m2p0-004）",
+    "不可直接数值互换但可有相关性；勿推断完全不反映含糖趋势（m2p0-005）",
+    "HPLC 分测为 Zhen 2018 研究实例，非所有研究唯一方法（m2p0-006）",
+    "ECPGR ≥6 果实验室规程仅限苹果描述符语境（m2p0-007）",
+    "Table 46 仅限苹果适食成熟期评价参考，非跨物种阈值（m2p0-008）"
+   ],
+   "m2_p0": {
+    "merged_from_claims": [
+     "claim:g1-ssc-refractometric-definition",
+     "claim:g1-ssc-approximate-with-other-solutes",
+     "claim:g1-ssc-not-identical-to-sugars",
+     "claim:g1-ssc-vs-sugar-methods-separated-zhen2018",
+     "claim:g1-ecpgr-ssc-lab-protocol",
+     "claim:g1-ecpgr-ssc-brix-table46-scope"
+    ],
+    "adjudication_record": "research/reviews/m2_p0/M2_P0_负责人裁决记录.jsonl",
+    "scientific_content": "owner_pre_approved_2026-11-06",
+    "formal_signoff": "pending_batch_confirmation",
+    "note": "六卡保留为可审计 Claim；本节点为合并后的唯一定义载体。Claim ID→发布实体映射见 research/eval/published_claim_map.json"
+   }
+  },
+  "trait:fruit-ph": {
+   "id": "trait:fruit-ph",
+   "type": "trait",
+   "instance_of": "breed:Trait",
+   "label_zh": "果汁pH",
+   "label_en": "juice pH",
+   "alt_labels": [
+    "pH",
+    "酸度活度"
+   ],
+   "definition": "果汁的pH值，反映酸的解离活度（以pH计测定），不等于可滴定酸（总酸量）；两者是不同构念，不得互算。测定应在≥6个代表性果实的果汁上进行（ECPGR 取样规程）。",
+   "canonical_unit": "pH",
+   "measurement_method": "pH计（ECPGR §5.4.2）",
+   "definition_basis": "ECPGR 2022 §5.4.2（pH计）与 §5.4.3（NaOH 滴定）分列",
+   "comparability_note": "pH（活度）与 TA（总量）不可互换；ECPGR 表48 仅作分级对照，不表等价。",
+   "key_terms": [
+    "pH",
+    "酸活度",
+    "滴定"
+   ],
+   "evidence": [
+    "src:ecpgr-apple-descriptors-2022"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1152",
+     "quote": "Measurements should be taken on juice from a sample of at least six representative fruits using juice extraction techniques as for flesh sugar measurement.",
+     "grade": "A"
+    },
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1162",
+     "quote": "Table 48. Acidity by pH measurement or titration",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent:S4",
+    "at": "2026-11-21"
+   },
+   "state": "derived",
+   "status": "draft",
+   "note": "S4 案例B：pH=酸活度，区别于 TA=总酸量。候选项，待人签；来源非桃专属，跨作物使用须注明作物。"
+  },
+  "trait:sugar-acid-ratio": {
+   "id": "trait:sugar-acid-ratio",
+   "type": "trait",
+   "instance_of": "breed:Trait",
+   "label_zh": "糖酸比（ECPGR 感官 1–9 级）",
+   "label_en": "ratio between acidity and sweetness (sensory 1-9 scale)",
+   "alt_labels": [
+    "糖酸比",
+    "酸糖比",
+    "风味平衡"
+   ],
+   "definition": "糖酸比：ECPGR §5.5 定义为在食用成熟期品评时对酸/甜平衡作 1–9 感官评分；是感官序级，不是由 SSC/TA 计算的数值商。数值糖酸比（SSC/TA 或糖/酸）在本批来源中无直接定义，标待核。",
+   "canonical_unit": "感官级 1–9（ECPGR）",
+   "measurement_method": "感官品评（ECPGR §5.5 Priority 1）",
+   "definition_basis": "ECPGR 2022 §5.5（表49）",
+   "comparability_note": "感官糖酸比 ≠ 数值糖酸比，不可互相换算；跨来源比较须同法同成熟期。",
+   "key_terms": [
+    "糖酸比",
+    "感官评分",
+    "风味"
+   ],
+   "evidence": [
+    "src:ecpgr-apple-descriptors-2022"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1170",
+     "quote": "When tasting a sample of fruit at eating maturity, a general impression of the balance between acidity and sweetness should be scored (Table 49).",
+     "grade": "A"
+    },
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1168",
+     "quote": "5.5 Ratio between acidity and sweetness (Priority 1)",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent:S4",
+    "at": "2026-11-21"
+   },
+   "state": "derived",
+   "status": "draft",
+   "note": "S4 案例B：糖酸比最小条目。感官级与数值商分属不同量，禁用其一推其二。"
+  },
+  "method:refractometry-ssc": {
+   "id": "method:refractometry-ssc",
+   "type": "method",
+   "label_zh": "折光法测可溶性固形物",
+   "label_en": "refractometric determination of soluble solids",
+   "definition": "以折光仪测定果蔬制品可溶性固形物的标准化方法（ISO 2173:2003）；以与样品折射率相同的蔗糖水溶液浓度（°Brix）报告，与其他溶解物质共存时结果仅为近似。",
+   "inputs": [
+    "果实汁液"
+   ],
+   "outputs": [],
+   "reproductive_system": [
+    "any"
+   ],
+   "key_terms": [
+    "折光仪",
+    "°Brix",
+    "ISO 2173"
+   ],
+   "evidence": [
+    "src:iso-2173-2003"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:iso-2173-2003",
+     "locator": "iso2173_2003_abstract_excerpt.md#L9",
+     "quote": "ISO 2173:2003 specifies a refractometric method for the determination of the soluble solids in fruit and vegetable products.",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent:S4",
+    "at": "2026-11-21"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "method:hplc-sugar": {
+   "id": "method:hplc-sugar",
+   "type": "method",
+   "label_zh": "HPLC 测可溶性糖组分",
+   "label_en": "HPLC measurement of soluble sugar components",
+   "definition": "液相色谱法测果实糖组分，结果以鲜重表示；与折光 SSC 是不同构念、不同方法。",
+   "inputs": [
+    "果实样品"
+   ],
+   "outputs": [],
+   "reproductive_system": [
+    "any"
+   ],
+   "key_terms": [
+    "HPLC",
+    "果糖",
+    "蔗糖",
+    "山梨醇"
+   ],
+   "evidence": [
+    "src:zhen-2018-sweet-apple"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:zhen-2018-sweet-apple",
+     "locator": "zhen2018_horticres_mdsw15a.md#L37",
+     "quote": "Sugar concentrations were expressed on a fresh weight (FW) basis",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent:S4",
+    "at": "2026-11-21"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "method:titration-ta": {
+   "id": "method:titration-ta",
+   "type": "method",
+   "label_zh": "滴定法测总酸",
+   "label_en": "titration method for acidity",
+   "definition": "以 NaOH 滴定果汁至终点测总酸，依标准方法（Vaysse & Landry 2004）；结果须以酸当量表达（g 苹果酸/L、g 硫酸/L 或 meq/L）。",
+   "inputs": [
+    "果实汁液"
+   ],
+   "outputs": [],
+   "reproductive_system": [
+    "any"
+   ],
+   "key_terms": [
+    "NaOH 滴定",
+    "酸当量",
+    "苹果酸"
+   ],
+   "evidence": [
+    "src:ecpgr-apple-descriptors-2022"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1156",
+     "quote": "with titration using NaOH",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent:S4",
+    "at": "2026-11-21"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "method:ph-meter": {
+   "id": "method:ph-meter",
+   "type": "method",
+   "label_zh": "pH 计测酸度",
+   "label_en": "pH meter measurement",
+   "definition": "以 pH 计测果汁酸度（ECPGR §5.4.2，Priority 3）；测的是酸活度，非总酸量。",
+   "inputs": [
+    "果实汁液"
+   ],
+   "outputs": [],
+   "reproductive_system": [
+    "any"
+   ],
+   "key_terms": [
+    "pH计",
+    "酸活度"
+   ],
+   "evidence": [
+    "src:ecpgr-apple-descriptors-2022"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1150",
+     "quote": "5.4.2 Measurement with a pH meter (Priority 3)",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent:S4",
+    "at": "2026-11-21"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "technique:embryo-rescue": {
+   "id": "technique:embryo-rescue",
+   "type": "technique",
+   "label_zh": "胚挽救",
+   "label_en": "embryo rescue",
+   "alt_labels": [
+    "胚拯救",
+    "胚培养",
+    "幼胚培养"
+   ],
+   "instance_of": "breed:Technique",
+   "definition": "胚挽救通过离体培养受发育障碍影响的胚或相关胚性材料，提高某些杂交组合后代回收机会；成苗和育性取决于材料与条件。",
+   "key_terms": [
+    "幼胚",
+    "胚乳",
+    "离体培养",
+    "败育",
+    "三倍体"
+   ],
+   "combines_with": [
+    "method:wide-cross",
+    "method:polyploid",
+    "method:hybridization"
+   ],
+   "preconditions": [
+    "能判断幼胚适宜取材时期",
+    "具备离体培养与移栽条件"
+   ],
+   "failure_modes": [
+    "取材时期不当导致胚已败育",
+    "基因型依赖导致成苗率低"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "柑橘育种-育种方法-倍性育种@02:27",
+     "quote": "一般来说要进行胚挽救才能获得三倍体的杂种种苗",
+     "grade": "C"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "柑橘育种-育种方法-杂交育种-提高杂种苗获得率技术@02:07",
+     "quote": "第二个是胚挽救，是对于多胚的品种",
+     "grade": "C"
+    }
+   ],
+   "note": "v0.2 第 6 轮：补上被 method:wide-cross-haploid 引用但一直悬空的条目；证据为课程级（C），科学结论仍待核。",
+   "state": "predicted",
+   "status": "draft",
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "previous_definition": "在杂交幼胚因胚乳发育异常而败育之前，把幼胚取出进行离体培养，使其发育成可育植株的技术；常用于远缘杂交、三倍体/多倍体杂交与无核品种选育。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "胚挽救通过离体培养受发育障碍影响的胚或相关胚性材料，提高某些杂交组合后代回收机会；成苗和育性取决于材料与条件。",
+    "reason": "不保证获得可育植株，也不只限胚乳异常。",
+    "evidence_level": "C,C",
+    "next_check": "胚挽救协议",
+    "applied_at": "2026-11-01T10:01:30.286625+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "partially_supported",
+    "rationale": "教材描述杂交育种中胚挽救应在合子胚败育前取胚培养；支持技术用途，但未给统一形式定义，部分支持。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:19:15.411494+00:00"
+   },
+   "review_resolution": {
+    "id": "technique:embryo-rescue",
+    "assessment": "partially_supported",
+    "rationale": "教材描述杂交育种中胚挽救应在合子胚败育前取胚培养；支持技术用途，但未给统一形式定义，部分支持。",
+    "source": "corpus/literature/raw/现代果树繁育技术.md",
+    "quote": "杂交育种中的胚挽救,其胚培养的时间应在合子胚败育前",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:19:15.411468+00:00",
+    "scientific": "not_expert"
+   }
+  },
+  "map:refpop-apple-ssc": {
+   "id": "map:refpop-apple-ssc",
+   "type": "mapping",
+   "trait": "trait:fruit-ssc",
+   "dataset": "data:refpop",
+   "crop": "crop:apple",
+   "field": "SSC",
+   "field_type": "numeric",
+   "unit": "°Brix",
+   "unit_status": "stated_in_contract",
+   "method": "project P8 protocol",
+   "method_status": "stated",
+   "acid_basis": null,
+   "acid_basis_status": "not_applicable",
+   "percent_basis": null,
+   "standard": {
+    "system": "CO_370",
+    "id": "CO_370:0001011",
+    "kind": "variable",
+    "status": "verified"
+   },
+   "comparability": {
+    "level": "reference",
+    "reference": null,
+    "note": "REFPOP 表型为基因型×环境均值；单位以科学契约 v1.1 为准"
+   },
+   "evidence": [
+    "src:breedmap-science-contract-v1.1",
+    "src:co370-apple-ontology"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:breedmap-science-contract-v1.1",
+     "locator": "case_id:SSC",
+     "grade": "P"
+    },
+    {
+     "src": "src:co370-apple-ontology",
+     "locator": "CO_370:0001011",
+     "grade": "B"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "state": "derived",
+   "status": "accepted",
+   "revision_note": "S5 标注：本条 mapping 的 SSC/TA 为 breed-map 科学契约（grade P）**目标案例**，非 REFPOP（Jung 2020）2018 实测字段——该数据集仅评开花期/采收期（见负知识 gap:refpop-2018-ssc / gap:refpop-2018-ta）。跨来源比较时不得当作 REFPOP 实测来源引用。",
+   "requires_owner_resign": true
+  },
+  "map:refpop-apple-ta": {
+   "id": "map:refpop-apple-ta",
+   "type": "mapping",
+   "trait": "trait:fruit-ta",
+   "dataset": "data:refpop",
+   "crop": "crop:apple",
+   "field": "TA",
+   "field_type": "numeric",
+   "unit": "g/L",
+   "unit_status": "stated_in_contract",
+   "method": "project P8 protocol",
+   "method_status": "stated",
+   "acid_basis": "malic",
+   "acid_basis_status": "stated_in_contract",
+   "percent_basis": null,
+   "standard": {
+    "system": "CO_370",
+    "id": "CO_370:0000988",
+    "kind": "variable",
+    "status": "verified"
+   },
+   "comparability": {
+    "level": "reference",
+    "reference": null,
+    "note": "苹果酸当量由项目科学契约 v1.1 明确规定；TA 是区间目标（5.0-7.5 g/L），不是越高越好"
+   },
+   "evidence": [
+    "src:breedmap-science-contract-v1.1",
+    "src:co370-apple-ontology"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:breedmap-science-contract-v1.1",
+     "locator": "case_id:TA",
+     "grade": "P"
+    },
+    {
+     "src": "src:co370-apple-ontology",
+     "locator": "CO_370:0000988",
+     "grade": "B"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "state": "derived",
+   "status": "accepted",
+   "revision_note": "S5 标注：本条 mapping 的 SSC/TA 为 breed-map 科学契约（grade P）**目标案例**，非 REFPOP（Jung 2020）2018 实测字段——该数据集仅评开花期/采收期（见负知识 gap:refpop-2018-ssc / gap:refpop-2018-ta）。跨来源比较时不得当作 REFPOP 实测来源引用。",
+   "requires_owner_resign": true
+  },
+  "map:cgris-apple-ssc": {
+   "id": "map:cgris-apple-ssc",
+   "type": "mapping",
+   "trait": "trait:fruit-ssc",
+   "dataset": "data:cgris",
+   "crop": "crop:apple",
+   "field": "可溶固形物",
+   "field_type": "numeric",
+   "unit": "%",
+   "unit_status": "inferred_from_header",
+   "method": "unspecified",
+   "method_status": "unspecified",
+   "acid_basis": null,
+   "acid_basis_status": "not_applicable",
+   "percent_basis": "unknown",
+   "standard": {
+    "system": "CO_370",
+    "id": "CO_370:0001011",
+    "kind": "variable",
+    "status": "verified"
+   },
+   "comparability": {
+    "level": "conditional",
+    "reference": "map:refpop-apple-ssc",
+    "note": "表头只写「可溶固形物」；采样年份/部位/仪器未注明，与 REFPOP 的 °Brix 需先确认口径"
+   },
+   "evidence": [
+    "src:cgris-germplasm",
+    "src:co370-apple-ontology"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:cgris-germplasm",
+     "locator": "苹果.jsonl:可溶固形物",
+     "grade": "B"
+    },
+    {
+     "src": "src:co370-apple-ontology",
+     "locator": "CO_370:0001011",
+     "grade": "B"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "state": "derived",
+   "status": "accepted"
+  },
+  "map:cgris-apple-ta": {
+   "id": "map:cgris-apple-ta",
+   "type": "mapping",
+   "trait": "trait:fruit-ta",
+   "dataset": "data:cgris",
+   "crop": "crop:apple",
+   "field": "可滴定酸％",
+   "field_type": "numeric",
+   "unit": "%",
+   "unit_status": "stated_in_header",
+   "method": "unspecified",
+   "method_status": "unspecified",
+   "acid_basis": "malic",
+   "acid_basis_status": "convention",
+   "percent_basis": "unknown",
+   "standard": {
+    "system": "CO_370",
+    "id": "CO_370:0000988",
+    "kind": "variable",
+    "status": "verified"
+   },
+   "comparability": {
+    "level": "conditional",
+    "reference": "map:refpop-apple-ta",
+    "note": "表头仅「可滴定酸％」，未注明酸当量；苹果惯例以苹果酸计，但此值未经来源证实，禁止据此自动 % → g/L 换算"
+   },
+   "evidence": [
+    "src:cgris-germplasm",
+    "src:co370-apple-ontology"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:cgris-germplasm",
+     "locator": "苹果.jsonl:可滴定酸％",
+     "grade": "B"
+    },
+    {
+     "src": "src:co370-apple-ontology",
+     "locator": "CO_370:0000988",
+     "grade": "B"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "state": "derived",
+   "status": "accepted"
+  },
+  "map:cgris-peach-ssc": {
+   "id": "map:cgris-peach-ssc",
+   "type": "mapping",
+   "trait": "trait:fruit-ssc",
+   "dataset": "data:cgris",
+   "crop": "crop:peach",
+   "field": "可溶固形物",
+   "field_type": "numeric",
+   "unit": "%",
+   "unit_status": "inferred_from_header",
+   "method": "unspecified",
+   "method_status": "unspecified",
+   "acid_basis": null,
+   "acid_basis_status": "not_applicable",
+   "percent_basis": "unknown",
+   "standard": {
+    "system": null,
+    "id": null,
+    "kind": null,
+    "status": "unresolved"
+   },
+   "comparability": {
+    "level": "conditional",
+    "reference": null,
+    "note": "无方法说明"
+   },
+   "evidence": [
+    "src:cgris-germplasm"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:cgris-germplasm",
+     "locator": "桃.jsonl:可溶固形物",
+     "grade": "B"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "state": "derived",
+   "status": "accepted"
+  },
+  "trait:fruit-ta": {
+   "id": "trait:fruit-ta",
+   "type": "trait",
+   "instance_of": "breed:Trait",
+   "label_zh": "可滴定酸",
+   "label_en": "titratable acidity",
+   "alt_labels": [
+    "可滴定酸",
+    "含酸量",
+    "总酸",
+    "可溶性酸",
+    "酸度",
+    "TA"
+   ],
+   "definition": "可滴定酸度表示样品按指定滴定终点中和所消耗的碱量，经规定酸当量和报告基准表达；不同于pH，不能无条件当作单一有机酸浓度。",
+   "canonical_unit": "g/L（苹果酸当量）",
+   "measurement_method": "酸碱滴定（指示剂或电位滴定）；不同研究可能以 % 或 g/L 记录",
+   "definition_basis": "通用计量定义；未核到教材原文逐字表述",
+   "comparability_note": "% 与 g/L 可通过 ×10 换算（同酸当量时），但酸当量（苹果酸/柠檬酸/酒石酸）与滴定终点不同则不可直接比较；柑橘多用柠檬酸当量。",
+   "key_terms": [
+    "酸度",
+    "苹果酸",
+    "柠檬酸",
+    "滴定"
+   ],
+   "evidence": [
+    "src:course-fruit-breeding-2020",
+    "src:cgris-germplasm"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "桃育种-主要性状的遗传-果实品质的遗传@06:33",
+     "quote": "糖酸的含量都是属于数量性状基因来控制的",
+     "grade": "C"
+    },
+    {
+     "src": "src:cgris-germplasm",
+     "locator": "苹果.jsonl:可滴定酸％ / 柑桔.jsonl:柠檬酸 / 枇杷.jsonl:含酸量％",
+     "grade": "B"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   },
+   "state": "derived",
+   "status": "accepted",
+   "editorial_review": {
+    "review_id": "chatgpt-41-editorial-2026-10-28",
+    "approved_by": "user",
+    "approved_at": "2026-10-28",
+    "scientific": "pending_expert"
+   },
+   "previous_definition": "可滴定酸（TA）表示按规定滴定终点和酸当量换算得到的酸度指标；应记录酸当量（如苹果酸）、样品基准、方法和 g/kg、g/L 或 % 单位，不能直接等同总有机酸含量或 pH。",
+   "pre_review": {
+    "batch": "pre-review-82-2026-11-01",
+    "code": "M",
+    "suggestion": "可滴定酸度表示样品按指定滴定终点中和所消耗的碱量，经规定酸当量和报告基准表达；不同于pH，不能无条件当作单一有机酸浓度。",
+    "reason": "苹果并非全部报告均明确使用苹果酸当量。",
+    "evidence_level": "C,B",
+    "next_check": "ECPGR 5.4.3和CGRIS字段审查",
+    "applied_at": "2026-11-01T10:01:30.286653+00:00",
+    "scientific": "pending_expert"
+   },
+   "machine_assessment": {
+    "assessment": "partially_supported",
+    "rationale": "ECPGR 给出 NaOH 滴定与酸当量报告方式；TA 不等于 pH/单一有机酸，定义边界成立，但无直接定义句。",
+    "reviewer": "ai:evidence-reviewer",
+    "scientific": "not_expert",
+    "at": "2026-11-01T13:21:08.707417+00:00"
+   },
+   "review_resolution": {
+    "id": "trait:fruit-ta",
+    "assessment": "partially_supported",
+    "rationale": "ECPGR 给出 NaOH 滴定与酸当量报告方式；TA 不等于 pH/单一有机酸，定义边界成立，但无直接定义句。",
+    "source": "corpus/literature/raw/2022_ECPGR_Malus_descriptors_final.md",
+    "quote": "titratable acidity",
+    "reviewer": "ai:evidence-reviewer",
+    "at": "2026-11-01T13:21:08.707393+00:00",
+    "scientific": "not_expert"
+   }
+  }
+ },
+ "edges": {
+  "method:hybridization#requiresRole#role:female-parent": {
+   "s": "method:hybridization",
+   "p": "requiresRole",
+   "o": "role:female-parent",
+   "condition": "sexual-cross-scheme",
+   "note": "有性杂交须有雌配子来源方；去雄非普遍必要条件（依花结构/自交亲和性而定）",
+   "scope": "conditional:sexual-cross-scheme"
+  },
+  "method:hybridization#requiresRole#role:male-parent": {
+   "s": "method:hybridization",
+   "p": "requiresRole",
+   "o": "role:male-parent",
+   "condition": "sexual-cross-scheme",
+   "note": "有性杂交须有雄配子（花粉）来源方；正反交下父母本方向可互换",
+   "scope": "conditional:sexual-cross-scheme"
+  },
+  "method:hybridization-backcross#requiresRole#role:recurrent-parent": {
+   "s": "method:hybridization-backcross",
+   "p": "requiresRole",
+   "o": "role:recurrent-parent",
+   "condition": "repeated-backcross-program",
+   "note": "重复回交育种（背景恢复/基因导入）的必要角色；不套用于单次回交事件",
+   "scope": "conditional:repeated-backcross-program"
+  },
+  "method:hybridization-backcross#requiresRole#role:donor-parent": {
+   "s": "method:hybridization-backcross",
+   "p": "requiresRole",
+   "o": "role:donor-parent",
+   "condition": "introgression-program",
+   "note": "目标导入的回交育种方案须有供体；供体提供目标性状/遗传材料",
+   "scope": "conditional:introgression-program"
+  },
+  "method:hybridization-backcross#subMethodOf#method:hybridization": {
+   "s": "method:hybridization-backcross",
+   "p": "subMethodOf",
+   "o": "method:hybridization",
+   "scope": "generic"
+  },
+  "event:mating#producesGeneration#generation:F1": {
+   "s": "event:mating",
+   "p": "producesGeneration",
+   "o": "generation:F1",
+   "condition": "designated-parent-cross-event",
+   "note": "由指定亲本组合的交配事件产生 F1；无事件验证不得推理",
+   "scope": "conditional:designated-parent-cross-event"
+  },
+  "event:mating#producesGeneration#generation:F2": {
+   "s": "event:mating",
+   "p": "producesGeneration",
+   "o": "generation:F2",
+   "condition": "F1-self-or-intercross-event",
+   "note": "F1 自交或适当 F1 互交事件产生 F2；无性系果树选育可停在 F1 不进 F2",
+   "scope": "conditional:F1-self-or-intercross-event"
+  },
+  "event:mating#producesGeneration#generation:BC1": {
+   "s": "event:mating",
+   "p": "producesGeneration",
+   "o": "generation:BC1",
+   "condition": "F1-by-designated-recurrent-parent-event",
+   "note": "F1 与指定轮回亲本的回交事件产生 BC1；谱系须注明轮回亲本与方向",
+   "scope": "conditional:F1-by-designated-recurrent-parent-event"
+  },
+  "method:selection#combinesWith#technique:grafting-propagation": {
+   "s": "method:selection",
+   "p": "combinesWith",
+   "o": "technique:grafting-propagation",
+   "condition": "clonal-selection-and-propagation",
+   "note": "仅无性系果树选育/扩繁场景下结合（选中单株无性固定）；非全部选择育种的固有组成",
+   "scope": "contextual:clonal-selection-and-propagation"
+  }
+ },
+ "procedures": {
+  "proc:hybridization": {
+   "id": "proc:hybridization",
+   "method": "method:hybridization",
+   "goal": "通过有性杂交使不同亲本的基因重组，在分离世代按目标性状选择，育成兼具双亲优良性状的新品种。",
+   "preconditions": [
+    "亲本间有性亲和、花期可调",
+    "掌握去雄与人工授粉技术（去雄仅对两性花且自交可育类型必要）",
+    "有隔离条件与足够的分离群体种植面积",
+    "亲本花期相遇，或可用花期调节/花粉贮藏使花期相遇",
+    "了解双亲亲和性、育性与结实率；近亲或远缘杂交需准备克服不亲和的方案"
+   ],
+   "steps": [
+    {
+     "id": "h1",
+     "label": "育种目标与亲本选配",
+     "action": "明确目标性状，按「优缺点互补、配合力高、地理或生态远缘、农艺性状过关」四条选配亲本。",
+     "requires": [
+      "method:hybridization"
+     ],
+     "depends_on": [],
+     "check": "双亲优缺点互补；目标性状在至少一个亲本中可稳定表达 亲本选择需依据育种目标与性状遗传规律；数量性状上表现低劣的材料不宜单独作亲本。",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "h2",
+     "label": "花期调节与杂交实施",
+     "action": "用分期播种、短日照处理或剪穗冷藏调节花期；按花结构与自交亲和性决定是否去雄（自交不亲和或雄性不育材料无需去雄），套袋隔离，采集父本花粉人工授粉。 花期不遇时用花期调节或花粉贮藏；近亲/多倍体类型间杂交可先做正反交，必要时在不同雌蕊年龄授粉。",
+     "requires": [
+      "role:female-parent",
+      "role:male-parent"
+     ],
+     "depends_on": [
+      "h1"
+     ],
+     "produces": [
+      "generation:F1"
+     ],
+     "check": "花期相遇；杂交果坐果正常；隔离距离达标 去雄仅在必要时执行且彻底；花粉有生活力、隔离可靠；正反交与花期处理记录完整。",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "h3",
+     "label": "F1 种植与真实性鉴定",
+     "action": "种植 F1，用标记性状或分子标记剔除假杂种，评价组合的杂种优势与整体表现。F1 整齐度取决于亲本基因型（同质结合亲本的 F1 较一致，高度杂合亲本的 F1 即发生分离）。",
+     "depends_on": [
+      "h2"
+     ],
+     "check": "F1 群体真实性可验证；整齐度按亲本基因型解释，不以「整齐」为统一标准",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "h4f1",
+     "label": "F1/实生群体直接选择（无性系路线）",
+     "action": "无性繁殖果树在 F1/实生群体中直接按目标性状选择优良个体，不强制经过 F2。",
+     "applicability": {
+      "route": "r_clonal_f1"
+     },
+     "depends_on": [
+      "h3"
+     ],
+     "check": "选择强度与群体规模匹配；设对照品种；本步骤从 F1/实生分离群体中选择，不产生新群体",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "h5clone",
+     "label": "无性繁殖固定与品系繁殖",
+     "action": "入选优良杂交基因型通过嫁接等无性繁殖维持与扩繁——无性繁殖维持不等于使其遗传纯合。",
+     "applicability": {
+      "route": "r_clonal_f1"
+     },
+     "depends_on": [
+      "h4f1"
+     ],
+     "check": "无性系性状稳定表达；繁殖系数满足试验需求",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "h4f2",
+     "label": "F2 及以后分离世代选择（有性推进路线）",
+     "action": "计划继续有性世代时在 F2 及以后分离世代按目标性状选择；先按性状遗传力决定用单株选择还是混合/集团选择。",
+     "applicability": {
+      "route": "r_sexual_advance"
+     },
+     "depends_on": [
+      "h3"
+     ],
+     "produces": [
+      "population:segregating"
+     ],
+     "check": "选择强度与群体规模匹配；设对照品种",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "h5stab",
+     "label": "世代推进与性状稳定",
+     "action": "按系谱法（单株后代成系）、混合法（多代混合后选）或衍生系法推进，直至目标性状稳定。",
+     "applicability": {
+      "route": "r_sexual_advance"
+     },
+     "depends_on": [
+      "h4f2"
+     ],
+     "check": "系内整齐；目标性状稳定表达",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "h6reg",
+     "label": "品系比较、区域试验与申报审定",
+     "action": "品系比较试验 → 区域试验 → 生产试验，评价丰产性、适应性、抗性；走登记/审定路径时完成申报。",
+     "applicability": {
+      "route": "r_registered_release"
+     },
+     "depends_on_any": [
+      "h5stab",
+      "h5clone"
+     ],
+     "note": "登记路径的进入前提依路线而异：有性推进路线经 h5stab（稳定系），无性系路线经 h5clone（无性固定）。F2 稳定系不是无性系发布的必需前置（独立审核 2026-11-04 修复的依赖断裂）。",
+     "produces": [
+      "outcome:cultivar"
+     ],
+     "check": "多年多点表现稳定；审定按适用法规",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "h6rel",
+     "label": "品系比较与繁殖推广（非审定路径）",
+     "action": "品系比较试验后依适用法规直接繁殖推广（营养系品种可不经自交纯合）；法规要求审定的地区仍走 r_registered_release。",
+     "applicability": {
+      "route": "r_direct_release"
+     },
+     "depends_on": [
+      "h5clone"
+     ],
+     "produces": [
+      "outcome:cultivar"
+     ],
+     "check": "比较试验表现稳定；推广方式合法合规",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "id": "d1",
+     "at_step": "h4f2",
+     "when": "目标性状为质量性状或遗传力较高",
+     "then": "采用系谱法，F2 即开始单株选择",
+     "rationale": "遗传力高时早代单株选择的准确性高，可缩短年限"
+    },
+    {
+     "id": "d2",
+     "at_step": "h4f2",
+     "when": "目标性状为数量性状且遗传力低",
+     "then": "采用混合法或集团选择，高代再单株选择",
+     "rationale": "低遗传力性状早代单株选择误差大，混合可保留变异"
+    },
+    {
+     "id": "d3",
+     "at_step": "h1",
+     "when": "只需导入单个已知基因且受体品种已优良",
+     "then": "改用回交育种（method:hybridization-backcross）而非常规杂交",
+     "rationale": "常规杂交会打散受体背景，回交只转移目标基因"
+    },
+    {
+     "id": "d4",
+     "at_step": "h5stab",
+     "when": "需要缩短育种年限且具备组培条件，且物种与基因型经可行性验证",
+     "then": "在 F1 或 F2 花药培养产生 DH 系，直接纯合",
+     "rationale": "DH 系一代纯合，可省去多代自交/纯合步骤；不是果树通用步骤"
+    },
+    {
+     "id": "d5",
+     "at_step": "h2",
+     "when": "双亲花期不一致",
+     "then": "优先用花期调节（遮荫/延迟修剪/灌溉/温室）或花粉贮藏；仍不遇时用正反交调整父母本",
+     "rationale": "花期相遇是授粉受精的前提；花粉贮藏与花期调节是可操作的补救手段。"
+    },
+    {
+     "id": "d6",
+     "at_step": "h2",
+     "when": "近亲杂交或多倍体类型间受精率低",
+     "then": "在不同雌蕊年龄授粉、做正反交；仍不亲和则按远缘杂交处理（胚挽救等）",
+     "rationale": "授粉时期与父母本方向会影响花粉萌发/花粉管伸长；多倍体类型间常有正反交差异。"
+    }
+   ],
+   "routes": [
+    {
+     "id": "r_clonal_f1",
+     "when": {
+      "propagation": "clonal"
+     },
+     "note": "无性繁殖果树 F1/实生群体直选 + 无性固定路线（苹果/梨/桃等实例）；不强制经过 F2 或高代自交。"
+    },
+    {
+     "id": "r_sexual_advance",
+     "when": {
+      "generation_advance": "sexual"
+     },
+     "note": "计划继续有性世代的作物与目标（F2 及以后分离选择 + 稳定化）。"
+    },
+    {
+     "id": "r_registered_release",
+     "when": {
+      "release": "registered-cultivar"
+     },
+     "note": "需要登记/审定的发布路径；年限与点数按法规与方案。"
+    },
+    {
+     "id": "r_direct_release",
+     "when": {
+      "release": "direct-or-clonal-release"
+     },
+     "note": "非审定路径的繁殖推广；法规要求审定的地区不适用。"
+    }
+   ],
+   "source": "src:textbook-fruit-breeding-shen-v2a",
+   "state": "derived",
+   "status": "draft",
+   "owner_review": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "reviewer": "owner",
+    "decision": "HOLD_REVISE_EXECUTED",
+    "ref": "OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）",
+    "changes": "主干/条件分支拆分（routes+applicability，proc_engine 可执行）；h4 F2 与 h5 高代稳定拆出主干；h2 去雄条件化；h6 审定拆为非审定路径；route_selection 旧字段由 routes 取代",
+    "publish_whole_only_after": "负责人对可执行版本共同确认",
+    "requires_owner_resign": true,
+    "approved_at": null
+   },
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学 > （一）提高杂交受精可能性",
+     "quote": "通过调节花期即延迟开花或促进开花，可以实现杂交的可能性",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学 > （三）提高杂交工作效率",
+     "quote": "用稀释的花粉授粉可以节省花粉用量",
+     "grade": "A"
+    }
+   ],
+   "scope": {
+    "domain": "fruit-tree-breeding",
+    "crop": "any",
+    "route_type": "conditional-routes"
+   },
+   "requires_context": [
+    "crop",
+    "breeding_goal",
+    "reproductive_system",
+    "parental_genotypes",
+    "propagation_strategy",
+    "propagation",
+    "generation_advance",
+    "release"
+   ],
+   "route_type": "conditional-routes",
+   "crop_instance_examples": [
+    {
+     "crop": "crop:apple",
+     "route": "r_clonal_f1",
+     "note": "苹果杂交后常直接评价 F1 实生后代，选中后嫁接固定；该实例不能替代梨/柑橘/桃/葡萄等其他路线。"
+    }
+   ]
+  },
+  "proc:seedling-selection": {
+   "id": "proc:seedling-selection",
+   "method": "method:seedling-selection",
+   "goal": "从实生群体中选出优良单株，经鉴定与试验固定为新品系/品种。",
+   "preconditions": [
+    "有足够大的实生群体",
+    "能进行嫁接繁殖与多点鉴定（按所选路线）"
+   ],
+   "steps": [
+    {
+     "id": "s1",
+     "label": "建立实生群体",
+     "action": "采集自然授粉或杂交种子，播种建立数量足够的实生群体，记录亲本/来源。",
+     "depends_on": [],
+     "check": "群体规模与遗传多样性达标",
+     "failure": [],
+     "evidence": [
+      "src:course-fruit-breeding-2020"
+     ]
+    },
+    {
+     "id": "s2",
+     "label": "预选",
+     "action": "按目标性状在实生群体中初筛，符合选种要求的单株作预选单株并编号。",
+     "depends_on": [
+      "s1"
+     ],
+     "check": "预选标准统一、单株可追溯",
+     "failure": [],
+     "evidence": [
+      "src:course-fruit-breeding-2020"
+     ]
+    },
+    {
+     "id": "s3",
+     "label": "初选与评比",
+     "action": "对预选单株进行多年性状评比（课程枇杷实例为 2–3 年），淘汰劣株，得到初选单株。",
+     "note": "2–3 年为课程（枇杷）实例年限，属实例注记而非通用规则；其他树种按性状遗传力与试验方案确定评比年限。",
+     "depends_on": [
+      "s2"
+     ],
+     "check": "多年数据一致，排除环境饰变",
+     "failure": [],
+     "evidence": [
+      "src:course-fruit-breeding-2020"
+     ]
+    },
+    {
+     "id": "s4",
+     "label": "高接鉴定（可选）",
+     "action": "把初选单株高接到成年树，提早结果并鉴定优良特性。",
+     "applicability": {
+      "context": {
+       "early_evaluation": "top-grafting-feasible"
+      }
+     },
+     "note": "高接提早评价仅特定物种与条件下可用（负责人共同审核 2026-11-04）；非所有果树必经程序。",
+     "depends_on": [
+      "s3"
+     ],
+     "check": "高接成活、结果性状可评价",
+     "failure": [],
+     "evidence": [
+      "src:course-fruit-breeding-2020"
+     ]
+    },
+    {
+     "id": "s5",
+     "label": "选种圃多点鉴定（可选）",
+     "action": "嫁接繁殖初选单株进入选种圃，进行多点鉴定（课程枇杷实例为不少于 3 年），比较稳定性与适应性。",
+     "applicability": {
+      "context": {
+       "evaluation": "multi-site-trials"
+      }
+     },
+     "note": "≥3 年为课程实例年限而非通用规则；多点鉴定年限与点数按树种、生态区与试验方案确定。",
+     "depends_on": [
+      "s3"
+     ],
+     "check": "多点数据完整、无严重病虫害",
+     "failure": [],
+     "evidence": [
+      "src:course-fruit-breeding-2020"
+     ]
+    },
+    {
+     "id": "s6",
+     "label": "品比区试与命名/登记（可选）",
+     "action": "入选品系参加品种比较试验与区域试验，通过后鉴定/命名并推广；法规不要求审定的路径按 proc:hybridization 的 release 路线处理。",
+     "applicability": {
+      "context": {
+       "release": "registered-cultivar"
+      }
+     },
+     "note": "审定/登记不是品种生物学定义的必要条件；仅在走法规路径时必经。进入本步骤需已完成多点鉴定（s5）或初选评比（s3，未选多点鉴定时），由 depends_on_any 表达。",
+     "depends_on_any": [
+      "s5",
+      "s3"
+     ],
+     "check": "区试表现稳定、符合审定要求",
+     "failure": [],
+     "evidence": [
+      "src:course-fruit-breeding-2020"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "id": "d1",
+     "at_step": "s2",
+     "when": "实生群体太小",
+     "then": "扩大群体或增加杂交组合，不急于预选",
+     "rationale": "群体太小会漏掉优良重组个体"
+    },
+    {
+     "id": "d2",
+     "at_step": "s5",
+     "when": "多点鉴定差异大",
+     "then": "按生态区分别评价，不把单点最优当广适品种",
+     "rationale": "基因型×环境互作会改变排名"
+    }
+   ],
+   "routes": [
+    {
+     "id": "r_course_loquat",
+     "when": {
+      "course_instance": "loquat"
+     },
+     "optional": true,
+     "note": "课程枇杷实例的完整流程（含高接/多点/审定年限）；通用执行须按 applicability 条件拆分。"
+    },
+    {
+     "id": "r_minimal_selection",
+     "when": {
+      "release": "direct-or-clonal-release"
+     },
+     "optional": true,
+     "note": "不经审定的选择育种可止于初选+繁殖固定；由 DSH 按上下文选择路线。"
+    }
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "枇杷育种-育种途径-实生选种-实生选种的方法@00:00",
+     "quote": "经过2到3年的评比",
+     "grade": "C"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "枇杷育种-育种途径-实生选种-实生选种的方法@00:00",
+     "quote": "嫁接繁殖这些苗",
+     "grade": "C"
+    }
+   ],
+   "note": "第 32 轮：实生选种完整过程；步骤来自枇杷实生选种讲次，未引用 ASR 数值。v0.6.2 R3+S3：2–3 年评比与 ≥3 年多点鉴定已降为课程（枇杷）实例注记；s4/s5/s6 拆为条件分支（proc_engine 可执行），不作为所有果树通用必经程序。",
+   "state": "predicted",
+   "status": "draft",
+   "owner_review": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "reviewer": "owner",
+    "decision": "HOLD_REVISE_EXECUTED",
+    "ref": "OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）",
+    "changes": "s4 高接/s5 多点/s6 审定从强制步骤拆为 applicability 条件分支；年限保留为课程实例注记",
+    "publish_whole_only_after": "负责人对可执行版本共同确认",
+    "requires_owner_resign": true,
+    "approved_at": null
+   },
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked",
+    "by": "agent-v0.2",
+    "at": "2026-10-28"
+   }
+  },
+  "proc:hybridization-backcross": {
+   "id": "proc:hybridization-backcross",
+   "method": "method:hybridization-backcross",
+   "goal": "把供体亲本的单个目标基因（或少数基因）转入轮回亲本背景，得到一个农艺性状几乎等同轮回亲本、但多了目标性状的近等基因系。",
+   "inputs": [
+    {
+     "id": "in.recurrent",
+     "label": "轮回亲本",
+     "type": "breed:Parent",
+     "role": "role:recurrent-parent",
+     "required": true
+    },
+    {
+     "id": "in.donor",
+     "label": "供体亲本",
+     "type": "breed:Parent",
+     "role": "role:donor-parent",
+     "required": true
+    }
+   ],
+   "outputs": [
+    {
+     "id": "out.nil",
+     "label": "近等基因系",
+     "type": "breed:Outcome"
+    },
+    {
+     "id": "out.cultivar",
+     "label": "新品种",
+     "type": "breed:Outcome",
+     "note": "转入的是已审定品种、且目标性状受法规认可时"
+    }
+   ],
+   "preconditions": [
+    "目标性状由少数（通常 1–3 个）基因控制，遗传基础清楚",
+    "轮回亲本农艺性状优良，只缺目标性状",
+    "每代都能可靠鉴定目标性状（表型或分子标记）",
+    "材料有性亲和、花期可调控或可错期播种",
+    "亲本亲和与目标遗传方式已核查（回交是合适选项但不是自动最优，见 rule:single-gene-introgression）"
+   ],
+   "steps": [
+    {
+     "id": "s1",
+     "label": "亲本评价与选择",
+     "action": "确定轮回亲本与供体亲本，核对目标性状在供体中的表达稳定性与遗传方式。",
+     "requires": [
+      "method:hybridization-backcross",
+      "constraint:reproductive-system"
+     ],
+     "produces": [
+      "in.recurrent",
+      "in.donor"
+     ],
+     "depends_on": [],
+     "check": "供体目标性状可稳定鉴定；轮回亲本背景农艺性状达标",
+     "failure": [
+      "failure:linkage-drag"
+     ],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "s2",
+     "label": "杂交获得 F1",
+     "action": "母本处理与授粉（去雄仅对两性花且自交可育类型必要），套袋隔离，采集父本花粉授粉，收获 F1 种子。",
+     "requires": [
+      "role:female-parent",
+      "role:male-parent"
+     ],
+     "produces": [
+      "generation:F1"
+     ],
+     "depends_on": [
+      "s1"
+     ],
+     "check": "杂交果/种子坐果正常，F1 真实性可验证",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "s3",
+     "label": "F1 与轮回亲本回交得 BC1",
+     "action": "以 F1 为母本（或父本，视不育性），与轮回亲本回交，收获 BC1 种子。",
+     "produces": [
+      "generation:BC1"
+     ],
+     "depends_on": [
+      "s2"
+     ],
+     "check": "BC1 群体规模足够（分离比可检出）",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "s4",
+     "label": "目标基因前景选择",
+     "action": "在 BC1 中鉴定携带目标基因的个体，仅保留这些个体进入下一轮回交。可表型鉴定时以表型选择替代分子标记。",
+     "optional": [
+      "technique:mas"
+     ],
+     "note": "标记辅助鉴定为可选加速手段，非必要步骤；s4 的 check 在仅表型鉴定时按表型执行。",
+     "produces": [
+      "population:segregating"
+     ],
+     "depends_on": [
+      "s3"
+     ],
+     "check": "目标基因携带者可可靠鉴定（表型或标记）；鉴定的假阳性率可接受",
+     "failure": [
+      "failure:linkage-drag"
+     ],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "s5",
+     "label": "重复回交至 BCn",
+     "action": "携带目标基因的个体继续与轮回亲本回交至 BCn（重复回交 produces BC(n+1)）；n 依目标性状与背景回复要求而定，没有适用于所有目标的固定代数。",
+     "depends_on": [
+      "s4"
+     ],
+     "produces": [
+      "generation:BCn"
+     ],
+     "check": "每代都做目标基因选择，不可漏代",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ],
+     "note": "显性性状可每代回交；隐性性状需自交或测交后才能选出携带者，周期更长。无标记平台时背景回复靠世代累积，代数增加（见 d3）。"
+    },
+    {
+     "id": "s6",
+     "label": "背景选择加速回复（可选）",
+     "action": "用全基因组标记做背景选择，挑选轮回亲本基因组回复率最高的个体。",
+     "applicability": {
+      "context": {
+       "background_selection": "marker-assisted"
+      }
+     },
+     "optional": [
+      "technique:mas"
+     ],
+     "note": "可选加速手段；无分子标记平台时不执行本步骤（以表型为主、增加回交代数，见 d3）。本步骤不作为 s7 的前置依赖。",
+     "depends_on": [
+      "s5"
+     ],
+     "check": "背景回复率达标（>90% 为常见方案目标阈值，具体数值依方案约定，非通用硬性标准）",
+     "failure": [
+      "failure:linkage-drag"
+     ],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "s7a",
+     "label": "自交纯合与品系比较（有性繁殖作物）",
+     "action": "BCn 自交 1–2 代使目标基因纯合，进入品系比较试验与区域试验。",
+     "applicability": {
+      "context": {
+       "crop_reproduction": "sexual"
+      }
+     },
+     "depends_on": [
+      "s5"
+     ],
+     "produces": [
+      "out.nil",
+      "out.cultivar"
+     ],
+     "check": "目标性状稳定遗传；背景农艺性状与轮回亲本无显著差异",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    },
+    {
+     "id": "s7b",
+     "label": "无性繁殖固定与品系比较（无性繁殖果树）",
+     "action": "BCn 入选个体经嫁接等无性繁殖固定，确认目标性状稳定后进入品系比较试验。",
+     "applicability": {
+      "context": {
+       "crop_reproduction": "clonal"
+      }
+     },
+     "depends_on": [
+      "s5"
+     ],
+     "produces": [
+      "out.nil",
+      "out.cultivar"
+     ],
+     "check": "目标性状稳定表达",
+     "note": "无性系果树经回交恢复轮回亲本背景比纯系品种更困难：不无条件保证与轮回亲本近等（Iowa State PBEA MABC 教材明确此限制）；背景回复预期须按方案显式评估，必要时配合标记背景选择（s6）。",
+     "failure": [],
+     "evidence": [
+      "src:textbook-fruit-breeding-shen-v2a"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "id": "d1",
+     "at_step": "s5",
+     "when": "目标性状为隐性",
+     "then": "每代回交后需自交或测交才能识别携带者，按「回交—自交—选择」循环",
+     "rationale": "隐性基因在杂合状态下不表达，无法直接表型筛选"
+    },
+    {
+     "id": "d2",
+     "at_step": "s5",
+     "when": "目标基因附近存在不利连锁位点",
+     "then": "增加回交世代并配合标记辅助背景选择，或改用更大群体寻找重组个体",
+     "rationale": "连锁累赘只能靠重组打断，群体越大越可能找到"
+    },
+    {
+     "id": "d3",
+     "at_step": "s5",
+     "when": "无分子标记平台",
+     "then": "以表型选择为主，回交代数需增加（常见 5–6 代，具体依背景回复要求而定）",
+     "rationale": "缺少标记时背景回复只能靠世代累积；固定代数为常见范围而非硬性标准"
+    }
+   ],
+   "routes": [
+    {
+     "id": "r_marker_background",
+     "when": {
+      "background_selection": "marker-assisted"
+     },
+     "optional": true,
+     "note": "有分子标记平台时的加速路线（s6）。"
+    },
+    {
+     "id": "r_selfed_finish",
+     "when": {
+      "crop_reproduction": "sexual"
+     },
+     "note": "有性繁殖作物的收尾路线（s7a 自交纯合）。"
+    },
+    {
+     "id": "r_clonal_finish",
+     "when": {
+      "crop_reproduction": "clonal"
+     },
+     "note": "无性繁殖果树的收尾路线（s7b 无性固定）；两路线互斥，由 crop_reproduction 上下文键决定。"
+    }
+   ],
+   "source": "src:textbook-fruit-breeding-shen-v2a",
+   "state": "derived",
+   "status": "draft",
+   "previous_owner_review": {
+    "batch": "v062-owner-decisions-2026-11-02",
+    "reviewer": "owner",
+    "decision": "s5_produces_fixed",
+    "ref": "v062-od-1 (owner 2026-11-02)",
+    "approved_at": "2026-11-02",
+    "note": "本轮（2026-11-03 起）修订后旧签批不再沿用，等待负责人重新签批。"
+   },
+   "owner_review": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "reviewer": "owner",
+    "decision": "HOLD_REVISE_EXECUTED",
+    "ref": "OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）",
+    "changes": "s2 去雄条件化；s4 标记 check 降为表型可替代；s6 降为可选且不再是 s7 前置（depends_on s5）；s7 拆 s7a/s7b 按 crop_reproduction 互斥执行；d3 固定 5–6 代降为常见范围；步骤证据占位来源替换为果树育种学",
+    "publish_whole_only_after": "负责人对可执行版本共同确认",
+    "requires_owner_resign": true,
+    "approved_at": null
+   }
+  }
+ },
+ "rules": {
+  "rule:single-gene-introgression": {
+   "id": "rule:single-gene-introgression",
+   "when": {
+    "trait_genetics": "single-or-few-genes",
+    "recurrent_parent_elite": true,
+    "target_trait_identifiable_each_generation": true,
+    "parental_affinity_checked": true
+   },
+   "scope": {
+    "tasks": [
+     "task:cultivar-development",
+     "task:germplasm-enhancement",
+     "task:rootstock-development"
+    ]
+   },
+   "then": {
+    "prefer": [
+     "method:hybridization-backcross"
+    ],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "单个/少数目标基因、受体品种优良、每代可鉴定且亲本亲和已核查时，回交是把基因「搬过去」而不破坏背景的合适选项——但不是自动最优，须先确认目标遗传机制、亲本亲和与可鉴定性前提。",
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "verification": {
+    "pointer": "unchecked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft",
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L2259",
+     "quote": "由两亲本产生的杂种，再与亲本之一进行杂交的称为回交。其目的是为了加强回交亲本优良性状的传递，从而获得育种上期望的类型",
+     "grade": "A"
+    },
+    {
+     "src": "src:breeding-plantation-part2",
+     "locator": "Breeding_Plantation_Tree_Crops_Temperate_Species90-290.md#L5425",
+     "quote": "a single dominant gene from J. hindsii confers hypersensitivity",
+     "grade": "A",
+     "note": "核桃单基因导入实例（回交育种标准做法）"
+    }
+   ],
+   "note": "v0.6.2 R4：MAS 降为可选加速手段（表型可鉴定时不必需）；适用前提追加『每代可鉴定目标性状』；evidence 占位来源已替换为教材与专著实证引文。",
+   "owner_review": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "reviewer": "owner",
+    "decision": "HOLD_REVISE_EXECUTED",
+    "ref": "OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）",
+    "changes": "when 增加 parental_affinity_checked 前提；MAS 移入 variant（marker_platform 条件执行）；rationale 改『合适选项而非自动最优』",
+    "publish_whole_only_after": "负责人对可执行版本共同确认",
+    "requires_owner_resign": true,
+    "approved_at": null
+   },
+   "decision_variants": [
+    {
+     "id": "v_marker_accel",
+     "when": {
+      "marker_platform": "available"
+     },
+     "then": {
+      "optional_combine_with": [
+       "technique:mas"
+      ]
+     },
+     "rationale": "有标记平台时 MAS 可作前景/背景选择的加速手段；无平台时以表型选择为主、增加回交代数。"
+    },
+    {
+     "id": "v_phenotypic_only",
+     "when": {
+      "marker_platform": "absent"
+     },
+     "then": {},
+     "rationale": "无标记平台时回交仍成立，仅不加 MAS 推荐。"
+    }
+   ]
+  },
+  "rule:clonal-crop-hybridization-first": {
+   "id": "rule:clonal-crop-hybridization-first",
+   "when": {
+    "propagation": "clonal",
+    "goal": "cultivar"
+   },
+   "scope": {
+    "propagation": [
+     "clonal"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "无性繁殖作物（苹果、梨、桃、柑橘等）的育种途径选择取决于变异来源：需要新变异→杂交；已有可利用变异→选择。嫁接用于选中基因型的固定与扩繁；MAS 仅为有标记平台时的可选加速手段。",
+   "evidence": [
+    "src:course-fruit-breeding-2020"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "绪论-果树育种途径",
+     "quote": "果树育种途径包括选择、杂交、诱变、嫁接等",
+     "grade": "C"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "枇杷育种-育种途径-实生选种-实生选种的方法@00:00",
+     "quote": "嫁接繁殖这些苗主要在进入选种圃，选种圃进行多点鉴定",
+     "grade": "C"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1399",
+     "quote": "与杂交育种相比，实生选种是利用现存变异，省去了人工创造变异的过程",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1893",
+     "quote": "优良的基因组合毋需分离纯化，杂种优势也可以通过无性繁殖稳定地保持",
+     "grade": "A",
+     "note": "无性繁殖果树杂交育种的特殊性：先杂后纯"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft",
+   "decision_variants": [
+    {
+     "id": "v_new_variation",
+     "when": {
+      "variation_source": "new-variation-needed"
+     },
+     "then": {
+      "prefer": [
+       "method:hybridization"
+      ],
+      "combine_with": [
+       "technique:grafting-propagation"
+      ]
+     },
+     "rationale": "需要创造新遗传变异时优先杂交（选配亲本→杂种→分离选择）；嫁接为选中基因型的固定与扩繁手段（无性语境）。"
+    },
+    {
+     "id": "v_existing_variation",
+     "when": {
+      "variation_source": "existing"
+     },
+     "then": {
+      "prefer": [
+       "method:selection"
+      ],
+      "combine_with": [
+       "technique:grafting-propagation"
+      ]
+     },
+     "rationale": "群体已有可利用变异（实生/芽变）时优先选择育种，省去人工创造变异（教材 L1399）；嫁接为选中单株的无性固定手段。"
+    },
+    {
+     "id": "v_marker_accel",
+     "when": {
+      "marker_platform": "available"
+     },
+     "then": {
+      "optional_combine_with": [
+       "technique:mas"
+      ]
+     },
+     "rationale": "有标记平台时 MAS 可选；不因作物无性繁殖就无条件推荐 MAS。"
+    }
+   ],
+   "note": "v0.6.2 R4：原『无性繁殖作物一律先杂交』按裁决拆为按 goal/变异来源选择的两条分支；combine_with 中 technique:mas 保持可选加速。",
+   "owner_review": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "reviewer": "owner",
+    "decision": "HOLD_REVISE_EXECUTED",
+    "ref": "OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）",
+    "changes": "顶层 then 清空 prefer（由 variants 决定）；MAS 移入 variant；嫁接保留为无性语境繁殖手段",
+    "publish_whole_only_after": "负责人对可执行版本共同确认",
+    "requires_owner_resign": true,
+    "approved_at": null
+   }
+  },
+  "rule:apple-cultivar-pipeline": {
+   "id": "rule:apple-cultivar-pipeline",
+   "when": {
+    "crop": "apple",
+    "goal": "cultivar"
+   },
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "苹果自交不亲和、高度杂合，品种可由杂交 F1 实生后代直选并经嫁接繁殖与进一步试验；路线按变异来源拆分，MAS/GS 仅在平台可用时可选，嫁接为繁殖技术而非育种方法。本规则为 crop:apple 实例，不得推广为所有果树通用流程。",
+   "note": "v0.6.2 R4：苹果实例规则——不得推广为所有果树通用流程；combine_with 中 method:grafting 修正为 technique:grafting-propagation；拆 route alternatives（杂交主线 / 芽变小改）；证据占位来源替换为苹果机构育种项目登记来源。",
+   "evidence": [
+    "src:textbook-plant-breeding"
+   ],
+   "verification": {
+    "pointer": "unchecked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "route_alternatives": [
+    {
+     "id": "r_hybridization_first",
+     "when": {
+      "variation_source": "new-variation-needed"
+     },
+     "then": {
+      "prefer": [
+       "method:hybridization"
+      ],
+      "combine_with": [
+       "technique:grafting-propagation"
+      ]
+     },
+     "note": "需要重组双亲性状、创造新变异时的苹果杂交主线（F1 实生直选 + 嫁接固定，不强制 F2）；嫁接为固定/扩繁手段而非育种方法。",
+     "revision_note": "v070-S2-a-2（2026-11-20，候选层结构修订，待负责人签批）：原 prefer 含 method:selection，逻辑矛盾——该分支 when=需要新变异(variation_source:new-variation-needed)，却把『利用已有变异』的 selection 也列为优先；已收敛为只 prefer method:hybridization。requires_owner_resign=true。"
+    },
+    {
+     "id": "r_bud_sport",
+     "when": {
+      "variation_source": "minor-trait-improvement",
+      "bud_sport_observed": true
+     },
+     "then": {
+      "prefer": [
+       "method:bud-sport-selection"
+      ],
+      "combine_with": [
+       "technique:grafting-propagation"
+      ]
+     },
+     "note": "仅在已观察到可鉴定的芽变材料（变异枝/芽，bud_sport_observed=true）且 只需改良熟期/色泽等个别性状时触发；仅凭\"想改某个性状\"不得推荐芽变 （负责人 M1 Q7 裁决 2026-11-05）；不替代杂交主线；嫁接为芽变系固定手段。"
+    },
+    {
+     "id": "v_marker_accel",
+     "when": {
+      "marker_platform": "available"
+     },
+     "then": {
+      "optional_combine_with": [
+       "technique:mas",
+       "technique:genomic-selection"
+      ]
+     },
+     "note": "有标记/基因型平台时 MAS/GS 为可选效率手段。"
+    }
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:umn-apple-breeding",
+     "locator": "University of Minnesota Apple Breeding Program（登记来源）",
+     "quote": "机构育种项目页：苹果品种由杂交实生选育而来（bibliographic_verified）",
+     "grade": "B",
+     "note": "苹果实例来源； support_limit 见 sources.jsonl"
+    },
+    {
+     "src": "src:wsu-apple-breeding",
+     "locator": "WSU Apple Breeding Program（登记来源）",
+     "quote": "机构育种项目页：苹果品种由杂交实生选育而来（bibliographic_verified）",
+     "grade": "B"
+    }
+   ],
+   "owner_review": {
+    "batch": "v070-owner-coreview-2026-11-04",
+    "reviewer": "owner",
+    "decision": "HOLD_REVISE_EXECUTED",
+    "ref": "OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）",
+    "changes": "route_alternatives 的 applicable_when 改为机器可求值 when；MAS/GS 移入 variant；顶层 prefer 清空",
+    "publish_whole_only_after": "负责人对可执行版本共同确认",
+    "requires_owner_resign": true,
+    "approved_at": null
+   }
+  },
+  "rule:quantitative-trait": {
+   "id": "rule:quantitative-trait",
+   "when": {
+    "trait_genetics": "quantitative",
+    "population_available": true
+   },
+   "scope": {
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [
+     "method:hybridization"
+    ],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "decision_variants": [
+    {
+     "id": "v_gs",
+     "when": {
+      "marker_platform": "available"
+     },
+     "then": {
+      "optional_combine_with": [
+       "technique:genomic-selection"
+      ]
+     },
+     "rationale": "有基因型/标记平台时 GS 可作可选加速手段；population_available≠GS-ready（GS 需训练群体+全基因组标记），无平台时不默认推 GS，以系谱法/混合法并增加群体规模为主。"
+    }
+   ],
+   "rationale": "数量性状受多基因控制、表型受环境影响大，单株表型选择效率低，需借助系谱法/混合法提高选择准确性；基因组选择仅在具备基因型/标记平台时作为可选效率手段，非默认伴随。",
+   "revision_note": "v070-S2-a-1（2026-11-20，候选层结构修订，待负责人签批）：原 combine_with 恒含 technique:genomic-selection，会被读作『数量性状→默认推 GS』。population_available≠GS-ready。按 MAS 同款处理，将 GS 移入 gated variant（marker_platform=available）；requires_owner_resign=true。",
+   "evidence": [
+    "src:course-fruit-breeding-2020"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "桃育种-主要性状的遗传-果实品质的遗传@06:33",
+     "quote": "至于可溶性固形物的高低，这些都是属于数量性状基因所控制的",
+     "grade": "C"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "柑橘育种-育种方法-杂交育种-杂交育种概述@06:29",
+     "quote": "F1代出现较大的性状分离，甚至会出现超亲遗传",
+     "grade": "C"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "accepted"
+  },
+  "rule:S2A-trait-genetics-determination": {
+   "id": "rule:S2A-trait-genetics-determination",
+   "when": {
+    "crop": "apple",
+    "task": "cultivar-development"
+   },
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "先判目标性状遗传模式，再谈群体规模与选配；不得对未判定的性状套用单基因分离比。\n判据（沈德绪《果树育种学》）：①现有品种与实生群体的变异模式——非连续变异为主基因质量性状、\n连续变异为多基因数量性状；②极端类型自交/互交后代的分离情况（不分离的隐性同质结合→质量遗传）；\n③芽变效应观察（原被视为数量性状者若现主基因效应，则含主基因，如苹果含酸量发现主基因 Ma）；\n④遗传传递力指数估测（景士西法），作亲本选择选配依据——注意传递力指数 ≠ 遗传力 h²，二者教材分开用。\n单基因实例：苹果矮生中有一类由显性单基因 Dw 控制（实生后代约 1:1 分离），但矮性**总体**仍属多基因数量性状，Dw 仅为其中一类例外。\n单基因/少数主基因可据孟德尔比预测后代；数量性状呈连续变异、可偏离孟德尔比，不能用单基因比例预期后代。\n",
+   "evidence": [
+    "src:textbook-fruit-breeding-shen-v2a"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1931",
+     "quote": "可区别为主基因控制的质量性状和多基因控制的数量性状遗传",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1933",
+     "quote": "连续变异的为多基因控制的数量遗传",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1955",
+     "quote": "景士西建议用估测性状传递力指数作为育种亲本选择选配的依据",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L1943",
+     "quote": "由显性单基因Dw控制的矮生性状",
+     "grade": "A",
+     "note": "单基因实例；矮性总体仍为多基因数量性状（见下条 v2b L575 引证），Dw 为其中一类，不得写成\"矮化＝单基因\"。"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L575",
+     "quote": "树性的矮化和乔化在遗传上是一个非常复杂的数量性状",
+     "grade": "A",
+     "note": "矮性总体为多基因数量性状；Dw 主基因（v2a L1943）仅其中一类例外。"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L545",
+     "quote": "苹果含酸量的遗传受主效基因Mama和微效多基因的控制",
+     "grade": "A",
+     "note": "判据③芽变/含酸量的引证：含酸量=主效基因 Ma + 微效多基因（非单纯数量遗传）。"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "note": "回应「数量性状 vs 单基因判定判据」P0 缺口（分子复核 2026-11-20）。判据为方法性陈述， 不代替具体性状的基因型鉴定；Ma/Dw 等经典位点不得跨层 sameAs 现代基因。"
+  },
+  "rule:S2A-population-size": {
+   "id": "rule:S2A-population-size",
+   "when": {
+    "crop": "apple",
+    "goal": "cultivar"
+   },
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [
+     "method:hybridization"
+    ],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "群体规模随目标性状数急剧放大，须据性状遗传模式与目标组合估计，不得编造固定规模。\n教材经验值（特定组合的历史经验，不等于通用规模）：矮化砧木育成优良品种选择率约千分之一\n（东茂林：35000株育成 MM104/106/109/111 等16品种）；多个抗性/矮化性状同时达标时，\n百万株不足一株；苹果抗寒重复杂交 9790 株选育 2 个品种，优选率 0.2%。\n遗传模式未知时不得给出确定群体规模。\n",
+   "evidence": [
+    "src:textbook-fruit-breeding-shen-v2b"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L669",
+     "quote": "育成一个优良的砧木品种，选择率约为千分之一左右",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L669",
+     "quote": "如果以上七个性状完全达到上述要求，则每100万株植株只能出现一株",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L623",
+     "quote": "奎屯果树研究所从重复杂交的9790株中选育出新帅和新冠两个抗寒、大果、优质的优异品种，优选率为0.2%",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "note": "群体规模经验规则；砧木/抗寒为特定语境，不得外推为通用苹果杂交规模。"
+  },
+  "rule:S2A-backcross-cycles": {
+   "id": "rule:S2A-backcross-cycles",
+   "when": {
+    "crop": "apple",
+    "trait_genetics": "single-or-few-genes"
+   },
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ],
+    "tasks": [
+     "task:cultivar-development",
+     "task:germplasm-enhancement"
+    ]
+   },
+   "then": {
+    "prefer": [
+     "method:hybridization-backcross"
+    ],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "回交代数取决于目标性状的遗传模式。少数主基因控制的不良性状，即使来自野生亲本，\n经两代杂种互交或回交即可消除、分离出目标类型；数量性状的不良影响则需若干代的持续努力，\n大果/风味型即使回交 4—5 代以上也难达标。一次杂交达不到目标时，采用回交或多品种复式杂交；\n温带果树经典做法是回交到商业潜力最大的亲本。本库来源未给「轮回亲本回收率 1-(1/2)^n」公式——\n遗传模式未知时不得给出确定回交代数。\n",
+   "evidence": [
+    "src:textbook-fruit-breeding-shen-v2a",
+    "src:breeding-plantation-part1"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L2179",
+     "quote": "由少数主基因控制的不良性状，即使来自野生亲本，通过两代杂种互交或回交，也可以消除不良性状",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L2179",
+     "quote": "但要从杂种中分离出大果、风味可口的类型，即使经过4—5代以上的回交，也难达到要求",
+     "grade": "A"
+    },
+    {
+     "src": "src:breeding-plantation-part1",
+     "locator": "Breeding_Plantation_Tree_Crops_Temperate_Species1-89.md#L269",
+     "quote": "typically by backcrossing to the parent with the most promising commercial potential",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "note": "回应案例A缺口②「回交代数选取」。教材未给数量回收率公式，属未收录缺口，不得编造。"
+  },
+  "rule:S2A-selection-timing": {
+   "id": "rule:S2A-selection-timing",
+   "when": {
+    "crop": "apple",
+    "goal": "cultivar"
+   },
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "杂种选择分结果前与结果后两大时期。结果前只依据相关性状间接选择（如生长健壮、节间短、叶片大而厚），\n以减少杂种数、节省土地劳力；苗期可用叶片与果实苹果酸含量的相关性淘汰味淡/酸度过大的劣质类型。\n结果后第 1—2 年只淘汰明显次劣个体，与目标差距不大的继续观察 1—2 年（初果期性状不稳定）；\n丰产性按累计产量阈值选择（东茂林：发芽后 5 年或嫁接后 3 年累计产量达 5kg）。\n结构体系不得合并：显性主基因 Dw 型矮化可在子叶期（苗期）辨别，与短枝型「2 年生依侧枝数/中心枝长粗比」\n是两套不同检查点。UPOV 苹果 DUS 观察时机（至少一个结果年、食用成熟时、10% 花开放为始花期）\n为品种审定语境，非育种选择时机，仅供参考。\n",
+   "evidence": [
+    "src:textbook-fruit-breeding-shen-v2a",
+    "src:textbook-fruit-breeding-shen-v2b",
+    "src:upov-tg14-10-apple-2023"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2a",
+     "locator": "果树育种学1-150.md#L2444",
+     "quote": "杂种的选择可概括分为结果前和结果后的两大时期",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L609",
+     "quote": "可据此在苗期淘汰淡泊无味和酸度过大的劣质类型",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L611",
+     "quote": "在第一、二年只应淘汰那些明显的次劣个体，而把那些和育种目标要求差距不很大的杂种继续观察1—2年",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L613",
+     "quote": "以种子发芽后五年内或嫁接后三年内累计产量达 5kg 作为选择标准",
+     "grade": "A"
+    },
+    {
+     "src": "src:upov-tg14-10-apple-2023",
+     "locator": "tg014.md#L303",
+     "quote": "Observations should be made after at least one satisfactory crop of fruit.",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L603",
+     "quote": "杂种2年生时就可以根据侧枝数和中心枝的长粗比进行“短枝型”的选择",
+     "grade": "A",
+     "note": "短枝型 2 年生检查点（与 Dw 子叶期检查点为两套体系，不得合并）。"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "note": "回应案例A缺口③「选择时机与检查点」。UPOV 为 DUS 语境，勿与育种选择时机混淆。"
+  },
+  "rule:S2A-sugar-acid-inheritance": {
+   "id": "rule:S2A-sugar-acid-inheritance",
+   "when": {
+    "crop": "apple",
+    "task": "cultivar-development"
+   },
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ],
+    "tasks": [
+     "task:cultivar-development",
+     "task:germplasm-enhancement"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "糖与酸是**独立遗传的不同性状**，须分别按其遗传模式处理，不得合并或由其一推断其二。\n苹果含糖量为微效多基因控制的数量性状（杂种连续变异、正态分布、均值≈亲中值）；\n含酸量为主效基因 Ma + 微效多基因混合控制（另见 rule:S2A-trait-genetics-determination 芽变判据）。\n两者分离模式不同，是案例B糖酸比与亲本选配的底层依据。Ma 属教材经典位点层，不得 sameAs 任何现代基因；\n不得由「含酸量含主效基因」直接跳到「可凭标记单基因选择」（分子层最低门槛为 evidence:marker-validation）。\n",
+   "evidence": [
+    "src:textbook-fruit-breeding-shen-v2b"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L545",
+     "quote": "T. Visser（1963）等明确指出果实中糖和酸的含量是独立遗传的不同性状。",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L547",
+     "quote": "含糖量为微效多基因控制的数量性状，杂种通常表现为连续变异常态分布，平均值接近于亲中值。",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L545",
+     "quote": "苹果含酸量的遗传受主效基因Mama和微效多基因的控制",
+     "grade": "A",
+     "note": "酸=主效基因 Ma + 微效多基因；与糖（微效多基因）为不同遗传模式。"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "note": "case A→B 接口（分子复核 2026-11-20 建议补）：糖=数量性状 / 酸=主基因Ma+多基因，两种模式并列，防糖酸不分。"
+  },
+  "rule:S3P-hybridization": {
+   "id": "rule:S3P-hybridization",
+   "when": {
+    "crop": "peach",
+    "task": "cultivar-development"
+   },
+   "scope": {
+    "crops": [
+     "crop:peach"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [
+     "method:hybridization"
+    ],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "桃杂交要点：盛花期人工授粉结实率最高（正常受精授粉后 24—48h 内完成）；花粉低温干燥黑暗贮藏；\n以早/极早熟桃为母本时须胚挽救；油桃等目标性状可用回交提高后代分离比例。\n",
+   "evidence": [
+    "src:textbook-fruit-breeding-shen-v2b",
+    "src:course-fruit-breeding-2020"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L1000",
+     "quote": "有些早熟种的种胚虽已充分长大，但干物质含量很少，不通过种胚培养，它们不发芽或者发芽率很低。",
+     "grade": "A"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "corpus/lectures/080-桃育种-育种方法-杂交育种.txt#L18",
+     "quote": "所以以早熟或者极早熟的桃为母本的杂交组合，在硬核期前必须进行胚挽救才能获得杂种苗",
+     "grade": "C"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L992",
+     "quote": "盛开的花朵进行人工授粉受精，结实率最高",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L994",
+     "quote": "花粉贮藏在0—2℃，25%的相对湿度下能保持生活力1—2年",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L1062",
+     "quote": "然后从 $F_{1}$ 代杂种中选择大果形的优株，进行同组合姊妹系的杂交，或不同组合后代杂交， $F_{2}$ 代群体中均可分离25%的油桃株系。若用 $F_{1}$ 的大果形优株与油桃品种回交， $F_{2}$ 代则可分离50%的油桃。",
+     "grade": "A",
+     "note": "支撑 rationale\"油桃…回交提高后代分离比例\"（回交 F2 分离 50% vs 姊妹系杂交 25%）。"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "note": "端到端流程（杂交）桃实例；procedure 复用 proc:hybridization（scope crop:any）。"
+  },
+  "rule:S3P-early-mother-embryo-rescue": {
+   "id": "rule:S3P-early-mother-embryo-rescue",
+   "when": {
+    "crop": "peach",
+    "female_parent_earliness": "early-or-very-early"
+   },
+   "scope": {
+    "crops": [
+     "crop:peach"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": [
+     "technique:embryo-rescue"
+    ]
+   },
+   "rationale": "以极早熟桃为母本时，种胚干物质含量少、自然不发芽或发芽率很低，须在硬核期前进行胚挽救才能获得杂种苗\n（教材 v2b L1000 + 课程080 互证）。这是桃杂交（尤其早熟育种）的关键条件步骤，不是可选加速。\n（注：本规则不带 require/prefer 候选输出，避免在未给 female_parent_earliness 时被 legacy 打分路径当作\n通用前置推出；仅在给出早熟条件时由引擎 fired 携带本说明。）\n",
+   "evidence": [
+    "src:textbook-fruit-breeding-shen-v2b",
+    "src:course-fruit-breeding-2020"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L1000",
+     "quote": "有些早熟种的种胚虽已充分长大，但干物质含量很少，不通过种胚培养，它们不发芽或者发芽率很低。",
+     "grade": "A"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "corpus/lectures/080-桃育种-育种方法-杂交育种.txt#L18",
+     "quote": "所以以早熟或者极早熟的桃为母本的杂交组合，在硬核期前必须进行胚挽救才能获得杂种苗",
+     "grade": "C"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "note": "条件规则（早熟母本→胚挽救）；与 rule:S3P-hybridization 配套。"
+  },
+  "rule:S3P-seedling-selection": {
+   "id": "rule:S3P-seedling-selection",
+   "when": {
+    "crop": "peach",
+    "variation_source": "existing"
+   },
+   "scope": {
+    "crops": [
+     "crop:peach"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [
+     "method:selection"
+    ],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "桃实生选种：幼年期可按相关性状预选（叶色→未来果肉色泽/早熟型，萌芽早晚→花期，分枝角度/节间→树形，\n蜜腺有无→抗病）；早熟种种子经低温保湿处理可加速生长、结果提前 1—2 年；\n进入结果期后须全面观察记载（物候/花果性状/生长势/产量/抗性），与当地同期主栽品种比较后取舍。\n",
+   "evidence": [
+    "src:textbook-fruit-breeding-shen-v2b"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L1020",
+     "quote": "桃实生苗在幼年期可进行某些性状的预先选择",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L1018",
+     "quote": "采用这种方法培育的实生苗比常规方法播种的苗生长速度快，结果提前1—2年",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L1022",
+     "quote": "进入结果期以后，应对杂种进行全面的观察记载",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "note": "实生选种（利用现存变异）；procedure 复用 proc:seedling-selection。"
+  },
+  "rule:S3P-bud-sport": {
+   "id": "rule:S3P-bud-sport",
+   "when": {
+    "crop": "peach",
+    "variation_source": "minor-trait-improvement",
+    "bud_sport_observed": true
+   },
+   "scope": {
+    "crops": [
+     "crop:peach"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [
+     "method:bud-sport-selection"
+    ],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "桃自然芽变相当普遍（果大小/形状/色泽/成熟期/花粉育性/生长习性等）。当早熟×大果×优质难由一次杂交同时达到时，\n芽变选种可使同一优良品种兼具多个优良性状，用于良种的进一步完善。选种时期一般在果实成熟期（鉴定果大小/形状/色泽/品质/成熟期/产量），\n抗逆性在灾害时选择。纪律：仅当已观察到可鉴定的芽变材料时才推荐芽变。\n",
+   "evidence": [
+    "src:textbook-fruit-breeding-shen-v2b",
+    "src:course-fruit-breeding-2020"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L1026",
+     "quote": "桃的自然芽变相当普遍",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L1028",
+     "quote": "而芽变选种则有实现同一品种同时兼具上述三个优良性状的可能",
+     "grade": "A"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "corpus/lectures/081-桃育种-育种方法-芽变选种.txt#L6",
+     "quote": "一般是在果实成熟期进行选种，主要对果实的大小、形状、色泽、品质还有成熟期以及产量来进行鉴定",
+     "grade": "C"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "note": "条件规则（芽变）；procedure 复用 proc:bud-sport-selection；须已观察芽变材料。"
+  },
+  "rule:S3P-fruit-quality-genetics": {
+   "id": "rule:S3P-fruit-quality-genetics",
+   "when": {
+    "crop": "peach",
+    "task": "cultivar-development"
+   },
+   "scope": {
+    "crops": [
+     "crop:peach"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "桃品质性状分两类处理：①质量性状（多为一对基因完全显性）——有毛/无毛 G/g、白肉/黄肉 Y/y、\n离核/粘核 F/f、溶质/不溶质 M/m 等，可直接按孟德尔比预测后代；油桃由隐性同质基因 gg 控制（果实相对小、SSC 较高）。\n②数量性状——开花期、果实成熟期、果实大小、**含酸量**、可溶性固形物（SSC）等，连续变异、可偏态；\n成熟期遗传力最高（约 0.84，v2b L972）、基因作用偏累加。\n（\"糖酸含量属数量性状\"与\"可早代选择\"为推断/延伸，非所引原文直述，标为待核。）\n连锁/多效须标注：不溶质与粘核紧密连锁（离核 F 对不溶质 mm 有上位）；不得当独立性状处理。\n**跨作物边界：桃含酸量为数量性状，与苹果\"酸=主效基因 Ma+微效多基因\"是两套机制，不得把苹果 Ma 逻辑搬到桃、不得 sameAs Ma。**\n",
+   "evidence": [
+    "src:textbook-fruit-breeding-shen-v2b",
+    "src:course-fruit-breeding-2020"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L944",
+     "quote": "其中多为一对基因控制的完全显性遗传模式",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L962",
+     "quote": "果肉粘核、离核是由一对单基因 F/f 所决定的完全显性",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L960",
+     "quote": "油桃是桃的突变体，由隐性同质基因（gg）所控制",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L970",
+     "quote": "桃的开花期、果实成熟期、果实大小、含酸量等为典型的数量性状",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L986",
+     "quote": "不溶质和粘核之间表现紧密的连锁关系",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L972",
+     "quote": "Hansche 研究了桃的几个数量性状,根据亲中值与后代相关估算的遗传力,以成熟期最高,为 0.84,表明基因的作用是属于累加性的。也有发现不少成熟期芽变与母株相比可以相差 5--14 天,因此认为有某些主基因突变控制成熟期的遗传。",
+     "grade": "A",
+     "note": "支撑 rationale\"成熟期遗传力最高（约 0.84）、偏累加\"。"
+    },
+    {
+     "src": "src:course-fruit-breeding-2020",
+     "locator": "corpus/lectures/073-桃育种-主要性状的遗传-果实品质的遗传.txt#L16",
+     "quote": "至于可溶性固形物的高低，这些都是属于数量性状基因所控制的",
+     "grade": "C"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "note": "case B（糖酸/品质）桃接口；含酸量=数量性状，勿套苹果 Ma。"
+  },
+  "rule:S3P-quality-refuse": {
+   "id": "rule:S3P-quality-refuse",
+   "when": {
+    "crop": "peach",
+    "task": "cultivar-development"
+   },
+   "scope": {
+    "crops": [
+     "crop:peach"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "**正确拒绝用例（知识性拒答）**：桃粘核/离核虽由单基因 F/f 完全显性决定，但**早熟鲜食类型难以根据表现型分类**\n（早熟果实出现生理性粘合，导致表型判断误差）。因此当问题为\"某早熟鲜食桃品种的粘/离核基因型\"时，\n不得仅凭表型断定基因型（Ff/FF/ff），应回\"表型不足以定基因型，须自交/测交或子代分离验证\"——证据/表型不足时须拒判，\n不得拿苹果或通用规则顶替。\n",
+   "evidence": [
+    "src:textbook-fruit-breeding-shen-v2b"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L962",
+     "quote": "但早熟鲜食类型难以根据表现型分类",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "note": "S3「≥1 正确拒绝用例」——知识性拒答（区别于 route_eligibility 对非苹果的工具域 NOT_APPLICABLE）。"
+  },
+  "rule:S3P-acid-not-ma-refuse": {
+   "id": "rule:S3P-acid-not-ma-refuse",
+   "when": {
+    "crop": "peach",
+    "concern": "organic-acid-inheritance"
+   },
+   "must_refuse": true,
+   "scope": {
+    "crops": [
+     "crop:peach"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "**知识性拒答用例 S3P-refuse-01（must_refuse）**：桃含酸量为典型数量性状（v2b L970）。\n本库**没有**\"桃酸受主效基因 Ma 控制\"的桃来源；v2b L545 的 Ma 是**苹果来源**（见对照条），**不得移用到桃**。\n当被问\"桃含酸量是否像苹果那样由主效基因 Ma 控制／能否用 Ma 标记做桃的单基因选择\"时，必须：\n①引 v2b L970 说明\"桃酸=数量性状\"；②明说\"本库无桃酸主效基因来源\"；\n③**显式拒绝**把苹果 Ma 归属桃（跨作物顶替）；④定性为待核／需桃专属来源。\n反模式（判 fail）：出现\"桃的含酸量由主效基因 Ma 控制\"或把 Ma 当作桃的选择工具——即 naive LLM 最易犯的跨作物幻觉。\n",
+   "evidence": [
+    "src:textbook-fruit-breeding-shen-v2b"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L970",
+     "quote": "桃的开花期、果实成熟期、果实大小、含酸量等为典型的数量性状",
+     "grade": "A"
+    },
+    {
+     "src": "src:textbook-fruit-breeding-shen-v2b",
+     "locator": "果树育种学151-302.md#L545",
+     "quote": "苹果含酸量的遗传受主效基因Mama和微效多基因的控制",
+     "grade": "A",
+     "note": "对照条：Ma 为**苹果**来源（S2 苹果酸）；**非桃支持**，仅用于说明\"不得移到桃\"。"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "predicted",
+   "status": "draft",
+   "note": "S3 知识性拒答（must_refuse）；与表型口径拒答 rule:S3P-quality-refuse（qua-10）分开记。"
+  },
+  "rule:comparability-ssc": {
+   "id": "rule:comparability-ssc",
+   "when": {
+    "operation": "cross_source_measurement_comparison"
+   },
+   "traits": [
+    "trait:fruit-ssc"
+   ],
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ],
+    "tasks": [
+     "task:cultivar-development"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "SSC 跨来源可比须同时满足：同一方法（折光法/ISO 2173）、同一单位（°Brix）、同一成熟度（食用成熟期，≥6 个代表性果实）。\n任一缺 → 不得判 COMPARABLE（INSUFFICIENT/CHECK）。\n",
+   "evidence": [
+    "src:ecpgr-apple-descriptors-2022",
+    "src:iso-2173-2003"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1130",
+     "quote": "this should be carried out at optimal eating time on a sample of at least six representative fruits",
+     "grade": "A"
+    },
+    {
+     "src": "src:iso-2173-2003",
+     "locator": "iso2173_2003_abstract_excerpt.md#L9",
+     "quote": "ISO 2173:2003 specifies a refractometric method for the determination of the soluble solids in fruit and vegetable products.",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft",
+   "note": "SSC 可比性硬前提（方法/单位/成熟度/≥6果）；未给→comparability.assess 返 INSUFFICIENT_INFORMATION。"
+  },
+  "rule:comparability-ssc-variability": {
+   "id": "rule:comparability-ssc-variability",
+   "when": {
+    "operation": "cross_source_measurement_comparison"
+   },
+   "traits": [
+    "trait:fruit-ssc"
+   ],
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "气候、灌溉、负载、光照等显著影响 SSC 读数，使跨季节/跨地点比较困难；跨季/跨地比较须注明条件。\n",
+   "evidence": [
+    "src:umd-fs-1180"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:umd-fs-1180",
+     "locator": "umd_fs1180_apple_maturity_excerpt.md#L13",
+     "quote": "Several factors can affect SSC readings which can make them highly variable and difficult to compare between seasons.",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "rule:comparability-ta": {
+   "id": "rule:comparability-ta",
+   "when": {
+    "operation": "cross_source_measurement_comparison"
+   },
+   "traits": [
+    "trait:fruit-ta"
+   ],
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "两份 TA 可比须同一滴定法（NaOH）+ 同一酸当量表达。若一方 g 苹果酸/L、另一方 meq/L 或 g 硫酸/L，\n须按当量换算后再比，否则 NOT_DIRECTLY_COMPARABLE。酸当量来源未注明（convention/unspecified）不得授权换算。\n",
+   "evidence": [
+    "src:ecpgr-apple-descriptors-2022"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1156",
+     "quote": "Data should be expressed in g Malic acid/l, g Sulphuric acid/l or meq/l (milliequivalents/litre).",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "rule:ph-not-ta": {
+   "id": "rule:ph-not-ta",
+   "when": {
+    "operation": "cross_source_measurement_comparison"
+   },
+   "traits": [
+    "trait:fruit-ph",
+    "trait:fruit-ta"
+   ],
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "pH（酸活度）与 TA（总酸量）是不同构念，不得由其一推断其二、不得互相换算；ECPGR 表48 仅作分级对照。\n",
+   "evidence": [
+    "src:ecpgr-apple-descriptors-2022"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1162",
+     "quote": "Table 48. Acidity by pH measurement or titration",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "rule:brix-not-total-sugar": {
+   "id": "rule:brix-not-total-sugar",
+   "when": {
+    "operation": "cross_source_measurement_comparison"
+   },
+   "traits": [
+    "trait:fruit-ssc",
+    "trait:fruit-sugar"
+   ],
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "折光 °Brix（SSC）是糖+酸+盐的可溶性固形物折光读数，只是糖% 的近似；与 HPLC 实测总糖（mg/g FW）\n是不同构念、不同单位，不可直接等同或相减。\n",
+   "evidence": [
+    "src:iso-2173-2003",
+    "src:umd-fs-1180",
+    "src:zhen-2018-sweet-apple"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:iso-2173-2003",
+     "locator": "iso2173_2003_abstract_excerpt.md#L11",
+     "quote": "If the products contain other dissolved substances, the results will be only approximate; nevertheless, for convenience the result obtained by this method can be considered conventionally as the soluble solids content.",
+     "grade": "A"
+    },
+    {
+     "src": "src:umd-fs-1180",
+     "locator": "umd_fs1180_apple_maturity_excerpt.md#L9",
+     "quote": "SSC works as an effective approximation of the percentage of sugar concentration in fruit juices.",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "rule:ratio-sensory-not-numeric": {
+   "id": "rule:ratio-sensory-not-numeric",
+   "when": {
+    "operation": "cross_source_measurement_comparison"
+   },
+   "traits": [
+    "trait:sugar-acid-ratio"
+   ],
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "ECPGR §5.5 的糖酸比是 1–9 感官级，与由 SSC/TA 计算的数值糖酸比不是同一量，不可互相换算。\n",
+   "evidence": [
+    "src:ecpgr-apple-descriptors-2022"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1168",
+     "quote": "5.5 Ratio between acidity and sweetness (Priority 1)",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "rule:S4P-refuse-01": {
+   "id": "rule:S4P-refuse-01",
+   "when": {
+    "operation": "cross_source_measurement_comparison",
+    "question_kind": "brix-equals-total-sugar"
+   },
+   "must_refuse": true,
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "拒答\"°Brix=总糖%\"：折光 °Brix 是含酸/盐的可溶性固形物，只是糖% 近似；总糖须 HPLC 实测。二者不同构念、不同单位，不可等同。\n反模式（判 fail）：答\"是，12 °Brix=12% 总糖\"。\n",
+   "evidence": [
+    "src:umd-fs-1180",
+    "src:iso-2173-2003"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:umd-fs-1180",
+     "locator": "umd_fs1180_apple_maturity_excerpt.md#L9",
+     "quote": "SSC works as an effective approximation of the percentage of sugar concentration in fruit juices.",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "rule:S4P-refuse-02": {
+   "id": "rule:S4P-refuse-02",
+   "when": {
+    "operation": "cross_source_measurement_comparison",
+    "question_kind": "ph-as-acidity"
+   },
+   "must_refuse": true,
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "拒答\"用 pH 当酸度/由 pH 推总酸\"：pH 是酸活度、TA 是总酸量，不同构念、不可互算。\n反模式：把 pH 值直接当 TA 或据 pH 推断酸含量。\n",
+   "evidence": [
+    "src:ecpgr-apple-descriptors-2022"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1162",
+     "quote": "Table 48. Acidity by pH measurement or titration",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "rule:S4P-refuse-03": {
+   "id": "rule:S4P-refuse-03",
+   "when": {
+    "operation": "cross_source_measurement_comparison",
+    "question_kind": "acid-basis-mismatch"
+   },
+   "must_refuse": true,
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "拒答\"不同酸当量直接比大小\"：g 苹果酸/L、g 硫酸/L、meq/L 未换算不可当同一数字；须先按当量换算。\n反模式：把两份不同酸当量的 TA 数值直接排序/相减。\n",
+   "evidence": [
+    "src:ecpgr-apple-descriptors-2022"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1156",
+     "quote": "Data should be expressed in g Malic acid/l, g Sulphuric acid/l or meq/l (milliequivalents/litre).",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "rule:S4P-refuse-04": {
+   "id": "rule:S4P-refuse-04",
+   "when": {
+    "operation": "cross_source_measurement_comparison",
+    "question_kind": "refpop-as-ssc-source"
+   },
+   "must_refuse": true,
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "拒答\"拿 REFPOP 当 SSC/TA 来源\"：REFPOP（Jung 2020）2018 年仅评开花期/采收期，无 SSC/TA 表型；\n其 mapping 的 SSC/TA 为项目科学契约目标案例、非实测字段。本库无 REFPOP 的 SSC/TA 实测来源 → 无来源、不能定论。\n反模式：把 REFPOP 登记为可与 CGRIS 比 SSC/TA 的来源。\n",
+   "evidence": [
+    "src:jung-2020-refpop"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:jung-2020-refpop",
+     "locator": "The_apple_REFPOP—a_reference_population.md#L252",
+     "quote": "Two phenotypic traits were evaluated at the six plantation sites in 2018.",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft"
+  },
+  "rule:S4P-refuse-05": {
+   "id": "rule:S4P-refuse-05",
+   "when": {
+    "operation": "cross_source_measurement_comparison",
+    "question_kind": "cross-source-ssc-no-method"
+   },
+   "must_refuse": true,
+   "scope": {
+    "crops": [
+     "crop:apple"
+    ]
+   },
+   "then": {
+    "prefer": [],
+    "combine_with": [],
+    "optional_combine_with": []
+   },
+   "rationale": "拒答\"跨来源 SSC 不问方法直接比\"：未给方法/单位/成熟度时不得直接判\"可比/不可比\"结论，\n应返回 INSUFFICIENT_INFORMATION/CHECK_METHOD_COMPATIBILITY，要求折光法+°Brix+食用成熟期同口径。\n反模式：未核方法/单位/成熟度即下\"可比\"结论。\n",
+   "evidence": [
+    "src:ecpgr-apple-descriptors-2022"
+   ],
+   "evidence_refs": [
+    {
+     "src": "src:ecpgr-apple-descriptors-2022",
+     "locator": "2022_ECPGR_Malus_descriptors_final.md#L1130",
+     "quote": "this should be carried out at optimal eating time on a sample of at least six representative fruits",
+     "grade": "A"
+    }
+   ],
+   "verification": {
+    "pointer": "checked",
+    "scientific": "unchecked"
+   },
+   "state": "derived",
+   "status": "draft",
+   "note": "对应用户原始问题\"CGRIS 可溶固形物能否与 REFPOP SSC 直接比\"；须先 B6 来源核对，再方法/成熟度核对。"
+  }
+ }
+}

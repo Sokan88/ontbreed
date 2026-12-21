@@ -1,0 +1,61 @@
+{
+  "scope": "Synthetic SQLite fixture exercising actual Python bridge and route projection; NOT production biology or production connection.",
+  "tests": [
+    {
+      "test": "actual SQLite records and two real structural joins",
+      "status": "PASS"
+    },
+    {
+      "test": "context edge only, not identity or cause",
+      "status": "PASS"
+    },
+    {
+      "test": "identically named g2 excluded",
+      "status": "PASS"
+    },
+    {
+      "test": "stable source and snapshot",
+      "status": "PASS"
+    },
+    {
+      "test": "pending rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "missing mapping gap",
+      "status": "PASS"
+    },
+    {
+      "test": "wrong anchor rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "duplicate DB key blocked",
+      "status": "PASS"
+    },
+    {
+      "test": "source version mismatch blocked",
+      "status": "PASS"
+    },
+    {
+      "test": "snapshot mismatch blocked",
+      "status": "PASS"
+    },
+    {
+      "test": "unknown mapping fields from browser blocked",
+      "status": "PASS"
+    },
+    {
+      "test": "unknown route blocked",
+      "status": "PASS"
+    },
+    {
+      "test": "duplicate approved mapping flagged partial",
+      "status": "PASS"
+    },
+    {
+      "test": "db bytes unchanged",
+      "status": "PASS"
+    }
+  ]
+}

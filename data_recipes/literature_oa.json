@@ -1,0 +1,11 @@
+{
+  "dataset_id": "literature_oa",
+  "source": "Europe PMC OA",
+  "parser": "etl/load_literature_fulltext.py",
+  "tables": [
+    "literature_doc",
+    "literature_fulltext"
+  ],
+  "redistribution": "PER_ARTICLE_LICENSE",
+  "status": "PER_RECORD_CHECK"
+}

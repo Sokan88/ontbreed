@@ -1,0 +1,39 @@
+{
+  "contract_version": "g-index/2026-12-10-v2",
+  "note": "objects/links 是科研图谱索引，不替代专业科研表；专业能力必须经 WP11-B Provider。",
+  "allowed_object_types": ["cultivar", "accession", "stock", "experimental_sample", "phenotype_sample",
+                            "genotype_sample", "gene", "transcript", "marker", "qtl", "trait_term",
+                            "domain", "pathway", "publication", "research_question", "method",
+                            "taxon", "genomic_position", "research_window", "measurement_mapping",
+                            "measurement_comparison", "position_distance"],
+  "allowed_predicates": {
+    "has_transcript": {"domain": ["gene"], "range": ["transcript"], "requires": ["source_foreign_key", "compatible_reference_assembly"]},
+    "has_domain": {"domain": ["gene", "transcript"], "range": ["domain"], "requires": ["source_foreign_key"]},
+    "annotated_by_go": {"domain": ["gene"], "range": ["trait_term"], "requires": ["source_foreign_key"]},
+    "has_ko": {"domain": ["gene"], "range": ["trait_term"], "requires": ["source_foreign_key"]},
+    "member_of_pathway": {"domain": ["gene"], "range": ["pathway"], "requires": ["source_foreign_key"]},
+    "located_at": {"domain": ["gene", "marker", "qtl"], "range": ["gene", "marker", "qtl"], "requires": ["compatible_reference_assembly"]},
+    "overlaps_marker_interval": {"domain": ["gene", "qtl"], "range": ["marker"], "requires": ["compatible_reference_assembly"]},
+    "associates_trait": {"domain": ["gene", "marker", "qtl"], "range": ["trait_term"], "requires": ["source_foreign_key"]},
+    "candidate_matches_source_trait": {"domain": ["gene"], "range": ["trait_term"], "requires": ["source_foreign_key"]},
+    "held_by_institute": {"domain": ["accession", "stock"], "range": ["research_question"], "requires": ["source_foreign_key"]},
+    "belongs_to_taxon": {"domain": ["cultivar", "accession", "stock", "experimental_sample"], "range": ["research_question"], "requires": ["source_foreign_key"]},
+    "same_cultivar": {"domain": ["cultivar"], "range": ["cultivar"], "requires": ["source_foreign_key"]},
+    "same_accession": {"domain": ["accession"], "range": ["accession"], "requires": ["source_foreign_key"]},
+    "same_stock": {"domain": ["stock"], "range": ["stock", "accession"], "requires": ["source_foreign_key"]},
+    "sampled_from": {"domain": ["phenotype_sample", "genotype_sample", "experimental_sample"], "range": ["accession", "cultivar", "stock"], "requires": ["source_foreign_key"]},
+    "candidate_identity": {"domain": ["*"], "range": ["*"], "requires": ["source_foreign_key"]},
+    "distinct_material": {"domain": ["*"], "range": ["*"], "requires": ["source_foreign_key"]},
+    "CULTIVAR_NAME_RESEARCH_LEAD": {"domain": ["accession"], "range": ["research_question"], "requires": ["source_foreign_key"], "family": "research_navigation"},
+    "cites": {"domain": ["publication"], "range": ["publication"], "requires": ["source_foreign_key"]},
+    "within_research_window": {"domain": ["research_window"], "range": ["gene"], "requires": ["source_foreign_key"], "family": "research_navigation"},
+    "evaluated_by": {"domain": ["measurement_mapping"], "range": ["measurement_comparison"], "requires": ["source_foreign_key"]},
+    "derived_from": {"domain": ["position_distance"], "range": ["marker", "gene"], "requires": ["compatible_reference_assembly"]}
+  },
+  "evidence_contract": {
+    "required_fields": ["source_url", "locator", "source_version"],
+    "one_url_or_locator": true,
+    "multiple_instances_allowed": true,
+    "uniqueness_key": ["subject", "predicate", "object", "evidence_id"]
+  }
+}

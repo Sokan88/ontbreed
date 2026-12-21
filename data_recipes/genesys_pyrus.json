@@ -1,0 +1,35 @@
+{
+  "resource_id": "genesys_pyrus",
+  "version": "Genesys_passport_2024-06-21",
+  "source": {
+    "file_name": "genesys_passport_genus_pyrus.tsv",
+    "expected_sha256": "8b7cbdecfc7cf9dc6dee7dc9a39c6ce07d022a10054bc3cb26ab3f7b7fc5d860",
+    "bytes": 4981741,
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain"
+  },
+  "parser": "genesys_passport_tsv",
+  "tables": [
+    "genesys_pyrus"
+  ],
+  "assembly": {
+    "taxon": "Pyrus"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "genesys_pyrus": 19544
+    }
+  },
+  "semantic_status": "accession_passport_not_phenotype",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "No redistribution. User must supply the exact source file and a typed local-research permission record."
+}

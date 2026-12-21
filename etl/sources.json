@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-09",
+  "note": "数据源清单：url/版本/许可/来源文件/入库时间，可追溯。P0 文件均为本地磁盘已有资产（GDR / CropOntology 再分发），无新增下载。",
+  "sources": [
+    {
+      "id": "gdr_interpro_gddh13",
+      "name": "GDDH13 v1.1 InterPro annotations",
+      "origin": "GDR (Genome Database for Rosaceae) redistributing InterProScan output",
+      "upstream": "InterPro (EBI), https://www.ebi.ac.uk/interpro/",
+      "local_file": "raw/gdr/GDDH13_v1.1_interpro.txt.tar.gz",
+      "license": "InterPro/GO 开放许可（CC0/BSD 类，以 EBI 声明为准）；本地仅学术研究使用",
+      "loaded_by": "etl/load_interpro.py",
+      "loaded_at": "2026-12-07"
+    },
+    {
+      "id": "gdr_kegg_gddh13",
+      "name": "GDDH13 v1.1 KEGG orthologs + pathways",
+      "origin": "GDR redistributing KEGG annotation",
+      "upstream": "KEGG (Kyoto Encyclopedia of Genes and Genomes), https://www.kegg.jp/",
+      "local_file": "raw/gdr/GDDH13_v1.1_KEGG-orthologs.txt.gz ; raw/gdr/GDDH13_v1.1_KEGG-pathways.txt.gz",
+      "license": "KEGG 学术使用许可（非商用；商用需向 KEGG 另行授权）。本项目为本地学术研究用途",
+      "loaded_by": "etl/load_kegg.py",
+      "loaded_at": "2026-12-07"
+    },
+    {
+      "id": "gdr_gff3_gddh13",
+      "name": "GDDH13 v1.1 gene models (GFF3)",
+      "origin": "GDR / IRHS-2017 annotation",
+      "upstream": "https://www.rosaceae.org/",
+      "local_file": "raw/gdr/GDDH13_v1.1_gene_models_20170612.gff3.gz",
+      "license": "GDR 数据使用条款（学术研究）",
+      "loaded_by": "etl/load_gff3.py",
+      "loaded_at": "2026-12-07"
+    },
+    {
+      "id": "cropontology_co370",
+      "name": "CO_370 apple traits (CropOntology / Planteome)",
+      "origin": "CropOntology CO_370 apple trait dictionary",
+      "upstream": "https://cropontology.org/ ; https://planteome.org/",
+      "local_file": "raw/cropontology/CO_370-variables.json ; raw/cropontology/CO_370-apple-traits-v1.0.zip",
+      "license": "CC BY 类开放许可（以 CropOntology/Planteome 官网声明为准）",
+      "loaded_by": "etl/load_co370.py",
+      "loaded_at": "2026-12-07"
+    },
+    {
+      "id": "europepmc",
+      "name": "Europe PMC REST (abstract-level co-occurrence)",
+      "origin": "Europe PMC REST API, https://www.ebi.ac.uk/europepmc/webservices/rest/",
+      "license": "开放 REST API；文献内容版权归出版方；仅取题录/摘要级元数据做弱证据（cooccurrence_not_claim）",
+      "loaded_by": "etl/load_literature.py",
+      "loaded_at": "2026-12-07"
+    },
+    {
+      "id": "gdr_genotype_2021",
+      "name": "GDR publication_datasets genotype matrices (Howard 2021 / Vanderzande 8K / Crump cherry)",
+      "origin": "GDR (rosaceae.org) publication_datasets direct xlsx",
+      "upstream": "https://www.rosaceae.org/publication_datasets",
+      "local_file": "raw/phenotype/*.xlsx (Howard_2021 / Vanderzande / Crump)",
+      "license": "GDR 数据使用条款（学术研究）",
+      "loaded_by": "etl/load_genotype.py",
+      "loaded_at": "2026-12-09"
+    },
+    {
+      "id": "gdr_niab_apple",
+      "name": "NIAB apple multiparental population (canker QTL): genotype + phenotype + pedigree",
+      "origin": "GDR publication_datasets direct xlsx",
+      "upstream": "https://www.rosaceae.org/publication_datasets",
+      "local_file": "raw/publication_datasets/{mcl_template_genotype NIAB apple pop, map(qtl)_data_template NIAB V2, phenotype_data_NIAB_apple V2}.xlsx",
+      "license": "GDR 数据使用条款（学术研究）",
+      "loaded_by": "etl/load_genotype.py (genotype) + etl/load_niab_pheno_pedigree.py (pheno/pedigree)",
+      "loaded_at": "2026-12-09"
+    },
+    {
+      "id": "refpop_apple_quality",
+      "name": "Apple REFPOP quality phenotypes (Sugar/Acidity) from upstream case-study snapshot",
+      "origin": "case-study snapshot research/s8/.../P8_OOF_PREDICTIONS_v1.tsv (y=per-genotype observed)",
+      "upstream": "apple REFPOP 480K panel (multi-site trials)",
+      "local_file": "raw/phenotype/refpop/P8_OOF_PREDICTIONS_v1.tsv",
+      "license": "仅本地学术研究；REFPOP 版权归原作者，未再分发",
+      "loaded_by": "etl/load_phenotype_refpop.py",
+      "loaded_at": "2026-12-09"
+    },
+    {
+      "id": "europepmc_fulltext",
+      "name": "Europe PMC full text JATS (OA subset)",
+      "origin": "Europe PMC REST {PMCID}/fullTextXML",
+      "upstream": "https://www.ebi.ac.uk/europepmc/webservices/rest/",
+      "local_file": "raw/literature/fulltext/<PMCID>.xml (297 JATS, ~44MB)",
+      "license": "开放获取全文；版权归出版方，仅本地文本挖掘",
+      "loaded_by": "etl/load_literature_fulltext.py",
+      "loaded_at": "2026-12-09"
+    },
+    {
+      "id": "ncbi_geo_gse345841",
+      "name": "Apple cv. Ametyst transcriptome, GDDH13 featureCounts (21 libraries)",
+      "origin": "NCBI GEO series GSE345841 supplementary (GDDH13 featureCounts raw counts)",
+      "upstream": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE345841",
+      "local_file": "raw/expression/GSE345841_GDDH13_featureCounts_raw_counts_21libraries.tsv.gz",
+      "license": "GEO 公开数据（学术研究）；版权归原作者",
+      "loaded_by": "etl/load_expression_gse.py",
+      "loaded_at": "2026-12-09",
+      "note": "入库值为 CPM(文库归一化，未做基因长度归一化≠TPM)；与 salmon-TPM 跨流程不声明可比"
+    },
+    {
+      "id": "tair_gaf",
+      "name": "TAIR Gene Ontology annotations (GAF) used for cross-species transplant",
+      "origin": "Gene Ontology Consortium / TAIR GAF",
+      "upstream": "https://current.geneontology.org/annotations/tair.gaf.gz",
+      "local_file": "raw/orthologs/tair.gaf.gz",
+      "license": "GO 注释 CC BY 4.0（以 GO 官网为准）",
+      "loaded_by": "etl/load_ortholog_annotation_transfer.py (经 apple↔Arabidopsis ortholog 桥)",
+      "loaded_at": "2026-12-09",
+      "note": "移植注释=同源推断，非苹果实验证据；orthology_not_functional_identity；写入 gene_annot_transferred 独立表"
+    },
+    {
+      "id": "gdr_peach_fq_daSilvaLinge2021",
+      "name": "Peach fruit-quality GWAS dataset (SSC/TA/FF/pH/FW) genotype+phenotype",
+      "origin": "GDR publication_datasets tfGDR1048_FQ (da Silva Linge 2021)",
+      "upstream": "https://www.rosaceae.org/publication_datasets",
+      "local_file": "raw/publication_datasets/probe/tfGDR1048_FQ.xlsx",
+      "license": "GDR 数据使用条款（学术研究）",
+      "loaded_by": "etl/load_peach_fq_pheno.py + etl/load_peach_fq_geno.py",
+      "loaded_at": "2026-12-09",
+      "note": "桃(Prunus persica)非苹果；SNP_IGA 无物理位置→resolved=0，关联仅标记名级"
+    }
+  ]
+}

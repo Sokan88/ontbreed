@@ -1,0 +1,14 @@
+{
+  "schema": "ontbreed.full-asset.display/1",
+  "workspace": "REPLACE_WITH_ACTUAL_PRIVATE_WORKSPACE",
+  "receipt_sha256": "REPLACE_WITH_ACTUAL_RECEIPT_SHA256",
+  "approved_by": "REPLACE_WITH_ACTUAL_AUTHORIZED_REVIEWER",
+  "approval_ref": "REPLACE_WITH_REAL_REVIEW_REFERENCE",
+  "source_terms_ref": "REPLACE_WITH_REAL_SOURCE_TERMS_REFERENCE",
+  "expires_at": "2000-01-01T00:00:00Z",
+  "allowed_operations": [],
+  "destination": "AUTHENTICATED_LOCAL_OPERATOR_UI_ONLY",
+  "external_model_transfer": "DENY",
+  "redistribute": "DENY",
+  "service_provision": "DENY"
+}

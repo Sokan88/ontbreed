@@ -1,0 +1,46 @@
+{
+  "dataset_id": "refpop_phenotype",
+  "version": "P8_OOF_PREDICTIONS_v1",
+  "acquisition": {
+    "source": "REFPOP case-study upstream snapshot / paper supplementary (user must obtain)",
+    "official_portal": "REFPOP data via original publication / Dataverse (verify current terms)",
+    "permission_ref": "registry/permissions.json#refpop_phenotype (DENY)",
+    "expected_sha256": "f5c31cd87f0e70a3e04327d11f4a14efe7a6bca339fa768b72fc313a16da89e7",
+    "redistribution": "DENY",
+    "note": "do not ship the file; user imports locally"
+  },
+  "processing": {
+    "parser": "etl/load_phenotype_refpop.py",
+    "provider": "engine/provider.py (phenotype table)",
+    "target_tables": [
+      "phenotype"
+    ],
+    "record_semantics": "PHENOTYPE_ESTIMATE_CANDIDATE"
+  },
+  "scientific_objects": [
+    "StudyPopulation",
+    "StudyGenotype",
+    "PhenotypeEstimate",
+    "TraitMeasurementDefinition"
+  ],
+  "dependent_actions": [
+    "retrieve_trait_estimates",
+    "summarize_trait_distribution",
+    "compare_study_materials",
+    "assess_breeding_evidence"
+  ],
+  "validation": {
+    "source_integrity": "sha256 required",
+    "measurement_semantics": "PENDING_SOURCE_CHECK",
+    "study_identity": "within-study only",
+    "provider_query": "required",
+    "scientific_action": "required",
+    "unit": "g/L declared by dataset card; UNVERIFIED"
+  },
+  "status": "PARTIAL",
+  "blockers": [
+    "redistribution DENY",
+    "estimator semantics unverified",
+    "family table not imported"
+  ]
+}

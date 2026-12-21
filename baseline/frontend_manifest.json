@@ -1,0 +1,50 @@
+{
+  "schema": "ontbreed.frontend_manifest.v1",
+  "generated_at": "2026-12-11T17:30:00+0800",
+  "files": [
+    {
+      "path": "index.js",
+      "sha256": "6ae884f409c895d0888e273bc2d6bb929665f40a669802ab4e47eccb57570ea0",
+      "bytes": 101211
+    },
+    {
+      "path": "client.js",
+      "sha256": "afad1b0d4ac4b509971f9e68fb53a72335294985080e92300fecd181b14de501",
+      "bytes": 289171
+    },
+    {
+      "path": "breeding_runtime/index_decoupled.html",
+      "sha256": "f715e118861b152690382f9ec68aa6d78b58532a232146755b96a306bd06ba33",
+      "bytes": 35196
+    },
+    {
+      "path": "network_runtime/index_decoupled.html",
+      "sha256": "b2d610c1095db50cdc069fb82f3786622b086cfe97ffce342ed0b035cfa8613f",
+      "bytes": 55158
+    },
+    {
+      "path": "icon.svg",
+      "sha256": "5f7114f134a561b71f740415257a63db298175703c2b8608c093e097ef036b1e",
+      "bytes": 1223
+    },
+    {
+      "path": "locale/en.json",
+      "sha256": "8c9ac69c0b9c0976217c0f2b4d63e06c9bca2d325670542eaa9adf14d23a33a8",
+      "bytes": 402
+    },
+    {
+      "path": "locale/zh.json",
+      "sha256": "592895774cb81c3b1f6b083849c494c2cea75ff5dcc5cc55284df00c004f2b4f",
+      "bytes": 399
+    }
+  ],
+  "pages": 5,
+  "page_routes": [
+    "/network_ui",
+    "/breeding_ui",
+    "/network_ui_decoupled",
+    "/breeding_ui_decoupled",
+    "/"
+  ],
+  "note": "Front-end presence and byte identity; this manifest does not claim every page interaction passed."
+}

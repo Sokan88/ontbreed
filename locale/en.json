@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OntBreeding v2.0 Workbench",
+    "description": "Fruit-tree breeding research workbench: a left-sidebar entry opening four linked views (Research / Ontology Graph / Germplasm & Data / Literature & Evidence) over the local knowledge pack and downloaded assets. The Harness stays the only agent controller; this plugin holds no model key and runs no second agent loop."
+  }
+}

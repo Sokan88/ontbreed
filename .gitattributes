@@ -1,0 +1,26 @@
+# Normalize text line endings to LF in repo and on checkout (Windows/Linux identical hashes)
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.zip binary
+*.gz binary
+*.xlsx binary
+*.sqlite binary
+*.sqlite3 binary
+*.db binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.pdf binary
+
+# Preserve publisher source bytes and checksum in offline Data-Complete pack.
+default_data/*.txt -text
+
+# Exact original PLINK bytes, including publisher line endings.
+default_genotype/*.bed -text
+default_genotype/*.bim -text
+default_genotype/*.fam -text

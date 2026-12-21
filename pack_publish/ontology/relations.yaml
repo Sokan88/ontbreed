@@ -1,0 +1,206 @@
+- id: subClassOf
+  label_zh: 上位类
+  domain: breed:Concept
+  range: breed:Concept
+  transitive: true
+  inverse: hasSubClass
+  note: 类层级。单继承为主，允许多归属（如「嫁接」既属无性繁殖也属技术）。
+- id: subMethodOf
+  label_zh: 上级途径
+  domain: breed:BreedingMethod
+  range: breed:BreedingMethod
+  transitive: true
+  inverse: hasSubMethod
+  note: 途径之间的层级（回交育种 subMethodOf 杂交育种）。与 subClassOf 分开，因为 途径有「可组合/可替代」等额外语义，混在类层级里会污染推理。
+- id: partOf
+  label_zh: 组成部分
+  domain: breed:Concept
+  range: breed:Concept
+  transitive: true
+  inverse: hasPart
+- id: hasRole
+  label_zh: 承担角色
+  domain: breed:Entity
+  range: breed:Role
+  note: 「材料 A 在组合 X 中是母本」这类语境化断言，必须带组合上下文，不能全局断言。
+- id: precedes
+  label_zh: 先于
+  domain: breed:Step
+  range: breed:Step
+  transitive: true
+  inverse: follows
+  note: 程序性知识的主干边，构成 DAG。写入时禁止成环（validate 会报 cycle）。
+- id: dependsOn
+  label_zh: 依赖于
+  domain: breed:Step
+  range: breed:Step
+  note: 非相邻依赖（步骤 5 依赖步骤 2 的产出，但中间隔了 3、4）。思维链做后向链时用它。
+- id: requires
+  label_zh: 前提条件
+  domain: breed:Process
+  range: breed:Concept
+  note: 途径/步骤成立的前提（材料、设施、鉴定手段、繁殖方式）。
+- id: produces
+  label_zh: 产出
+  domain: breed:Process
+  range: breed:Outcome
+  inverse: producedBy
+- id: consumes
+  label_zh: 消耗
+  domain: breed:Process
+  range: breed:Entity
+- id: alternativeTo
+  label_zh: 可替代
+  domain: breed:BreedingMethod
+  range: breed:BreedingMethod
+  symmetric: true
+  note: 在给定目标与约束下可互相替代的途径。推理时用于「换方案」。
+- id: combinesWith
+  label_zh: 常配套使用
+  domain: breed:Process
+  range: breed:Process
+  symmetric: true
+  note: 如「回交 + MAS」「花药培养 + 杂交」。这是思维链把两条途径串起来的主要依据。
+- id: enables
+  label_zh: 使能
+  domain: breed:Technique
+  range: breed:BreedingMethod
+  note: 技术对途径的支撑关系（基因编辑 enables 定向改良）。
+- id: constrains
+  label_zh: 约束
+  domain: breed:Constraint
+  range: breed:Process
+  note: 约束指向它限制的对象。
+- id: hasFailureMode
+  label_zh: 典型失败模式
+  domain: breed:Process
+  range: breed:FailureMode
+- id: regulatedBy
+  label_zh: 受规则约束
+  domain: breed:Process
+  range: breed:DecisionRule
+  note: 途径受哪些决策规则影响（如「自花授粉作物优先单交」）。
+- id: evidencedBy
+  label_zh: 证据支持
+  domain: breed:Concept
+  range: breed:Evidence
+  note: 所有断言都应有至少一条证据边；无证据的条目在 validate 里降级为 warning。
+- id: contradicts
+  label_zh: 冲突
+  domain: breed:Concept
+  range: breed:Concept
+  symmetric: true
+  note: 蒸馏出与既有知识冲突的候选时用它标记，进人工裁决队列。
+- id: derivedFrom
+  label_zh: 派生自
+  domain: breed:Concept
+  range: breed:Concept
+  note: 版本演化/拆分合并的溯源。
+- id: mapsToGene
+  label_zh: 对应基因
+  domain: breed:Trait
+  range: breed:Gene
+  note: 目标基因/位点。写入时必须带 genome_id（同一基因在不同基因组 ID 不同）。
+- id: mapsToTrait
+  label_zh: 对应性状词表
+  domain: breed:Trait
+  range: breed:Concept
+  note: 对齐平台 trait_id / TO 术语。
+- id: mapsToAccession
+  label_zh: 对应种质
+  domain: breed:Germplasm
+  range: breed:Concept
+  note: 对齐平台的 accession_id / panel_id，用于「这个途径该用哪些种质」类查询。
+- id: concerns
+  label_zh: 关注
+  domain: breed:Domain
+  range: breed:Concept
+  note: 领域与它关心的途径/性状/约束之间的关系。发散式扩展沿这条边展开： 领域 → 关心什么 → 那些东西又需要什么。悬空的 concerns 目标会被自动列为待补条目。
+- id: nextGeneration
+  label_zh: 下一世代
+  domain: breed:Generation
+  range: breed:Generation
+  note: 世代演替边（F1→F2、F1→BC1、BC1→BC2）。让「母本→F1→F1 的子代」这条链可以被 路径查询与推理直接走通，而不只是并列的一堆世代名词。
+- id: producesGeneration
+  label_zh: 事件产生世代
+  domain: breed:Concept
+  range: breed:Generation
+  note: 由特定育种事件（交配/回交/自交）产生目标世代的条件化关系。 边必须携带 condition（事件类型与前提），不得作为无条件的世代自动演替使用。
+    v0.6.2 S2 替代原 nextGeneration 条件化用途（P→F1、F1→F2、F1→BC1）。
+- id: requiresRole
+  label_zh: 需要角色
+  domain: breed:BreedingMethod
+  range: breed:Role
+  note: 育种途径在指定方案语境下必须落实的亲本/角色前提（如杂交的雌雄亲本、 回交育种的轮回亲本与供体亲本）。角色适用以 condition 限定的方案语境为准，
+    不得从角色前提反推出具体操作（如去雄）的普适必要性。 v0.6.2 S2 替代 requires 表达亲本角色语义。
+- id: applicableTo
+  label_zh: 适用于作物
+  domain: breed:Process
+  range: breed:Crop
+  note: 途径/技术对作物的适用性；与规则作用域配合，避免跨作物误推。
+- id: mapsToDataset
+  label_zh: 对应数据集
+  domain: breed:Trait
+  range: breed:Dataset
+  note: 性状到数据面的指针（不含数值）。
+- id: alignedToStandard
+  label_zh: 对齐标准术语
+  domain: breed:Mapping
+  range: breed:Standard
+  note: 映射到外部标准的术语 ID；未核对时不得填造。
+- id: locatedOn
+  label_zh: 位于
+  domain: breed:MolecularEntity
+  range: breed:MolecularEntity
+  note: 变异/基因位于染色体或基因组区段；必须绑定参考组装版本。
+- id: hasAllele
+  label_zh: 具有等位基因
+  domain: breed:MolecularEntity
+  range: breed:Allele
+- id: transcribedTo
+  label_zh: 转录为
+  domain: breed:MolecularEntity
+  range: breed:Transcript
+- id: translatesTo
+  label_zh: 翻译为
+  domain: breed:Transcript
+  range: breed:Protein
+- id: catalyzes
+  label_zh: 催化
+  domain: breed:Protein
+  range: breed:MolecularEntity
+  note: 酶催化某反应/作用于某代谢物；物种与实验体系必须注明。
+- id: participatesIn
+  label_zh: 参与
+  domain: breed:MolecularEntity
+  range: breed:Pathway
+- id: candidateFor
+  label_zh: 候选于
+  domain: breed:MolecularEntity
+  range: breed:Trait
+  note: 候选关系（QTL/GWAS/表达/同源），不等于已验证因果或已可用于选择。
+- id: associatedWith
+  label_zh: 与…关联
+  domain: breed:MolecularEntity
+  range: breed:Trait
+  note: 统计/表达关联；不可传递为 causes，也不自动构成育种建议。
+- id: validatedBy
+  label_zh: 由…验证
+  domain: breed:Association
+  range: breed:EvidenceType
+  note: 断言必须挂证据类型（gwas/qtl/expression/homology/functional/marker-validation）。
+- id: measuredBy
+  label_zh: 测量方法
+  domain: breed:Trait
+  range: breed:Concept
+  note: Trait–Method–Scale 中的 Method；没有方法/单位就不能跨研究比较。
+- id: observedIn
+  label_zh: 观测于
+  domain: breed:Association
+  range: breed:Environment
+  note: 关联结论必须注明群体、年份、地点与环境；跨环境外推要单独验证。
+- id: contraindicatedFor
+  label_zh: 不适用于
+  domain: breed:Concept
+  range: breed:Concept
+  note: 明确禁止的用法（如 association_only 用于淘汰决策）；比"缺少证据"更强。

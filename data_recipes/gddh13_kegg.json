@@ -1,0 +1,81 @@
+{
+  "dataset_id": "gddh13_kegg",
+  "resource_id": "gddh13_kegg",
+  "name": "GDDH13 v1.1 KEGG orthologs and pathway membership",
+  "version": "gddh13-kegg-2026-12-11",
+  "provides": [
+    "ko",
+    "pathway",
+    "pathway_membership"
+  ],
+  "requires": [
+    "gddh13_annotation"
+  ],
+  "source": {
+    "official_portal": "GDR / Genome Database for Rosaceae",
+    "file_name": "GDDH13_v1.1_KEGG-orthologs.txt.gz",
+    "expected_sha256": "259a4d7521d868dcd35dee9b421d16c72391a8b8d56e5fc5f654a06913d8cc02",
+    "bytes": 173089,
+    "redistribution": "DENY",
+    "auxiliary": [
+      {
+        "file_name": "GDDH13_v1.1_KEGG-pathways.txt.gz",
+        "expected_sha256": "5b2337804f993599678edb55bb9089a215616114d9a3972fa05326185edddc07"
+      }
+    ]
+  },
+  "acquisition": {
+    "source": "GDR / Genome Database for Rosaceae",
+    "file_name": "GDDH13_v1.1_KEGG-orthologs.txt.gz",
+    "note": "User obtains the official file; exact SHA256 pins this version."
+  },
+  "assembly": {
+    "assembly_id": "GDDH13_v1.1",
+    "name": "GDDH13 v1.1",
+    "taxon": "Malus x domestica",
+    "coordinate_system": "GDDH13_v1.1",
+    "identity_source": "GDR GDDH13 v1.1 gene models and QTL rows explicitly labelled GDDH13 v1.1",
+    "note": "Exact registry identity is used by scientific actions; a genome string on one record is provenance, not proof of assembly equality."
+  },
+  "license": {
+    "mode": "user_attestation",
+    "record_required": true,
+    "permission": {
+      "acquire": "USER_ACTION",
+      "local_research": "UNVERIFIED",
+      "cache": "UNVERIFIED",
+      "derivative_database": "UNVERIFIED",
+      "redistribute": "DENY",
+      "external_model_transfer": "DENY",
+      "service_provision": "DENY"
+    },
+    "note": "Typed record attests lawful local access only; no redistribution, service or model-transfer right."
+  },
+  "parser": "gddh13_kegg",
+  "tables": [
+    "gene_kegg",
+    "kegg_pathway"
+  ],
+  "validation": {
+    "expected_counts": {
+      "gene_kegg": 49557,
+      "kegg_pathway": 410
+    },
+    "assembly_id": "GDDH13_v1.1",
+    "pathway_membership_not_causal": true,
+    "kegg_license": "ACADEMIC_NONCOMMERCIAL_UNVERIFIED"
+  },
+  "status": "EXECUTABLE_TESTED",
+  "note": "KEGG ortholog and pathway files are parsed separately and never cross-joined; KEGG licence is not verified.",
+  "indexes": [
+    {
+      "name": "idx_gene_kegg_gene",
+      "table": "gene_kegg",
+      "columns": [
+        "gene_id"
+      ]
+    }
+  ],
+  "tested_at": "2026-12-11",
+  "test_evidence": "release_audit/resource_manager_evidence.json (local read-only evidence)"
+}

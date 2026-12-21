@@ -1,0 +1,1122 @@
+{
+  "snapshot_sha256": null,
+  "mapping_version": null,
+  "approved_by": null,
+  "mappings": [],
+  "route_plan": [
+    {
+      "route_id": "acid",
+      "title": "苹果酸度：遗传基础与Ma1剪接",
+      "eligible_anchors": [
+        {
+          "id": "trait:果实酸度",
+          "label": "果实酸度",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:acid",
+          "label": "酸度适宜材料如何评价？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "OB-R3-00767:s",
+          "label": "cMa1稳定过表达",
+          "type": "研究对象"
+        },
+        {
+          "id": "OB-R3-00779:s",
+          "label": "Ma1β单独过表达",
+          "type": "研究对象"
+        },
+        {
+          "id": "OB-R3-00780:s",
+          "label": "cMa1株系中Ma1β过表达",
+          "type": "研究对象"
+        },
+        {
+          "id": "OB-R3-00781:s",
+          "label": "Ma1α+β共表达或gMa1过表达",
+          "type": "研究对象"
+        },
+        {
+          "id": "OB-R3-00782:s",
+          "label": "双异构体RNAi",
+          "type": "研究对象"
+        },
+        {
+          "id": "OB-R3-00792:s",
+          "label": "MdMYB73过表达+Ma1 RNAi",
+          "type": "研究对象"
+        },
+        {
+          "id": "ma:panel",
+          "label": "186份Malus材料（17物种）",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "ma:variant",
+          "label": "Ma1 / ma1截短等位型",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "ma:transport",
+          "label": "液泡膜苹果酸运输活性",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "ma:phenotype",
+          "label": "研究材料酸度差异",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "ma:marker",
+          "label": "CAPS1455（论文标记）",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "enrich:ma-beta:s",
+          "label": "Ma1β单独异源表达",
+          "type": "Experiment"
+        },
+        {
+          "id": "enrich:ma-ratio:s",
+          "label": "Ma1α固定量＋Ma1β梯度共注入",
+          "type": "Experiment"
+        }
+      ],
+      "binding_candidates": [
+        "gene",
+        "transcript",
+        "qtl",
+        "marker",
+        "phenotype",
+        "genesys_malus"
+      ]
+    },
+    {
+      "route_id": "firm",
+      "title": "苹果硬度：PG1与果实软化",
+      "eligible_anchors": [
+        {
+          "id": "trait:果实硬度",
+          "label": "果实硬度",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:firm",
+          "label": "如何评价后熟硬度？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "OB-R3-04198:s",
+          "label": "PG1as-41 and PG1as-275",
+          "type": "研究对象"
+        },
+        {
+          "id": "OB-R3-04201:s",
+          "label": "PG1as-275 and PG1as-41",
+          "type": "研究对象"
+        },
+        {
+          "id": "OB-R3-04201:o",
+          "label": "PG1 mRNA积累",
+          "type": "观测或结果"
+        },
+        {
+          "id": "add:20:s",
+          "label": "MdPG1启动子A/C变异",
+          "type": "研究对象"
+        },
+        {
+          "id": "add:20:o",
+          "label": "A型元件被MdCBF2较强结合与激活",
+          "type": "观测或结果"
+        },
+        {
+          "id": "ext:7:o",
+          "label": "Md-PG1转录下调",
+          "type": "观测或结果"
+        },
+        {
+          "id": "enrich:strawberry-marker:s",
+          "label": "草莓PG1-6A1 KASP验证群体",
+          "type": "StudyPopulation"
+        },
+        {
+          "id": "enrich:strawberry-marker:o",
+          "label": "92个材料的标记检测与硬度范围",
+          "type": "MarkerValidation"
+        }
+      ],
+      "binding_candidates": [
+        "gene",
+        "qtl",
+        "marker",
+        "phenotype"
+      ]
+    },
+    {
+      "route_id": "sugar",
+      "title": "苹果糖：山梨醇运输与代谢",
+      "eligible_anchors": [
+        {
+          "id": "trait:糖组成",
+          "label": "糖组成",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:sugar",
+          "label": "糖组分如何形成？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "add:1:s",
+          "label": "苹果反义抑制醛糖-6-磷酸还原酶",
+          "type": "研究对象"
+        },
+        {
+          "id": "add:2:s",
+          "label": "苹果山梨醇合成降低材料",
+          "type": "研究对象"
+        },
+        {
+          "id": "add:3:s",
+          "label": "苹果山梨醇合成降低材料",
+          "type": "研究对象"
+        },
+        {
+          "id": "add:3:o",
+          "label": "MdSUC1/4等转录量升高",
+          "type": "观测或结果"
+        },
+        {
+          "id": "ext:6:s",
+          "label": "苹果MdSUT1与MdSOT6转运蛋白",
+          "type": "研究对象"
+        },
+        {
+          "id": "ext:6:o",
+          "label": "与MdCYB5物理相互作用",
+          "type": "观测或结果"
+        },
+        {
+          "id": "enrich:a6pr-leaf:s",
+          "label": "A6PR反义抑制苹果株系A27/A04",
+          "type": "Experiment"
+        },
+        {
+          "id": "enrich:pear-qtl:s",
+          "label": "日本梨Chr07_33139082研究标记",
+          "type": "AssociationRecord"
+        },
+        {
+          "id": "enrich:pear-qtl:o",
+          "label": "蔗糖、果糖和葡萄糖关联",
+          "type": "PhenotypicAssociation"
+        }
+      ],
+      "binding_candidates": [
+        "gene",
+        "qtl",
+        "phenotype",
+        "genesys_pyrus",
+        "genesys_malus"
+      ]
+    },
+    {
+      "route_id": "color",
+      "title": "果皮着色：苹果与李独立证据",
+      "eligible_anchors": [
+        {
+          "id": "trait:果皮着色",
+          "label": "果皮着色",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:color",
+          "label": "如何研究着色差异？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "PMC1630764:s",
+          "label": "MdMYB1 转录量",
+          "type": "研究对象"
+        },
+        {
+          "id": "ext:10:s",
+          "label": "八倍体草莓FaMYB10-2等位变异",
+          "type": "研究对象"
+        },
+        {
+          "id": "ext:10:o",
+          "label": "果皮及果肉颜色自然变异",
+          "type": "观测或结果"
+        }
+      ],
+      "binding_candidates": [
+        "gene",
+        "qtl",
+        "marker",
+        "phenotype"
+      ]
+    },
+    {
+      "route_id": "nutrition",
+      "title": "苹果营养处理与品质",
+      "eligible_anchors": [
+        {
+          "id": "trait:果实酸度",
+          "label": "果实酸度",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:nutrition",
+          "label": "环境与营养是否影响品质？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "add:4:o",
+          "label": "采收果实TA降低、pH升高",
+          "type": "观测或结果"
+        },
+        {
+          "id": "enrich:mg-sugar-transcripts:o",
+          "label": "MdSOT1/3及MdSUT1/4转录上调",
+          "type": "ExpressionObservation"
+        }
+      ],
+      "binding_candidates": [
+        "phenotype",
+        "gene"
+      ]
+    },
+    {
+      "route_id": "aroma",
+      "title": "桃香气：PpAAT1与γ-癸内酯",
+      "eligible_anchors": [
+        {
+          "id": "trait:果实香气",
+          "label": "果实香气",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:aroma",
+          "label": "香气材料与分子机制如何连接？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "ext:11:s",
+          "label": "桃PpAAT1功能丧失及功能获得实验",
+          "type": "研究对象"
+        },
+        {
+          "id": "material:PMC7140946:Achutao",
+          "label": "Achutao（论文材料）",
+          "type": "论文研究材料"
+        },
+        {
+          "id": "gene:paper:PMC7140946:PpAAT1",
+          "label": "PpAAT1 · 论文基因",
+          "type": "论文基因"
+        },
+        {
+          "id": "aroma:enzyme",
+          "label": "PpAAT1酶催化活性",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "enrich:peach-aat-assay:s",
+          "label": "Fenghuayulu来源type II PpAAT1在Achutao功能试验",
+          "type": "Experiment"
+        }
+      ],
+      "binding_candidates": [
+        "genesys_prunus",
+        "qtl",
+        "marker",
+        "phenotype"
+      ]
+    },
+    {
+      "route_id": "pear",
+      "title": "梨石细胞：木质化调控",
+      "eligible_anchors": [
+        {
+          "id": "trait:石细胞",
+          "label": "石细胞",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:pear",
+          "label": "如何评价石细胞形成？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "ext:14:s",
+          "label": "梨PbrMADS1与PbrMYB169复合体",
+          "type": "研究对象"
+        },
+        {
+          "id": "pear:candidate",
+          "label": "PbrMADS1候选基因",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "pear:expression",
+          "label": "早期果实石细胞表达",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "enrich:pear-dual-silencing:s",
+          "label": "PbrMADS1与PbrMYB169共同沉默",
+          "type": "Experiment"
+        }
+      ],
+      "binding_candidates": [
+        "genesys_pyrus",
+        "qtl",
+        "marker",
+        "phenotype"
+      ]
+    },
+    {
+      "route_id": "scab",
+      "title": "苹果黑星病：抗性来源与功能",
+      "eligible_anchors": [
+        {
+          "id": "trait:黑星病抗性",
+          "label": "黑星病抗性",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:scab",
+          "label": "怎样评价抗性导入？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "PMC321776:s",
+          "label": "HcrVf2 转基因苹果",
+          "type": "研究对象"
+        },
+        {
+          "id": "scab:donor",
+          "label": "Malus floribunda 821",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "scab:locus",
+          "label": "Vf / Rvi6抗性位点",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "scab:gene",
+          "label": "HcrVf2",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "scab:marker",
+          "label": "CH-Vf1（159 bp等位型）",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "scab:pri",
+          "label": "PRI抗病育种项目",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "scab:prima",
+          "label": "Prima（育成品种）",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "enrich:vinquest-pyramid:s",
+          "label": "VINQUEST十年抗性监测",
+          "type": "MonitoringStudy"
+        }
+      ],
+      "binding_candidates": [
+        "genesys_malus",
+        "germplasm",
+        "qtl",
+        "marker",
+        "phenotype",
+        "pedigree"
+      ]
+    },
+    {
+      "route_id": "fire",
+      "title": "苹果火疫病：抗性基因与材料",
+      "eligible_anchors": [
+        {
+          "id": "trait:火疫病抗性",
+          "label": "火疫病抗性",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:fire",
+          "label": "怎样评价抗性来源？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "ext:5:s",
+          "label": "Gala Galaxy来源FB_MR5同基因转化株系C44.4.146",
+          "type": "研究对象"
+        },
+        {
+          "id": "add:17:s",
+          "label": "MbMR5在本氏烟草瞬时表达",
+          "type": "研究对象"
+        },
+        {
+          "id": "add:17:o",
+          "label": "与MrMR5不同的自激活表现",
+          "type": "观测或结果"
+        },
+        {
+          "id": "add:18:o",
+          "label": "与火疫病易感性负相关",
+          "type": "观测或结果"
+        },
+        {
+          "id": "fire:lift",
+          "label": "LIFT抗性导入研究",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "fire:parents",
+          "label": "Evereste与Idared×MR5的F1选择系",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "fire:advanced",
+          "label": "携带Fb_E或FB_MR5的高级选择系",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "fire:phenotyping",
+          "label": "跨世代火疫病抗性与单果重评价",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "enrich:fire-root-correlation:s",
+          "label": "45个M.7砧木嫁接接穗基因型",
+          "type": "StudyPopulation"
+        },
+        {
+          "id": "enrich:fire-root-correlation:o",
+          "label": "根干重与病斑长度负相关",
+          "type": "PhenotypicAssociation"
+        }
+      ],
+      "binding_candidates": [
+        "genesys_malus",
+        "germplasm",
+        "qtl",
+        "marker",
+        "phenotype",
+        "pedigree"
+      ]
+    },
+    {
+      "route_id": "cold",
+      "title": "苹果低温与干旱：生理响应",
+      "eligible_anchors": [
+        {
+          "id": "trait:胁迫耐受",
+          "label": "胁迫耐受",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:cold",
+          "label": "如何选择胁迫评价指标？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "OB-R3-00156:s",
+          "label": "MhZAT10-RNAi roots",
+          "type": "研究对象"
+        },
+        {
+          "id": "OB-R3-00157:s",
+          "label": "MhZAT10-OE roots",
+          "type": "研究对象"
+        },
+        {
+          "id": "enrich:stress-design:o",
+          "label": "联合胁迫叶片萎蔫及含水量",
+          "type": "PhysiologicalObservation"
+        }
+      ],
+      "binding_candidates": [
+        "genesys_malus",
+        "gene",
+        "phenotype",
+        "qtl"
+      ]
+    },
+    {
+      "route_id": "dormancy",
+      "title": "桃需冷量：PpDAM6原生与异源实验",
+      "eligible_anchors": [
+        {
+          "id": "trait:需冷量",
+          "label": "需冷量",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:dormancy",
+          "label": "如何研究休眠解除？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "ext:3:s",
+          "label": "345个桃材料结构变异GWAS",
+          "type": "研究对象"
+        },
+        {
+          "id": "gene:paper:PMC10469376:PpDAM6",
+          "label": "PpDAM6 · 论文基因",
+          "type": "论文基因"
+        },
+        {
+          "id": "exp:dam6:peach",
+          "label": "桃芽 PpDAM6 瞬时沉默",
+          "type": "实验处理"
+        },
+        {
+          "id": "exp:dam6:apple",
+          "label": "苹果 PpDAM6 稳定过表达",
+          "type": "异源实验处理"
+        },
+        {
+          "id": "add:8:s",
+          "label": "转基因苹果MdDAM4过表达株系",
+          "type": "研究对象"
+        },
+        {
+          "id": "add:9:s",
+          "label": "转基因苹果MdDAM4沉默株系",
+          "type": "研究对象"
+        },
+        {
+          "id": "enrich:dam4-growth:s",
+          "label": "苹果MdDAM4转基因株系M2024及沉默株系",
+          "type": "Experiment"
+        }
+      ],
+      "binding_candidates": [
+        "genesys_prunus",
+        "genesys_malus",
+        "qtl",
+        "marker",
+        "phenotype"
+      ]
+    },
+    {
+      "route_id": "root",
+      "title": "苹果砧木矮化：群体与分子研究",
+      "eligible_anchors": [
+        {
+          "id": "trait:砧木矮化",
+          "label": "砧木矮化",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:root",
+          "label": "怎样评价砧木与接穗组合？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "ext:1:s",
+          "label": "M9×Robusta5砧木群体（Braeburn接穗）",
+          "type": "研究对象"
+        },
+        {
+          "id": "ext:1:o",
+          "label": "LG5 Dw1与接穗矮化关联",
+          "type": "观测或结果"
+        },
+        {
+          "id": "add:10:s",
+          "label": "M9砧木MdARF3启动子WUSATAg缺失",
+          "type": "研究对象"
+        },
+        {
+          "id": "add:10:o",
+          "label": "与矮化砧木显著关联",
+          "type": "观测或结果"
+        },
+        {
+          "id": "add:11:s",
+          "label": "高表达ARF3的转基因烟草及苹果",
+          "type": "研究对象"
+        },
+        {
+          "id": "add:12:s",
+          "label": "MdWOX4-1与MdARF3启动子",
+          "type": "研究对象"
+        },
+        {
+          "id": "add:12:o",
+          "label": "与pMm-ARF3相互作用而非pM9-ARF3",
+          "type": "观测或结果"
+        },
+        {
+          "id": "ext:2:s",
+          "label": "欧洲梨Old Home×Louise Bonne de Jersey F1群体",
+          "type": "研究对象"
+        },
+        {
+          "id": "ext:2:o",
+          "label": "矮化和早果相关遗传区间与苹果Dw1共线",
+          "type": "观测或结果"
+        },
+        {
+          "id": "root:expression",
+          "label": "M9根中MdARF3表达较低",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "enrich:arf3-lbd:s",
+          "label": "MdARF3报告基因及调控实验",
+          "type": "Experiment"
+        },
+        {
+          "id": "enrich:arf3-lbd:o",
+          "label": "MdLBD16-2转录活性降低",
+          "type": "MolecularObservation"
+        },
+        {
+          "id": "enrich:arf3-timing:o",
+          "label": "MdARF3与MdLBD16-2时序表达差异",
+          "type": "MolecularObservation"
+        }
+      ],
+      "binding_candidates": [
+        "gene",
+        "germplasm",
+        "qtl",
+        "marker",
+        "phenotype",
+        "pedigree"
+      ]
+    },
+    {
+      "route_id": "crack",
+      "title": "裂果：水分过程与处理",
+      "eligible_anchors": [
+        {
+          "id": "trait:裂果",
+          "label": "裂果",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:crack",
+          "label": "如何评价裂果风险？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "add:16:o",
+          "label": "Ambrosia裂果降低而Fuji未见同样显著结果",
+          "type": "观测或结果"
+        },
+        {
+          "id": "enrich:crack-quality:o",
+          "label": "特定采收时间点SSC降低",
+          "type": "PhenotypicObservation"
+        }
+      ],
+      "binding_candidates": [
+        "genesys_prunus",
+        "genesys_malus",
+        "phenotype",
+        "qtl"
+      ]
+    },
+    {
+      "route_id": "fertility",
+      "title": "自交不亲和：花粉与分子研究",
+      "eligible_anchors": [
+        {
+          "id": "trait:自交不亲和",
+          "label": "自交不亲和",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:fertility",
+          "label": "如何检查亲本授粉适用性？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "OB-R3-05404:s",
+          "label": "MdD1 and S-RNase fusion constructs",
+          "type": "研究对象"
+        },
+        {
+          "id": "OB-R3-05404:o",
+          "label": "pollen tube and apple leaf fluorescence",
+          "type": "观测或结果"
+        },
+        {
+          "id": "OB-R3-06803:o",
+          "label": "10 assayed genes",
+          "type": "观测或结果"
+        },
+        {
+          "id": "ext:8:s",
+          "label": "梨研究中18个花粉特异表达SFBB",
+          "type": "研究对象"
+        },
+        {
+          "id": "ext:8:o",
+          "label": "8个与至少一个非自身S-RNase相互作用",
+          "type": "观测或结果"
+        },
+        {
+          "id": "ext:13:s",
+          "label": "甜樱桃Lapins SFB4′四碱基缺失",
+          "type": "研究对象"
+        },
+        {
+          "id": "ext:13:o",
+          "label": "提前终止导致蛋白缩短",
+          "type": "观测或结果"
+        },
+        {
+          "id": "enrich:sgenotyping:s",
+          "label": "86个红肉/白肉苹果杂种及亲本S基因分型",
+          "type": "StudyPopulation"
+        },
+        {
+          "id": "enrich:sgenotyping:o",
+          "label": "16个S等位基因及系谱核查",
+          "type": "BreedingEvidence"
+        }
+      ],
+      "binding_candidates": [
+        "germplasm",
+        "genesys_malus",
+        "genesys_prunus",
+        "marker",
+        "pedigree"
+      ]
+    },
+    {
+      "route_id": "seedless",
+      "title": "葡萄无籽性遗传研究",
+      "eligible_anchors": [
+        {
+          "id": "trait:无籽性",
+          "label": "无籽性",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:seedless",
+          "label": "怎样研究种子败育？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "ext:9:s",
+          "label": "葡萄VviAGL11 Arg197Leu变异",
+          "type": "研究对象"
+        },
+        {
+          "id": "enrich:grape-resequence:s",
+          "label": "124个葡萄品种靶向重测序",
+          "type": "StudyPopulation"
+        },
+        {
+          "id": "enrich:grape-resequence:o",
+          "label": "VviAGL11 Arg197Leu与种子败育关联",
+          "type": "PhenotypicAssociation"
+        },
+        {
+          "id": "enrich:grape-marker:s",
+          "label": "VviAGL11标记优化与验证研究",
+          "type": "MarkerValidation"
+        }
+      ],
+      "binding_candidates": [
+        "genesys_vitis",
+        "qtl",
+        "marker",
+        "phenotype"
+      ]
+    },
+    {
+      "route_id": "size",
+      "title": "苹果果形：REFPOP遗传定位",
+      "eligible_anchors": [
+        {
+          "id": "trait:果实大小与形状",
+          "label": "果实大小与形状",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:size",
+          "label": "如何识别候选遗传区间？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "add:13:s",
+          "label": "苹果REFPOP 355个基因型、三年果实形态数据",
+          "type": "研究对象"
+        },
+        {
+          "id": "add:13:o",
+          "label": "59个与大小或形状关联的SNP",
+          "type": "观测或结果"
+        },
+        {
+          "id": "add:14:s",
+          "label": "Chr11约9.7kb单倍型块",
+          "type": "研究对象"
+        },
+        {
+          "id": "add:14:o",
+          "label": "MdOFP17和MdOFP4被提出为候选",
+          "type": "观测或结果"
+        },
+        {
+          "id": "enrich:refpop-hap:s",
+          "label": "REFPOP果形AX-115327898/AX-115327900",
+          "type": "AssociationRecord"
+        },
+        {
+          "id": "enrich:refpop-hap:o",
+          "label": "9.7 kb单倍型块及果形差异",
+          "type": "PhenotypicAssociation"
+        },
+        {
+          "id": "enrich:refpop-expr:s",
+          "label": "Skovfoged与Grand’mere等三基因型RNA-seq",
+          "type": "Experiment"
+        },
+        {
+          "id": "enrich:refpop-expr:o",
+          "label": "OFP候选基因差异表达",
+          "type": "ExpressionObservation"
+        }
+      ],
+      "binding_candidates": [
+        "gene",
+        "qtl",
+        "marker",
+        "phenotype",
+        "genesys_malus"
+      ]
+    },
+    {
+      "route_id": "chandler",
+      "title": "草莓Chandler：杂交育成与实测性状",
+      "eligible_anchors": [
+        {
+          "id": "question:chandler",
+          "label": "从真实育成记录到后代评价如何追踪？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "pedigree:PI660777:Douglas",
+          "label": "Douglas（来源亲本名称）",
+          "type": "系谱材料名称"
+        },
+        {
+          "id": "cross:GRIN:PI660777",
+          "label": "Chandler育成杂交（1977）",
+          "type": "育种事件"
+        },
+        {
+          "id": "pedigree:PI660777:Cal72.361-105 (C55)",
+          "label": "Cal72.361-105 (C55)（来源亲本名称）",
+          "type": "系谱材料名称"
+        },
+        {
+          "id": "accession:PI660777",
+          "label": "Chandler · PI 660777",
+          "type": "种质登录记录"
+        },
+        {
+          "id": "T5.1",
+          "label": "杂交育种",
+          "type": "知识入口"
+        },
+        {
+          "id": "obs:PI660777:FRAGARIA.Mathey.Finn.Phenotyping.2013:未登记库存:STRAWBERRY_TSS",
+          "label": "草莓折光法可溶性固形物 · 5.3",
+          "type": "表型观测"
+        },
+        {
+          "id": "trait:草莓可溶性固形物",
+          "label": "草莓可溶性固形物",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "taxon:Fragaria_×ananassa",
+          "label": "Fragaria ×ananassa",
+          "type": "物种"
+        },
+        {
+          "id": "inst:corvallis",
+          "label": "USDA National Clonal Germplasm Repository",
+          "type": "保存机构"
+        },
+        {
+          "id": "var:GRIN:STRAWBERRY_TSS",
+          "label": "草莓折光法可溶性固形物",
+          "type": "观测变量"
+        },
+        {
+          "id": "study:FRAGARIA.Mathey.Finn.Phenotyping.2013",
+          "label": "GRIN草莓表型研究2013",
+          "type": "试验记录"
+        }
+      ],
+      "binding_candidates": [
+        "germplasm",
+        "genesys_fragaria",
+        "pedigree",
+        "phenotype"
+      ]
+    },
+    {
+      "route_id": "peachdata",
+      "title": "桃Red Haven：种质与品质观测",
+      "eligible_anchors": [
+        {
+          "id": "trait:果实酸度",
+          "label": "果实酸度",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:peachdata",
+          "label": "真实种质是否具备品质评价数据？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "accession:PI673774",
+          "label": "Red Haven · PI 673774",
+          "type": "种质登录记录"
+        },
+        {
+          "id": "obs:PI673774:PEACH.CHAR.WEO.2016:DPRU_3053_0000C_PL:BRIX",
+          "label": "果汁可溶性固形物 · 10.6",
+          "type": "表型观测"
+        },
+        {
+          "id": "obs:PI673774:PEACH.CHAR.WEO.2016:DPRU_3053_0000C_PL:TA",
+          "label": "采收时可滴定酸 · 00.66",
+          "type": "表型观测"
+        },
+        {
+          "id": "obs:PI673774:PEACH.CHAR.WEO.2016:DPRU_3053_0000C_PL:RATIO",
+          "label": "BRIX/酸比 · 016.07",
+          "type": "表型观测"
+        },
+        {
+          "id": "obs:PI673774:PEACH.CHAR.WEO.2016:DPRU_3053_0000C_PL:WEIGHT",
+          "label": "平均果重 · 181.46",
+          "type": "表型观测"
+        },
+        {
+          "id": "obs:PI673774:PEACH.CHAR.WEO.2016:DPRU_3053_0000C_PL:BLOOM",
+          "label": "90%花开放日期 · 2/26/2016",
+          "type": "表型观测"
+        },
+        {
+          "id": "obs:PI673774:PEACH.CHAR.WEO.2016:DPRU_3053_0000C_PL:RIPE",
+          "label": "首果成熟日期 · 6/22/2016",
+          "type": "表型观测"
+        },
+        {
+          "id": "enrich:peach-map:s",
+          "label": "桃SLAF-seq高密度连锁图谱",
+          "type": "StudyPopulation"
+        },
+        {
+          "id": "enrich:peach-map:o",
+          "label": "12类果实性状研究的90个QTL",
+          "type": "GeneticStudyResult"
+        }
+      ],
+      "binding_candidates": [
+        "genesys_prunus",
+        "germplasm",
+        "phenotype",
+        "qtl",
+        "marker"
+      ]
+    },
+    {
+      "route_id": "mab",
+      "title": "真实育种应用：苹果与桃标记辅助育种试点",
+      "eligible_anchors": [
+        {
+          "id": "trait:果实酸度",
+          "label": "果实酸度",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "trait:果实硬度",
+          "label": "果实硬度",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "trait:黑星病抗性",
+          "label": "黑星病抗性",
+          "type": "TraitTopic"
+        },
+        {
+          "id": "question:mab",
+          "label": "如何在实际育种群体使用DNA标记？",
+          "type": "ResearchQuestion"
+        },
+        {
+          "id": "mab:apple",
+          "label": "FruitBreedomics苹果试点",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "mab:peach",
+          "label": "FruitBreedomics桃试点",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "mab:seedlings",
+          "label": "苹果试点：逾5000株中识别89株",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "mab:peachD",
+          "label": "桃低酸D位点SNP标记",
+          "type": "StudyScopedObject"
+        },
+        {
+          "id": "enrich:mab-validation:s",
+          "label": "FruitBreedomics苹果和桃育种试点",
+          "type": "BreedingStudy"
+        }
+      ],
+      "binding_candidates": [
+        "germplasm",
+        "qtl",
+        "marker",
+        "phenotype",
+        "pedigree"
+      ]
+    }
+  ],
+  "mapping_fields": {
+    "mapping_id": "unique local reviewed id",
+    "route_id": "one route id",
+    "anchor_id": "exact existing route node id",
+    "binding": "approved enabled binding",
+    "key": "actual complete composite key object from query response",
+    "source_version": "exact returned record source_version",
+    "relation": "REVIEWED_RESEARCH_CONTEXT",
+    "status": "PENDING until owner review",
+    "scope": "taxon/assembly/observation/material and reason relevant to route",
+    "provenance_ref": "actual source identity and relevance evidence",
+    "approval_ref": "review artifact",
+    "approved_by": "actual reviewer"
+  }
+}

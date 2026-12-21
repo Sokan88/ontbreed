@@ -1,0 +1,66 @@
+{
+  "scope": "Chromium actual HTML via set_content; no production server",
+  "tests": [
+    {
+      "test": "actual HTML and default compact research network",
+      "status": "PASS"
+    },
+    {
+      "test": "initial acid route dossier",
+      "status": "PASS"
+    },
+    {
+      "test": "same group dimmed",
+      "status": "PASS"
+    },
+    {
+      "test": "shared trait route chooser",
+      "status": "PASS"
+    },
+    {
+      "test": "choose other shared path",
+      "status": "PASS"
+    },
+    {
+      "test": "compact path only",
+      "status": "PASS"
+    },
+    {
+      "test": "action returns actual record count",
+      "status": "PASS"
+    },
+    {
+      "test": "workflow edge filter",
+      "status": "PASS"
+    },
+    {
+      "test": "export research dossier and actual tables",
+      "status": "PASS"
+    },
+    {
+      "test": "actual table rendered with cells",
+      "status": "PASS"
+    },
+    {
+      "test": "entity search resolves",
+      "status": "PASS"
+    },
+    {
+      "test": "offline production honest block",
+      "status": "PASS"
+    },
+    {
+      "test": "offline approved overlay blocked",
+      "status": "PASS"
+    },
+    {
+      "test": "scale view labels",
+      "status": "PASS"
+    },
+    {
+      "test": "zero page errors",
+      "status": "PASS"
+    }
+  ],
+  "page_errors": []
+}

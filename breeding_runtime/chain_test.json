@@ -1,0 +1,61 @@
+{
+  "scope": "schema, source-reference integrity, query and anti-inference regression; not independent full scientific validation",
+  "tests": [
+    {
+      "test": "unique ids",
+      "status": "PASS"
+    },
+    {
+      "test": "all link endpoints exist",
+      "status": "PASS"
+    },
+    {
+      "test": "non-workflow source records resolve",
+      "status": "PASS"
+    },
+    {
+      "test": "no automatic inference or authority",
+      "status": "PASS"
+    },
+    {
+      "test": "routes complete references",
+      "status": "PASS"
+    },
+    {
+      "test": "shared acid node routes",
+      "status": "PASS"
+    },
+    {
+      "test": "Ma1 linked to actual study and separate workflow",
+      "status": "PASS"
+    },
+    {
+      "test": "scab source and marker caveat",
+      "status": "PASS"
+    },
+    {
+      "test": "dormancy separate native and heterologous",
+      "status": "PASS"
+    },
+    {
+      "test": "no sugar/SSC equivalence",
+      "status": "PASS"
+    },
+    {
+      "test": "action produces records and explicit gaps",
+      "status": "PASS"
+    },
+    {
+      "test": "missing route does not invent",
+      "status": "PASS"
+    },
+    {
+      "test": "unknown operation blocked",
+      "status": "PASS"
+    },
+    {
+      "test": "preserved legacy objects and links",
+      "status": "PASS"
+    }
+  ]
+}

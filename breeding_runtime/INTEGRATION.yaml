@@ -1,0 +1,109 @@
+project: OntBreeding
+revision: breeding_mechanism_network_enriched_2026-12-10
+status: REFERENCE_IMPLEMENTATION_OWNER_PENDING
+preserve:
+  legacy_path: legacy/index.html
+  legacy_graph: legacy/graph.json
+  production_db: read_only
+  frozen_evaluation_protocols: true
+  host_agent_controller: existing_Harness
+main:
+  graph: breeding_graph.json
+  primary_axis: breeding_objective
+  secondary_axis: multiscale_research
+  return_axis: breeding_application
+  stages:
+  - breeding_objective
+  - material_method_question
+  - phenotype
+  - physiology
+  - biochemistry_cell
+  - molecular_function
+  - genetics
+  - application_action
+  route_is_proof: false
+  no_automatic_inference: true
+  authoritative_release: false
+relations:
+  workflow: navigation_or_research_action_not_fact
+  study: source_scoped_research_report_or_interpretation
+  database: actual_source_record
+  reference: explicit_reference_context
+  require_nonworkflow_source: true
+  require_scope_for_experimental_inference: true
+  prohibit:
+  - name_as_identity
+  - orthology_as_identity
+  - statistical_association_as_causality
+  - path_as_proof
+  - unresolved_as_negative_fact
+frontend:
+  node_click: highlight_route_memberships_and_dim_others
+  shared_node: list_all_related_routes_in_sidebar
+  route_click: highlight_exact_route_and_switch_group
+  compact_toggle: isolate_route
+  fact_filter: hide_workflow_edges
+  edge_click: show_actual_statement_source_scope_locator_limits
+  action_execute: deterministic_evidence_gap_query
+  export: exact_route_context
+  production_panel: separate_read_only_projection_and_reviewed_route_overlay
+  auto_merge_production: false
+  reviewed_context_overlay: true
+api:
+  module: host_chain.mjs
+  get:
+  - /breeding_ui
+  - /breeding_legacy
+  post: /breeding_data
+  operations:
+  - routes
+  - resolve
+  - object
+  - edge
+  - route
+  - evaluate
+  - production
+  - route_projection
+  production_operations:
+  - validate
+  - query
+  - neighbors
+  runtime_authentication: existing_authenticated_local_Harness_boundary
+  allow_arbitrary_SQL: false
+  allow_browser_filesystem_path: false
+  model_token: host_owned
+production:
+  adapter: legacy/production_adapter.py
+  snapshot_script: legacy/snapshot_db.py
+  bindings_template: legacy/bindings.template.json
+  default_enabled: false
+  identity_mapping: owner_reviewed_crosswalk_required
+  route_membership: explicit_scope_checked
+  source_version_and_snapshot_hash_required: true
+  legal_coordinates: separate_interval_provider_required
+  production_dynamic_graph_merge: REVIEWED_CONTEXT_OVERLAY_IMPLEMENTED_FIXTURE_TESTED
+  production_database_test: NOT_TESTED
+  host_agent_test: NOT_TESTED
+  avoid_new_agent: true
+  route_mappings_template: route_mappings.template.json
+  onboarding: prepare_integration.py
+  registry_env: ONTBREED_GRAPH_ROUTE_MAPPINGS
+  context_relation: REVIEWED_RESEARCH_CONTEXT
+  context_relation_is_identity_or_cause: false
+  actual_identity_merge: NOT_IMPLEMENTED
+  qtl_interval_provider: NOT_IMPLEMENTED
+  owner_approval_required: true
+acceptance:
+  require_actual_record_trace: true
+  require_original_sources: true
+  require_independent_scientific_review: true
+  forbid_node_count_as_scientific_validation: true
+  tests:
+  - test_chain.mjs
+  - test_browser.py
+  - legacy/test_production.py
+  - test_projection.mjs
+  - legacy/test_browser_network.py
+  - prepare_integration.py
+  preserve_frozen_96_questions: true
+  never_promote_candidate_automatically: true

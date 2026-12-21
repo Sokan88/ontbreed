@@ -1,0 +1,99 @@
+{
+  "dataset_id": "gdr_qtl_apple",
+  "resource_id": "gdr_qtl_apple",
+  "name": "GDR 苹果 QTL/GWAS（GDDH13 v1.1 坐标子集）",
+  "version": "gdr-export-2026-12-09-r28",
+  "provides": [
+    "qtl",
+    "gwas",
+    "genomic_interval",
+    "qtl_interval_gene_query"
+  ],
+  "requires": [
+    "gddh13_annotation"
+  ],
+  "source": {
+    "official_portal": "GDR / Genome Database for Rosaceae, QTL/GWAS export",
+    "file_name": "gdr_qtl_gwas_all_rosaceae.tsv",
+    "expected_sha256": "2e347d05c885b3e23a5d84245c71376162fe5cbf4077a2c63c0cef8a0eaa2360",
+    "bytes": 16923172,
+    "redistribution": "DENY"
+  },
+  "acquisition": {
+    "source": "GDR QTL/GWAS export (user obtains the file directly)",
+    "note": "Only Malus x domestica rows explicitly labelled GDDH13 v1.1 with ChrNN:start..end are imported. Other assemblies are skipped, never coerced."
+  },
+  "license": {
+    "mode": "user_attestation",
+    "record_required": true,
+    "permission": {
+      "acquire": "USER_ACTION",
+      "local_research": "UNVERIFIED",
+      "cache": "UNVERIFIED",
+      "derivative_database": "UNVERIFIED",
+      "redistribute": "DENY",
+      "external_model_transfer": "DENY",
+      "service_provision": "DENY"
+    },
+    "note": "Local research subset only; no redistribution, service or model-transfer right is granted."
+  },
+  "parser": "gdr_qtl_tsv",
+  "tables": [
+    "apple_qtl"
+  ],
+  "indexes": [
+    {
+      "name": "idx_apple_qtl_chr_pos",
+      "table": "apple_qtl",
+      "columns": [
+        "chr",
+        "start",
+        "end"
+      ]
+    },
+    {
+      "name": "idx_apple_qtl_trait",
+      "table": "apple_qtl",
+      "columns": [
+        "trait"
+      ]
+    }
+  ],
+  "scientific_objects": [
+    "QTLRecord",
+    "AssociationRecord",
+    "GenomicLocation"
+  ],
+  "dependent_actions": [
+    "qtl_interval_genes"
+  ],
+  "validation": {
+    "expected_counts": {
+      "apple_qtl": 9035
+    },
+    "assembly_required": "GDDH13 v1.1",
+    "coordinate_policy": "ChrNN:start..end only",
+    "unique_qtl_id": true,
+    "positional_overlap_not_causal": true,
+    "assembly_id": "GDDH13_v1.1",
+    "coordinate_system": "GDDH13_v1.1",
+    "genome_label_exact": "Malus x domestica GDDH13 v1.1 Whole Genome Assembly & Annotation"
+  },
+  "status": "EXECUTABLE_TESTED",
+  "assembly": {
+    "assembly_id": "GDDH13_v1.1",
+    "name": "GDDH13 v1.1",
+    "taxon": "Malus x domestica",
+    "coordinate_system": "GDDH13_v1.1",
+    "identity_source": "GDR GDDH13 v1.1 gene models and QTL rows explicitly labelled GDDH13 v1.1",
+    "note": "Exact registry identity is used by scientific actions; a genome string on one record is provenance, not proof of assembly equality."
+  },
+  "coverage": {
+    "installed_rows": 9035,
+    "declared_all_rosaceae_rows": 32656,
+    "scope": "apple rows only; not the full Rosaceae QTL table",
+    "state": "PARTIAL_SUBSET"
+  },
+  "tested_at": "2026-12-11",
+  "test_evidence": "release_audit/resource_manager_evidence.json (local read-only evidence)"
+}

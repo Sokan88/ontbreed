@@ -1,0 +1,11 @@
+{
+  "schema": "ontbreed.product-live.resource-plan/1",
+  "resources": [
+    {
+      "resource_id": "phenotype_apple_bundle",
+      "source": "",
+      "license_record": "",
+      "license_sha256": ""
+    }
+  ]
+}

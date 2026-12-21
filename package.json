@@ -1,0 +1,103 @@
+{
+  "name": "dsh-ontbreed-v2",
+  "version": "3.0.0-rc.7",
+  "private": false,
+  "description": "OntBreeding v2.0 — DSH 果树育种科研工作台：左侧栏入口 + 四视图工作台（科学研究/本体图谱/种质与数据/文献与证据），同源只读数据 API 读取本地知识包与下载资产。Harness 是唯一 Agent Controller，插件不持模型 key、不做第二 Agent 循环。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "data-query.py",
+    "build_engine.py",
+    "build_gene_annot.py",
+    "mappings.json",
+    "zh_aliases.json",
+    "locale",
+    "icon.svg",
+    "pack_publish",
+    "etl",
+    "scripts",
+    "resource_manager",
+    "data_recipes",
+    "installers",
+    "runtime_data_loader.js",
+    "network_runtime/production_adapter.py",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "engine",
+    "registry",
+    "tests",
+    "network_runtime/dynamic_network.py",
+    "release_audit/research_routes.json",
+    "release_audit/RESOURCE_IMPLEMENTATION_MATRIX_R28.md",
+    "release_audit/R28_HOST_AGENT_ANSWER.md",
+    "release_audit/R28_PROVIDER_BINDING.json",
+    "baseline",
+    "ci_workflows",
+    "release_audit/feature_inventory.json",
+    "breeding_runtime/data",
+    "breeding_runtime/route_dossiers.json",
+    "breeding_runtime/breeding_graph.json",
+    "breeding_runtime/route_mappings.template.json",
+    "breeding_runtime/bindings.template.json",
+    "network_runtime/p7r_recovery.mjs",
+    "workbench_runtime/p7b4c_panel.template.js",
+    "workbench_runtime/p7b5b_dispatch.mjs",
+    "workbench_runtime/p7b5b2_cycle.mjs",
+    "workbench_runtime/p7b5b3_public.mjs",
+    "public_research_tools/index.js",
+    "public_research_tools/package.json",
+    "network_runtime/index_decoupled.html",
+    "breeding_runtime/index_decoupled.html",
+    "install.ps1",
+    "doctor.ps1",
+    "requirements.txt",
+    "workbench_runtime/product_live.mjs",
+    "manifests/data_complete_default.json",
+    "workbench_runtime/data_complete.mjs",
+    "default_data",
+    "manifests/dc_zenodo.json",
+    "default_genotype",
+    "manifests/dc_refpop_plink.json",
+    "workbench_runtime/full_asset.mjs",
+    "manifests/full_asset_display.template.json",
+    "manifests/full_asset_probes.template.json",
+    "manifests/full_asset_plan.template.json",
+    "workbench_runtime/psas.mjs",
+    "data"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sokan88/ontbreed.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sokan88/ontbreed/issues"
+  },
+  "homepage": "https://github.com/Sokan88/ontbreed#readme"
+}

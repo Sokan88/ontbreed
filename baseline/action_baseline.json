@@ -1,0 +1,163 @@
+{
+  "schema": "ontbreed.action_baseline.v1",
+  "generated_at": "2026-12-11T17:30:00+0800",
+  "source": {
+    "path": "engine/action_registry.py",
+    "sha256": "95a40d2701088da7d6a4a7a0c451345bf63f365ab37afe7b5fad0a646d903726",
+    "bytes": 7300
+  },
+  "actions_total": 14,
+  "actions": [
+    {
+      "id": "assess_backcross_applicability",
+      "required_conditions": [
+        "material_identity",
+        "target_population",
+        "phenotype_comparability",
+        "marker_utility",
+        "assembly_compatibility"
+      ],
+      "optional_conditions": [
+        "genetic_evidence"
+      ],
+      "caller_override": "forbidden",
+      "description": "回交适用性：需身份、群体、表型可比、标记效用、组装一致；缺一即 UNKNOWN/NEEDS_INFO"
+    },
+    {
+      "id": "assess_breeding_evidence",
+      "required_conditions": [
+        "material_identity",
+        "trait_definition",
+        "phenotype_comparability",
+        "genetic_evidence"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "综合材料/表型/遗传/文献的育种适用性；候选≠优良亲本"
+    },
+    {
+      "id": "assess_material_suitability",
+      "required_conditions": [
+        "material_identity",
+        "target_population",
+        "phenotype_comparability"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "具体材料的研究适用性"
+    },
+    {
+      "id": "assess_research_lead",
+      "required_conditions": [
+        "research_lead_gate"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "科研线索可用性（不得用于规则）"
+    },
+    {
+      "id": "compare_measurements",
+      "required_conditions": [
+        "phenotype_comparability"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "跨来源数值可比性"
+    },
+    {
+      "id": "compare_study_materials",
+      "required_conditions": [
+        "trait_definition",
+        "estimator_semantics",
+        "unit_status",
+        "study_scope",
+        "phenotype_comparability"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "同一研究范围内材料比较；不得跨来源合并"
+    },
+    {
+      "id": "evaluate_marker_utility",
+      "required_conditions": [
+        "marker_utility",
+        "target_population"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "标记选择效用（定位≠效用）"
+    },
+    {
+      "id": "inspect_material_pedigree",
+      "required_conditions": [
+        "material_identity",
+        "pedigree_scope"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "系谱/亲本查询；查不到≠不存在"
+    },
+    {
+      "id": "investigate_identity",
+      "required_conditions": [
+        "material_identity"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "实体身份调查（允许 UNRESOLVED）"
+    },
+    {
+      "id": "locate_candidates",
+      "required_conditions": [
+        "assembly_compatibility"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "同组装区间→候选"
+    },
+    {
+      "id": "resolve_study_material",
+      "required_conditions": [
+        "study_scope",
+        "identity_scope"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "研究内材料身份（不强制跨库护照映射）"
+    },
+    {
+      "id": "retrieve_trait_estimates",
+      "required_conditions": [
+        "target_population",
+        "trait_definition",
+        "source_scope"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "检索指定研究群体/来源的表型估计记录（区分观测与估计）"
+    },
+    {
+      "id": "retrieve_trait_records",
+      "required_conditions": [
+        "target_population",
+        "phenotype_comparability"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "按性状/群体检索真实记录"
+    },
+    {
+      "id": "summarize_trait_distribution",
+      "required_conditions": [
+        "target_population",
+        "trait_definition",
+        "estimator_semantics",
+        "unit_status"
+      ],
+      "optional_conditions": [],
+      "caller_override": "forbidden",
+      "description": "分布/缺失/分位数；单位未证实时只做相对描述"
+    }
+  ],
+  "caller_override_forbidden": true
+}

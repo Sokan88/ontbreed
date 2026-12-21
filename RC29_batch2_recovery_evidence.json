@@ -1,0 +1,114 @@
+{
+  "literature": {
+    "tables": [
+      "literature_source_legacy",
+      "literature_edge_legacy",
+      "literature_source_rebuilt",
+      "literature_source_locator_v2",
+      "literature_edge_rebuilt",
+      "literature_rebuild_comparison"
+    ],
+    "counts": {
+      "literature_source_legacy": 491,
+      "literature_edge_legacy": 1734,
+      "literature_source_rebuilt": 1267,
+      "literature_source_locator_v2": 2080,
+      "literature_edge_rebuilt": 66,
+      "literature_rebuild_comparison": 11
+    },
+    "stats": {
+      "legacy_edges": 1734,
+      "rebuilt_edges": 66,
+      "common_source_qualified_keys": 66,
+      "legacy_only_qualified": 1667,
+      "rebuilt_only": 0,
+      "legacy_identity_unmatched": 1,
+      "shared_keys_different_evidence_text": 49,
+      "bare_id_collisions": 1,
+      "metadata_doi_conflicts": 0,
+      "legacy_source_rows": 491,
+      "rebuilt_source_rows": 1267
+    },
+    "cache_hits": {
+      "europepmc_abstract_all": 424,
+      "europepmc_missing_16": 16,
+      "europepmc_cache": 60,
+      "europepmc_cache_expand": 1580
+    },
+    "semantic_status": "legacy_unreviewed_and_rebuilt_cooccurrence_only"
+  },
+  "literature_validation": {
+    "status": "OK",
+    "semantic_status": "cooccurrence_not_claim",
+    "legacy_build_reproducibility": "PARTIAL"
+  },
+  "marker": {
+    "tables": [
+      "marker_bridge_record",
+      "marker_bridge_evidence"
+    ],
+    "counts": {
+      "marker_bridge_record": 28780,
+      "marker_bridge_evidence": 269
+    },
+    "stats": {
+      "UNRESOLVED_SAMPLE": 18196,
+      "UNIQUE_POSITION_CANDIDATE": 83,
+      "LEGACY_POSITION_DISAGREES": 25,
+      "CONFLICTED_POSITION_CANDIDATES": 1,
+      "OUT_OF_SCOPE_TAXON": 10475
+    },
+    "by_dataset": {
+      "howard2021_genotype_B": {
+        "UNRESOLVED_SAMPLE": 10245,
+        "UNIQUE_POSITION_CANDIDATE": 38,
+        "LEGACY_POSITION_DISAGREES": 11,
+        "CONFLICTED_POSITION_CANDIDATES": 1
+      },
+      "vanderzande_8k": {
+        "UNRESOLVED_SAMPLE": 2056,
+        "UNIQUE_POSITION_CANDIDATE": 30,
+        "LEGACY_POSITION_DISAGREES": 9
+      },
+      "crump_seedling": {
+        "OUT_OF_SCOPE_TAXON": 3302
+      },
+      "crump_combined": {
+        "OUT_OF_SCOPE_TAXON": 3234
+      },
+      "niab_apple": {
+        "UNRESOLVED_SAMPLE": 5895,
+        "UNIQUE_POSITION_CANDIDATE": 15,
+        "LEGACY_POSITION_DISAGREES": 5
+      },
+      "peach_fq_daSilvaLinge2021": {
+        "OUT_OF_SCOPE_TAXON": 3939
+      }
+    },
+    "legacy_resolved": 12464,
+    "sample_only": true,
+    "approved_identity_count": 0,
+    "semantic_status": "position_candidate_not_identity_or_marker_utility"
+  },
+  "table_hashes": {
+    "literature_source_legacy": "c1e12ecf23eed7ac0ea1e1a745a4dbfe9e13cd6abe205ba7e43b7ef9e8f3174c",
+    "literature_edge_legacy": "11110e3dfefe3bf6a1c970a98e074a39eb88be51e24800c2f3a5e33082a5291f",
+    "literature_source_rebuilt": "a6ba9698dc4e929524c7245a9885215c1a5abcf5a5966aaab9e35f3ae47459b8",
+    "literature_source_locator_v2": "31c95462e0b16075d1d55eb8fa3a2186f91fd0dda86a24286d66c1941c227df8",
+    "literature_edge_rebuilt": "bb40eb5945088b80f2f5b66bd7ddb56c961f9edddcc21dc0b21567cb2a01b188",
+    "literature_rebuild_comparison": "1e9244ebf1fb7d16ebe310de5d8ce67142c6fcea3cc42bf3a05a603286fe291f",
+    "marker_bridge_record": "dfddc1f62efe20eabc53466fd1f4b2b304c8834e5fda7f8d5c2b333e93bc8271",
+    "marker_bridge_evidence": "8a94384484937d1d885b162aa810d0d6e2b6ef047bb72c6f22bc740e3c3104cf"
+  },
+  "repeat_identical": true,
+  "status": "PASS_STAGING_PARSE_NOT_ACTIVATED",
+  "sample_bridge_not_full_coverage": true,
+  "batch2_manifest_sha256_matches": 617,
+  "synthetic_unit_tests_passed": 3,
+  "real_resource_activation": "NOT_TESTED",
+  "full_marker": "NOT_TESTED",
+  "real_ppi": "NOT_TESTED",
+  "host": "NOT_TESTED",
+  "source_zip_commit": "653366b",
+  "batch2_sha256": "2accc6350ee030fbdf125e2b65b2e536c25948eed9e748f04422eca657d3b34f"
+}

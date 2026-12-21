@@ -1,0 +1,927 @@
+{
+  "dataset_id": "literature_fulltext",
+  "resource_id": "literature_fulltext",
+  "name": "Europe PMC OA JATS 全文（本地元数据）",
+  "version": "europepmc-jats-2026-12-11-6b-f93f01ea7e3e",
+  "dataset_version": "6B scoped derivative; original preserved",
+  "provides": [
+    "publication",
+    "fulltext_locator",
+    "jats_document_metadata"
+  ],
+  "requires": [],
+  "source": {
+    "official_portal": "Europe PMC open-access subset, JATS XML",
+    "file_name": "fulltext_subset",
+    "expected_sha256": "f93f01ea7e3e9695482615962cfdbcd413224591c44d43269ff5676f98d3daf5",
+    "bytes": 26568834,
+    "redistribution": "NOT_CLEARED",
+    "original_expected_sha256": "6f8e6f3506c08ea3ff307b9c6b8aa0c8f4f6d017bc6e25cfcf193f0842ea0f8d"
+  },
+  "acquisition": {
+    "source": "Europe PMC OA JATS XML files already present in the user's local data directory",
+    "official_portal": "Europe PMC",
+    "file_name": "fulltext_subset",
+    "expected_sha256": "f93f01ea7e3e9695482615962cfdbcd413224591c44d43269ff5676f98d3daf5",
+    "note": "The directory hash pins the exact file set and every file content; it does not grant redistribution rights."
+  },
+  "license": {
+    "mode": "user_attestation",
+    "record_required": true,
+    "permission": {
+      "acquire": "USER_ACTION",
+      "local_research": "UNVERIFIED",
+      "cache": "UNVERIFIED",
+      "derivative_database": "UNVERIFIED",
+      "redistribute": "DENY",
+      "external_model_transfer": "DENY",
+      "service_provision": "DENY"
+    },
+    "note": "Typed record must attest lawful local access. Article-level licences remain unverified; no redistribution, service or model transfer."
+  },
+  "parser": "literature_jats_dir",
+  "tables": [
+    "literature_fulltext"
+  ],
+  "indexes": [
+    {
+      "name": "idx_literature_fulltext_pmid",
+      "table": "literature_fulltext",
+      "columns": [
+        "pmid"
+      ]
+    }
+  ],
+  "scientific_objects": [
+    "Publication",
+    "JatsPassageLocator"
+  ],
+  "dependent_actions": [
+    "literature_passages"
+  ],
+  "does_not_import": [
+    "claim extraction",
+    "causal assertion",
+    "article licence clearance"
+  ],
+  "validation": {
+    "expected_counts": {
+      "literature_fulltext": 168
+    },
+    "unique_pmcid": true,
+    "file_hash_checked": true,
+    "document_metadata_not_claim": true
+  },
+  "status": "LOCAL_REVIEWED_SUBSET",
+  "license_ack_optional": false,
+  "tested_at": "2026-12-11",
+  "test_evidence": "release_audit/resource_manager_evidence.json (local read-only evidence)",
+  "rc29_6b_scope": {
+    "kind": "article_subset",
+    "original_source_sha256": "6f8e6f3506c08ea3ff307b9c6b8aa0c8f4f6d017bc6e25cfcf193f0842ea0f8d",
+    "files": [
+      {
+        "file": "PMC10059968.xml",
+        "sha256": "73f7e4aa78c0453e454720bf8df17723ef5000f446a7e025358e170c6e3df9f6"
+      },
+      {
+        "file": "PMC10096972.xml",
+        "sha256": "bb7bb746ebfd97bccbdb66815c0427f4616ecfbb4ad963b585c637d30e545e95"
+      },
+      {
+        "file": "PMC10178675.xml",
+        "sha256": "d25e7ed9fd9a98477f23fdbae99b0001254584dc25c0730bdee36a8f464863ec"
+      },
+      {
+        "file": "PMC10243991.xml",
+        "sha256": "7342e4572ddbc611488631e9b49487387e38d1516efd45c12b6f098c899ece74"
+      },
+      {
+        "file": "PMC10282597.xml",
+        "sha256": "77890232c12e06eb31e5d747a72929928dc72f0ed2d528d9aa12a657b3325c4c"
+      },
+      {
+        "file": "PMC10299637.xml",
+        "sha256": "17d193ab58110b016df16ca8af2b27b7226fa8a733ba51f172c0f7018689e301"
+      },
+      {
+        "file": "PMC10303899.xml",
+        "sha256": "2a37099d5a4754b23e6c200b906e861f7d9cfd18be551258ba6c76e68af73924"
+      },
+      {
+        "file": "PMC10315272.xml",
+        "sha256": "6919de377f386491e57c5439e244def9135d8b30a3cad9e2af95e0e3137c5de3"
+      },
+      {
+        "file": "PMC10421076.xml",
+        "sha256": "dee4e166a38ec04f8b7dae2c4a13d44cca4334c50e957c90a5111a38c579e88b"
+      },
+      {
+        "file": "PMC10453866.xml",
+        "sha256": "f5e6999625e4e19e9f03c11d6a5b683566b47281d2363d14781fcf38dea413f5"
+      },
+      {
+        "file": "PMC10707722.xml",
+        "sha256": "28ab9e877d802d81e7aff6a36d227a842110fdaa0af89aebe94c0a4970d051fc"
+      },
+      {
+        "file": "PMC10873579.xml",
+        "sha256": "487a8142bf3da469913d1a777a2fdfd4e8c73640019d5981815b4c5f4a2cecf1"
+      },
+      {
+        "file": "PMC10896282.xml",
+        "sha256": "fc994426475e290d64429c06dac3a0008ca781d65b6203106df2fb491a260489"
+      },
+      {
+        "file": "PMC10901474.xml",
+        "sha256": "edfce6c73010d4be16f9e7d7af5a6369b48c25737d152eb024f73bd930cd1b67"
+      },
+      {
+        "file": "PMC10933707.xml",
+        "sha256": "ba6351936d0f5078d50ae813d50c12bc8347363184aaea43624fa919e3554ed6"
+      },
+      {
+        "file": "PMC11069427.xml",
+        "sha256": "287b755d6a10afacfe04250df64755ed97a5eeffcd57591030132a238dac23a4"
+      },
+      {
+        "file": "PMC11085047.xml",
+        "sha256": "7f663973362059444f982f5852fd3460045714dca68749938062d94739ce6160"
+      },
+      {
+        "file": "PMC11165477.xml",
+        "sha256": "899cd4893ffc66d3188e572ad20d367a9c27c09b64a3cf3de2f263efb08fa037"
+      },
+      {
+        "file": "PMC11171686.xml",
+        "sha256": "17ac99b4738bfe34df75673cb924be611c037156d21da0296b9cb4098baee464"
+      },
+      {
+        "file": "PMC11298625.xml",
+        "sha256": "088e1ffecbb08b44a2e2d8563578697001b8aef93e1b03f5b0a26c97efd0f840"
+      },
+      {
+        "file": "PMC11321683.xml",
+        "sha256": "592d163bdd077619253bf03fccee1f1f9df89f62c3975e7bc470b01c41281911"
+      },
+      {
+        "file": "PMC11322524.xml",
+        "sha256": "1d98b8bc430be27a40e5885cad5ed3a66e4a7cd0b30f2a1c426375129c6b0b9e"
+      },
+      {
+        "file": "PMC11597949.xml",
+        "sha256": "d415d7b71b0f423abfd9ef0164359c1b1387c36eeba142b53ffb5dc4d12b436f"
+      },
+      {
+        "file": "PMC11606422.xml",
+        "sha256": "8f9d97f61f480712a0c41ecd84e3980909a1501d8a1360664179ef91cac698f1"
+      },
+      {
+        "file": "PMC11630069.xml",
+        "sha256": "67c3077c737b3dcef109d09683c94d89c5c6d62aae4016cb3bb0ccfd05ccbce7"
+      },
+      {
+        "file": "PMC11758708.xml",
+        "sha256": "1c86522afeec3bae4d7a8e94fbc6d9dd82fbdd2ab4b6dfb63790c441db5461e6"
+      },
+      {
+        "file": "PMC11769211.xml",
+        "sha256": "eed6a2e766605257b3e40ed6b7e50a8b59bc82493874de61d9fcf8132a6e6e82"
+      },
+      {
+        "file": "PMC11773815.xml",
+        "sha256": "888249d9b704facbd186f2ea9d6d157bd1d70925d8fa05bfba2c379a5daf5671"
+      },
+      {
+        "file": "PMC11857639.xml",
+        "sha256": "4a3208f269d903934e61a715a7af38dda7e2fc0185886372e6a929a4c195442e"
+      },
+      {
+        "file": "PMC11890028.xml",
+        "sha256": "48b3b57193049f301d3e4ff4a3f021ad366ccfe8663ebd5e70f8f62709b74b75"
+      },
+      {
+        "file": "PMC11901923.xml",
+        "sha256": "24c8d1039e7fbc230d2d048bb69c9de43f0e62600ef17df982fe02c8f4a6a53a"
+      },
+      {
+        "file": "PMC11933844.xml",
+        "sha256": "60e75f3e7d70301bfb010a0daee8678a7e615c7cd45cdb407deee2930ea93eef"
+      },
+      {
+        "file": "PMC11939634.xml",
+        "sha256": "e04549e4883b712d3728b71e298476073395d6de1957c895a1d75c51b5b1f184"
+      },
+      {
+        "file": "PMC11975395.xml",
+        "sha256": "c40701f1ff1a6437f658d744fc07d1580d2bb11e9716460d0ad2facc9af6ccf2"
+      },
+      {
+        "file": "PMC12030433.xml",
+        "sha256": "290f5c8e41c344b499252472fd25c7f4a3321102278c01c38ee6614a6d804872"
+      },
+      {
+        "file": "PMC12038257.xml",
+        "sha256": "5181da58c27d804e4ccfe1bdd54b4f0ae584193c9e5f7bdd2c11f0b734073928"
+      },
+      {
+        "file": "PMC12077169.xml",
+        "sha256": "fcfed0e993634517243ae0cb5dd9bf2de01490cf74a32ad87f3329b552d5f442"
+      },
+      {
+        "file": "PMC12111291.xml",
+        "sha256": "b17949c2bfd18b3d28e7e9071266ce4c115fe8f46fd0e2a182de24dee567606f"
+      },
+      {
+        "file": "PMC12114224.xml",
+        "sha256": "bd19d0635c99b94b1c6cd33756df90e7ba38e1e07a3ba3d8403bd308fb734f1b"
+      },
+      {
+        "file": "PMC12165066.xml",
+        "sha256": "257cffd0d4deb6a4c344d999f28182dda8a60dc86139491322d706967330f489"
+      },
+      {
+        "file": "PMC12203414.xml",
+        "sha256": "ee95743fd70d5b42cd5a218980f4c20c77a3dc29ab898cddc5861390dc55667c"
+      },
+      {
+        "file": "PMC12258036.xml",
+        "sha256": "fb5fc5f14aff944417a48d6274c66e03929ce1aab76f8469c9ae6065075e8f40"
+      },
+      {
+        "file": "PMC12261083.xml",
+        "sha256": "3b071dad6791642334b5021b7444e21fbfb56faf79210bd2f52c682db7c61ca7"
+      },
+      {
+        "file": "PMC12295346.xml",
+        "sha256": "e9862ce96c630e8baccd2dd327347048a33f5089c71399fa35fe1ff63d90dc32"
+      },
+      {
+        "file": "PMC12441796.xml",
+        "sha256": "b6d1f776998ee237678ffdac9ed3179f2ea3f739096ff0f30c9fee085ea59ddf"
+      },
+      {
+        "file": "PMC12493702.xml",
+        "sha256": "673224e1f9078fe0dff8b96aef2b5f6f032a50cf621528f736c6a269d653d50e"
+      },
+      {
+        "file": "PMC12561500.xml",
+        "sha256": "bc454467ee90199fc40d775255ddccd0b31e63c989178a5224e42a7eea470013"
+      },
+      {
+        "file": "PMC12573221.xml",
+        "sha256": "2481117e75a452435e28e6d4365362fcfbaf557f7465c7b4efa2eab2c4aa83f2"
+      },
+      {
+        "file": "PMC12652052.xml",
+        "sha256": "1360184369b1a16337010c4c983affde9f6f0f790741a2923c839ad04e053673"
+      },
+      {
+        "file": "PMC12691744.xml",
+        "sha256": "4cf293bd6f6204004873a65f81ed85b83f756571865975a43b0d2cced4b5c27e"
+      },
+      {
+        "file": "PMC12694359.xml",
+        "sha256": "93c2fa371f6f491d6723a58f4b08d20f439c95193343e156e28085319c832250"
+      },
+      {
+        "file": "PMC12719456.xml",
+        "sha256": "501cbf67d70f04a75d312295f770d9ad3e037ec2c42d62407e0135536b66f689"
+      },
+      {
+        "file": "PMC12782892.xml",
+        "sha256": "2c617738fffbe62a06b989be3de8bacb51795ab4373ff884ffc40a052198763d"
+      },
+      {
+        "file": "PMC12806908.xml",
+        "sha256": "5288a6b1d6edf1c4b0884ffb76169ce1de6df7ff69811baf91e0a547af3fcb0e"
+      },
+      {
+        "file": "PMC12863216.xml",
+        "sha256": "acd0163cf7131f842d4a532d30d897b87b6482fa279645802960d9585937e9f8"
+      },
+      {
+        "file": "PMC12933665.xml",
+        "sha256": "80d6ab06c25dc8cb3a69dc5033e669cfbf4761b3a7b17e4040263b410ae390b2"
+      },
+      {
+        "file": "PMC12946501.xml",
+        "sha256": "ac7d7b8769ccca9ce4a08f0b9f50416e82a58f27a2bc305869b3e0aa0c26c9c7"
+      },
+      {
+        "file": "PMC12946679.xml",
+        "sha256": "cd265b7e70fc83f23a39a99c3b767029bd9241e10b2036ed3ac5a50d4f2477a6"
+      },
+      {
+        "file": "PMC12966002.xml",
+        "sha256": "39638db44026fed13eb2320f80e5ec4ce28a873420b5eb5db3d9ff984a2ef01e"
+      },
+      {
+        "file": "PMC12985094.xml",
+        "sha256": "67aabdc2a7c45a1324a633f1b759f58295e36ddab0c317a161ce9953fc40e2de"
+      },
+      {
+        "file": "PMC12986548.xml",
+        "sha256": "4c12074c2059d26773a5c87103a569a1442ffe555a71bd71caf2013d12a7fcf3"
+      },
+      {
+        "file": "PMC13026273.xml",
+        "sha256": "235daed13c1afda1c6337b04874ad0e44ced3e70e6762ae1ca6355ef34b53d02"
+      },
+      {
+        "file": "PMC13156035.xml",
+        "sha256": "9d9fe2b4744d5576599489fa8e1be33d3236cd4d0c74e7652c4c888a278982af"
+      },
+      {
+        "file": "PMC13239484.xml",
+        "sha256": "998cb7db31b8f9d71e271fa3d752d696a86583b1acc78f430b17095cd866ed63"
+      },
+      {
+        "file": "PMC13255517.xml",
+        "sha256": "de61399de66bd4798be6fdf7160a9cda3200f62ff03ad1c3f4d5894dc7f24a22"
+      },
+      {
+        "file": "PMC13306251.xml",
+        "sha256": "384147e490d0503da9eee3545a569e884d4f952ea1cc544c8133b825dfa526bf"
+      },
+      {
+        "file": "PMC13373313.xml",
+        "sha256": "c2c16bfea91222c98bea948439817fa241c72afcb1af3abe156b142682aca478"
+      },
+      {
+        "file": "PMC13395784.xml",
+        "sha256": "d0ad825d86ad0986bcb44e6f0c629c75f0300671eb7845faa5b86fd5d736e9c0"
+      },
+      {
+        "file": "PMC13407427.xml",
+        "sha256": "1802936d5c775fd9c42d32cc0a90e10f8b4b3cb8b949bce4c12f8980d4974374"
+      },
+      {
+        "file": "PMC13418357.xml",
+        "sha256": "868d72ead56c470ea09c5c4a4eddb197113ce61550cf1de9b21ccfb6f8e5822c"
+      },
+      {
+        "file": "PMC13465051.xml",
+        "sha256": "61e96097eea47285df2b019c24222901367563b5b1c96069a8bb09c37d533d96"
+      },
+      {
+        "file": "PMC13565918.xml",
+        "sha256": "e3b40762ef10306af525b3a5d3c11144557c62a125b2fc35473d7631c835c45b"
+      },
+      {
+        "file": "PMC13567189.xml",
+        "sha256": "5f3e0a62232186c442bb339dca375910c3dc54a3dbc3caae1ddf777d83e26d3e"
+      },
+      {
+        "file": "PMC13567614.xml",
+        "sha256": "0b5a6135c18b794841a3ce8c4737bb58a7d25e30a202380b63550abb1bdad02a"
+      },
+      {
+        "file": "PMC13634675.xml",
+        "sha256": "219f65f4e3ebf3d935a788370b62ea538fed316cfc0b6e465ac988a351509fa1"
+      },
+      {
+        "file": "PMC13664455.xml",
+        "sha256": "5958d73973e8460994206ee533a2d7cd85b2457d69eb8edf281b8241ac3a15fe"
+      },
+      {
+        "file": "PMC13691614.xml",
+        "sha256": "572b563183e6c862420fa79cc7225c2a7c2cf432b896f0ce9fb11625ce2be693"
+      },
+      {
+        "file": "PMC13691617.xml",
+        "sha256": "ebef2b8d878369362779e8b48b4e18546bc108c444ecf6a4f454f58039363361"
+      },
+      {
+        "file": "PMC13701312.xml",
+        "sha256": "c709c91742d8ffbd0cbfb88a2014e130ff730bce0012689899d1125e970696d5"
+      },
+      {
+        "file": "PMC13701644.xml",
+        "sha256": "3f0b8904fc5c9475beb8d4b6620c05aecc16a94f88674f6e38ebcbef12b9f006"
+      },
+      {
+        "file": "PMC13717247.xml",
+        "sha256": "67ac42ee591822d4c0cfcef3a073f7381b61b3551e986a31cf325cd0d47c61f7"
+      },
+      {
+        "file": "PMC13718307.xml",
+        "sha256": "b1a3a5c31e64a78d43a81e2ad684fb8a7f8525c61227d41afdd44a345bcbd029"
+      },
+      {
+        "file": "PMC13764401.xml",
+        "sha256": "43d2f5121bff4850ad22a49a5bd8a69b741588869522a2065144ae287471ff82"
+      },
+      {
+        "file": "PMC13766200.xml",
+        "sha256": "4789fbb0d8e3acf1b68a7630d681db917fbee5c14555532b80674afd501af768"
+      },
+      {
+        "file": "PMC13771236.xml",
+        "sha256": "b22738190f67e3f040c1d85485ac63f10ebe4e37691c5ca36731665f54e36c1f"
+      },
+      {
+        "file": "PMC13807506.xml",
+        "sha256": "6066e9e5d370c0d828c8b0cb7d0c4591183972e0bf9cc943760eaaafc96fdda9"
+      },
+      {
+        "file": "PMC13817207.xml",
+        "sha256": "df956c9a0db1492803bca87878cc9e91ec12d997919d1a885f5eac1bd87cc2d0"
+      },
+      {
+        "file": "PMC13832654.xml",
+        "sha256": "ea17ded60c14bc36e149fb21fd5aa20c68a9316da35a0203c572ea93fcb86205"
+      },
+      {
+        "file": "PMC2809502.xml",
+        "sha256": "4c7220530f01e86f9fc53128c6b90f29637dfb8b076e5cb25fce2e03a315481b"
+      },
+      {
+        "file": "PMC3408378.xml",
+        "sha256": "3460d530f9e499c41a78f37252b89e679dff04e13bda961ae061d3fa6b601357"
+      },
+      {
+        "file": "PMC3509026.xml",
+        "sha256": "743a45922eb4a9baeffc0eeb228f598f24172613f9a87682a90a37681cb4fd45"
+      },
+      {
+        "file": "PMC3799748.xml",
+        "sha256": "b15e2d6952bf87401356b70e6093314d443671f632e932dffd854ce0a476d61c"
+      },
+      {
+        "file": "PMC4110548.xml",
+        "sha256": "dad7eb24e5218a6c2e2952123250a3f5707a7f8b094f9b61fef4f897bf966660"
+      },
+      {
+        "file": "PMC4169499.xml",
+        "sha256": "d604231d484512e7089ff0b44c11578cd9eca4e91351bacb22a7cbb42a2fa933"
+      },
+      {
+        "file": "PMC4367326.xml",
+        "sha256": "9c1bed004285670891d7fba1ec0c911508460b234a1a3e40a8f7ee791d18bf87"
+      },
+      {
+        "file": "PMC4388522.xml",
+        "sha256": "56735a0e2d2d6df75bf74501602144d4ecd43a368af464009d48b4547f306d41"
+      },
+      {
+        "file": "PMC4392590.xml",
+        "sha256": "3d61b1159468aa6a8a1e0f388ba754ae438cfd36507186d13888f286ee01ae2b"
+      },
+      {
+        "file": "PMC4861029.xml",
+        "sha256": "96a49c3ae3da9f9d96eb90290f1621c7b94793b4a94387e037872897c8521826"
+      },
+      {
+        "file": "PMC4976969.xml",
+        "sha256": "1711d53abe58cc5ccce66eaac5a956cc06d8ad95c58e997d77bcfa2130525da5"
+      },
+      {
+        "file": "PMC4999241.xml",
+        "sha256": "d069bbbda9a2a2720af5dc3264aff489cd718bdf6e75b3f0b564a5b9c82d00df"
+      },
+      {
+        "file": "PMC5043462.xml",
+        "sha256": "9b11ec20ae484586e56f1979d99212fa6e186969aca3f428917ff47c5733360c"
+      },
+      {
+        "file": "PMC5043475.xml",
+        "sha256": "edeb6ae94717852e4bb18b1b76ba8d8172813882a6ea77911d6707ea43c8b15f"
+      },
+      {
+        "file": "PMC5330498.xml",
+        "sha256": "b67bff53294b8cc67fca3e84f763e56260ab8d46ab89957d9e15c83114270d53"
+      },
+      {
+        "file": "PMC5378812.xml",
+        "sha256": "c34393ca5ec5b7d48ae3d40a29af3bbeb61da4f48f4a45c4d50526a32259223a"
+      },
+      {
+        "file": "PMC5913623.xml",
+        "sha256": "88ed71ec7c75111b01ce744aed4299f26b66db1fcaf219f8a848b68754bccc71"
+      },
+      {
+        "file": "PMC5977169.xml",
+        "sha256": "bc1f0c6e205be553bbf99d60c8a27a99b00c4ceb1099803025fe58838ae52695"
+      },
+      {
+        "file": "PMC6120046.xml",
+        "sha256": "2775541d3d0249975a46c72ecf37d0022b1e0e79e2c0615030079d65200c6f80"
+      },
+      {
+        "file": "PMC6222687.xml",
+        "sha256": "a792094a565e1a5c15dad300052b53367e3ea2253088cf0e68c931bc5d79fc2b"
+      },
+      {
+        "file": "PMC6269864.xml",
+        "sha256": "8d8061fc6b7c3689b0860de455a6b89bc5312a890ddf09186e143a4bb2414087"
+      },
+      {
+        "file": "PMC6310881.xml",
+        "sha256": "c360f348ad0c38553fc9c7cb29a785298a67ce5bcd2876b1cf091c0cca48511b"
+      },
+      {
+        "file": "PMC6331841.xml",
+        "sha256": "383a2a45fee8cd13dd3f3ab0226b9e81c0f3a67c0bdceb1a4177492dbd539e10"
+      },
+      {
+        "file": "PMC6335348.xml",
+        "sha256": "ec774cb05e5308f6c3211c35bb86585177de241428382f3a2239ae89956e9065"
+      },
+      {
+        "file": "PMC6349313.xml",
+        "sha256": "876f5113ef1da4ff412267db6b1c2c6d8982096c5291eecbc4d1bab493cbb559"
+      },
+      {
+        "file": "PMC6350969.xml",
+        "sha256": "27e651ac773cf80f5a9ee2f37631e43de2732443c215b4711155741263011f1e"
+      },
+      {
+        "file": "PMC6387203.xml",
+        "sha256": "ba771b449ae123b910ce002f337682e90278acd0b8c79e5a5e7b691f4be9f7c4"
+      },
+      {
+        "file": "PMC6402183.xml",
+        "sha256": "035659cd841b81f7a4887133b7d2db3acf4540eda8e949aee4d7e754a6b51464"
+      },
+      {
+        "file": "PMC6405202.xml",
+        "sha256": "2883672efc3ec3d709fa6e139d161c52347f09b8a0883f74646b973370b86208"
+      },
+      {
+        "file": "PMC6507055.xml",
+        "sha256": "c965c800b5c74495a2a20ae1c5fa1a2a411d2d4b12ff62efd9beab1ed3160158"
+      },
+      {
+        "file": "PMC6539105.xml",
+        "sha256": "0e918e263817d7f115a1c037eecbc80e6f2f4a7dedfd7101745d3c4175636443"
+      },
+      {
+        "file": "PMC6600427.xml",
+        "sha256": "61f413385a18cd93353508254cc52e4748b59135f854563ae02f6845256c2f39"
+      },
+      {
+        "file": "PMC6700842.xml",
+        "sha256": "a20265f0dc0eab3d53d7e8b0bfb4ce8ca9f23fa244203669e090e316ce2cd101"
+      },
+      {
+        "file": "PMC6770772.xml",
+        "sha256": "f6bba69294b1c6739ac8dd643647bf3d8ac5c63c3906709c5365def8e74e7892"
+      },
+      {
+        "file": "PMC6770932.xml",
+        "sha256": "5a3a8e5b03d007d2a123821b844587df0ead0d6a38a91dd9a92e20d80a29cb1f"
+      },
+      {
+        "file": "PMC6790362.xml",
+        "sha256": "3b7acc88ac3c17737b34313fab7eecbd01101656842d6116070f97b33a18b9e4"
+      },
+      {
+        "file": "PMC6794385.xml",
+        "sha256": "1f442f9a03d573f56020d0f4f66a3ecd0d3084514215f3fffa1668ab31ffea6f"
+      },
+      {
+        "file": "PMC6797102.xml",
+        "sha256": "b6ac1a131d84fbd9be0cc7adb7420c13bd082259607d16b42cce34ba1b67e8c0"
+      },
+      {
+        "file": "PMC6825743.xml",
+        "sha256": "78db0de6d7b86a4839156a135179ec892f7a7d900f56689cd86a98c84fd6b3a7"
+      },
+      {
+        "file": "PMC6848846.xml",
+        "sha256": "cf58aee14db7786b3fa13b2c39c0cde41b119c823130a117215f750f7b30b1f6"
+      },
+      {
+        "file": "PMC6928686.xml",
+        "sha256": "7b3f517c10621001a3201e18656186c5662e4b397317dbb380f37c393633d7e5"
+      },
+      {
+        "file": "PMC6929320.xml",
+        "sha256": "408e98fa42c1c0ab8d90a704e75b9b5ab4bf63130d7b0dcfa32b763bbe6ec7ba"
+      },
+      {
+        "file": "PMC7037435.xml",
+        "sha256": "c6c34c1856464e699de2372e1add51b5ad01c41b162bcafbf4dcf755c2065c4c"
+      },
+      {
+        "file": "PMC7355878.xml",
+        "sha256": "4246d3ecac776f405509756927e0bbee802c77ae19e0b8f7fec7e63e7f48777d"
+      },
+      {
+        "file": "PMC7382128.xml",
+        "sha256": "49803fc2be655b1928d5ff12c94f829e5fbc47ce1731c52d310a316b904bf200"
+      },
+      {
+        "file": "PMC7549834.xml",
+        "sha256": "7e24e9b20372b37197f64b7cc59712898f8bed1aefff7c2501fc5f512e47e15b"
+      },
+      {
+        "file": "PMC7593273.xml",
+        "sha256": "e203cc6b700dbe44bd31d6922e559234509b100b212326449745d1bd39a59df5"
+      },
+      {
+        "file": "PMC7676694.xml",
+        "sha256": "86173e634b4623477dfbb505204adae9266a2b26f856bafe0498474f26cb44b5"
+      },
+      {
+        "file": "PMC7680757.xml",
+        "sha256": "ade88479160c0edcbfaec38e4a4ab2cc72a3d9bfabd137dc2ad40a096c242350"
+      },
+      {
+        "file": "PMC7734187.xml",
+        "sha256": "4c9f46d3c7eb85d4319d6f0d5aa195f8aa90463ba4fd2315f7fd338ef6beeec2"
+      },
+      {
+        "file": "PMC7868983.xml",
+        "sha256": "b333d7b7c7c8a602bdbe0a5f1568b566e2465394c628b1d3da08ff8864e79696"
+      },
+      {
+        "file": "PMC8014037.xml",
+        "sha256": "690a92ed150b3322d9948e94ee6a9ea03184b563c15e6f55c7d19ce3de813276"
+      },
+      {
+        "file": "PMC8131039.xml",
+        "sha256": "c23ce0f182bf29265819d01d1b78d021ea6fe779416761851a2b8e7cbf072b9e"
+      },
+      {
+        "file": "PMC8197995.xml",
+        "sha256": "d3c6af82dd4e82b82f35e1cf8f50e315178d6dbb02e16ed8b1ce2694bfd8d5c9"
+      },
+      {
+        "file": "PMC8305653.xml",
+        "sha256": "0d3eeabbedf3135c0aab666d54bd14d3c4fe93f0ae0618875deaec8e5e65ce14"
+      },
+      {
+        "file": "PMC8308803.xml",
+        "sha256": "896c5ba7d5ad06b7b28198d4c49c2d7d081c59d5437b5c111a7c233f345f616e"
+      },
+      {
+        "file": "PMC8396267.xml",
+        "sha256": "ea0a9e26c998dd2689d816d9e2bca2411c5577e7c724e0c4e08fc6e43a4a7ce5"
+      },
+      {
+        "file": "PMC8620888.xml",
+        "sha256": "c587db2b5b9e3dbdcef7735f50d453096ebfaf81b47cbc64af5eb55b6fe2da31"
+      },
+      {
+        "file": "PMC8700813.xml",
+        "sha256": "da3e5801c9555d31c79d0e9ab10505764a10a78e1d9c4df8254cfeb75bdfc15c"
+      },
+      {
+        "file": "PMC8772863.xml",
+        "sha256": "9b85d9fd03ccf3fa34d3d16ab9198a3dcc7370b6e612fbce8aed5158048ab3c8"
+      },
+      {
+        "file": "PMC8776233.xml",
+        "sha256": "e582dfef67a7ee0d90c9d15642d627900d1c410e80b0bed51f88f854e1020e4f"
+      },
+      {
+        "file": "PMC8795818.xml",
+        "sha256": "33fa73b95d0f00808bbeca5317b96fa437bcf5bc54638940141d328d17b57177"
+      },
+      {
+        "file": "PMC8815370.xml",
+        "sha256": "6cff5956d4b4cc50556aa8be8a8b98f96ae38b409b7e203389057bb05b13dd72"
+      },
+      {
+        "file": "PMC8835075.xml",
+        "sha256": "c26cfb66f0d0b898378bf1c4cfb6b62fe1d5e32ba87741247d8228314c243fda"
+      },
+      {
+        "file": "PMC8836888.xml",
+        "sha256": "e5aeb68c0aca01ad0b7951b26fa5dea4e9dc04784c87e7ecfd5e33183e66c6c3"
+      },
+      {
+        "file": "PMC8838389.xml",
+        "sha256": "767871df4041a3047353bb0c2310dcf436f4617487323a79c4c2e326dab882e1"
+      },
+      {
+        "file": "PMC8875840.xml",
+        "sha256": "d1b50ef95be035e02f09720bb947a24589d130f4c3f8c2d6106098fe5eefadf0"
+      },
+      {
+        "file": "PMC8977067.xml",
+        "sha256": "76dbf79b8481e0f270f72c48df0e1317bd5c47fdaa75a9d812f1cdd0418c693e"
+      },
+      {
+        "file": "PMC9105917.xml",
+        "sha256": "eb67a548a42c93572d1c72c1b4f533e06d00d55a2740e27b190db162eb6c9ef1"
+      },
+      {
+        "file": "PMC9181507.xml",
+        "sha256": "d9a7c32ed538572f0d50dd6d7f4c21f2a36fcbe9247738045fad3b37e282eb5c"
+      },
+      {
+        "file": "PMC9222991.xml",
+        "sha256": "246abf70e8e8ba9f5be63b0cc9afdde6a1c56bfd78ce9718420c232b0f3685e7"
+      },
+      {
+        "file": "PMC9292984.xml",
+        "sha256": "eb4ff805f55a4227c17b5f9183b1d06e9b9f0c4e632c8b61d6b4666fbcf7523d"
+      },
+      {
+        "file": "PMC9598233.xml",
+        "sha256": "3561bfa79c3fadc940a40d21613aefc35f2774e3d96155028b0b0493b2267c78"
+      },
+      {
+        "file": "PMC9630971.xml",
+        "sha256": "e5976b3b58e75bb5ebca54cbba39b7da90fa809a91ca8600344f76d40247e885"
+      },
+      {
+        "file": "PMC9654845.xml",
+        "sha256": "b667948dfe13fb3c024870117c2b08a88c04fbed990faf665f4a7377ae4f4e1a"
+      },
+      {
+        "file": "PMC9695701.xml",
+        "sha256": "c218a8930e129e8789062031d30a03bd7cd5d633b03da34e00a2d58de055f255"
+      },
+      {
+        "file": "PMC9754288.xml",
+        "sha256": "cca3643e888294cd8993de9911344390016eeb8c1ac8ee5cc32e4da92f639be5"
+      },
+      {
+        "file": "PMC9782777.xml",
+        "sha256": "b62a449a6e8292fd041f0b151f750daaaccb548b21f2ec114905f8b325dfc119"
+      },
+      {
+        "file": "PMC9783919.xml",
+        "sha256": "6b22c60ceb09e53e03b61bb242b53fae5e9afd9cae3076eaa77f49e01ff57b41"
+      },
+      {
+        "file": "PMC9867426.xml",
+        "sha256": "d6c52e9c2b193019362e1e354cc96983f52275cc73571a23b7d43c64463bbecb"
+      }
+    ],
+    "article_statuses": {
+      "PMC10059968.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10096972.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10178675.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10243991.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10282597.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10299637.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10303899.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10315272.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10421076.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10453866.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10707722.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10873579.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10896282.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10901474.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC10933707.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11069427.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11085047.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11165477.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11171686.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11298625.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11321683.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11322524.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11597949.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11606422.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11630069.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11758708.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11769211.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11773815.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11857639.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11890028.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11901923.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11933844.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11939634.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC11975395.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12030433.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12038257.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12077169.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12111291.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12114224.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12165066.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12203414.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12258036.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12261083.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12295346.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12441796.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12493702.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12561500.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12573221.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12652052.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12691744.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12694359.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12719456.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12782892.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12806908.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12863216.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12933665.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12946501.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12946679.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12966002.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12985094.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC12986548.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13026273.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13156035.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13239484.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13255517.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13306251.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13373313.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13395784.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13407427.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13418357.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13465051.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13565918.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13567189.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13567614.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13634675.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13664455.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13691614.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13691617.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13701312.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13701644.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13717247.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13718307.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13764401.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13766200.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13771236.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13807506.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13817207.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC13832654.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC2809502.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC3408378.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC3509026.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC3799748.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC4110548.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC4169499.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC4367326.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC4388522.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC4392590.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC4861029.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC4976969.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC4999241.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC5043462.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC5043475.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC5330498.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC5378812.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC5913623.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC5977169.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6120046.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6222687.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6269864.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6310881.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6331841.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6335348.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6349313.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6350969.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6387203.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6402183.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6405202.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6507055.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6539105.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6600427.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6700842.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6770772.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6770932.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6790362.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6794385.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6797102.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6825743.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6848846.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6928686.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC6929320.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC7037435.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC7355878.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC7382128.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC7549834.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC7593273.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC7676694.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC7680757.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC7734187.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC7868983.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8014037.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8131039.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8197995.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8305653.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8308803.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8396267.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8620888.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8700813.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8772863.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8776233.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8795818.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8815370.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8835075.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8836888.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8838389.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8875840.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC8977067.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC9105917.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC9181507.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC9222991.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC9292984.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC9598233.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC9630971.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC9654845.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC9695701.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC9754288.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC9782777.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC9783919.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED",
+      "PMC9867426.xml": "CC_BY_CANDIDATE_REVIEW_REQUIRED"
+    }
+  }
+}

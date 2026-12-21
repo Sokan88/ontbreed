@@ -1,0 +1,118 @@
+{
+  "version": "wp11-2026-12-10",
+  "policy": "unknown redistribution permission is DENIED",
+  "datasets": {
+    "gddh13_annotation": {
+      "source": "GDDH13 v1.1 (GDR / Genome Database for Rosaceae)",
+      "license": "public, attribution requested",
+      "redistribution": "ALLOW",
+      "acquisition": "download from GDR GDDH13 page",
+      "constraints": ["cite GDDH13 genome paper"],
+      "notes": "genes, transcripts, domains, GO, KEGG ortholog assignments derived from public files"
+    },
+    "gdr_passport": {
+      "source": "GDR germplasm passport export",
+      "license": "public, attribution requested",
+      "redistribution": "ALLOW",
+      "acquisition": "download from GDR germplasm page",
+      "constraints": ["cite GDR"],
+      "notes": "passport fields only; no phenotypic evaluation"
+    },
+    "gdr_marker": {
+      "source": "GDR marker table",
+      "license": "public, attribution requested",
+      "redistribution": "ALLOW",
+      "acquisition": "download from GDR markers page",
+      "constraints": ["cite GDR"],
+      "notes": ""
+    },
+    "gdr_qtl": {
+      "source": "GDR QTL/GWAS records (all Rosaceae)",
+      "license": "public, attribution requested",
+      "redistribution": "ALLOW",
+      "acquisition": "download from GDR QTL page",
+      "constraints": ["cite GDR", "per-study citation"],
+      "notes": "records keep original publication strings"
+    },
+    "genotype_publication_datasets": {
+      "source": "GDR publication datasets (Howard 2021, Vanderzande 8K, Crump cherry, NIAB apple, da Silva Linge peach)",
+      "license": "public supplementary data",
+      "redistribution": "ALLOW",
+      "acquisition": "download the published supplementary workbooks",
+      "constraints": ["cite each source paper"],
+      "notes": "sample labels are per-study; identity to passport not assumed"
+    },
+    "expression_geo": {
+      "source": "GEO SRR3384922 / GSE345841",
+      "license": "public",
+      "redistribution": "ALLOW",
+      "acquisition": "GEO",
+      "constraints": ["cite GEO series"],
+      "notes": "TPM and CPM are not claimed comparable across pipelines"
+    },
+    "literature_abstracts": {
+      "source": "Europe PMC metadata",
+      "license": "Europe PMC terms",
+      "redistribution": "ALLOW",
+      "acquisition": "Europe PMC REST",
+      "constraints": ["cite Europe PMC"],
+      "notes": "cooccurrence only; not functional evidence"
+    },
+    "literature_fulltext_oa": {
+      "source": "Europe PMC open-access JATS",
+      "license": "per-article Creative Commons",
+      "redistribution": "ALLOW_WITH_PER_RECORD_LICENSE",
+      "acquisition": "Europe PMC fullTextXML",
+      "constraints": ["carry per-article license", "no NC redistribution as commercial product"],
+      "notes": "251 CC BY / 41 CC BY-NC-ND / 5 CC BY-NC in the 297-paper set"
+    },
+    "orthologs_swissprot": {
+      "source": "UniProt/Swiss-Prot best hits",
+      "license": "CC BY 4.0",
+      "redistribution": "ALLOW",
+      "acquisition": "UniProt",
+      "constraints": ["attribute UniProt"],
+      "notes": "homology is not functional equivalence"
+    },
+    "protein_interaction": {
+      "source": "STRING-derived interaction scores",
+      "license": "CC BY 4.0",
+      "redistribution": "ALLOW",
+      "acquisition": "STRING",
+      "constraints": ["attribute STRING"],
+      "notes": "database/textmining channels dominate; not experimental validation"
+    },
+    "genesys_passport": {
+      "source": "Genesys PGR passport exports",
+      "license": "Genesys terms / SMTA per accession",
+      "redistribution": "UNKNOWN",
+      "acquisition": "Genesys export with own credentials",
+      "constraints": ["SMTA obligations per accession"],
+      "notes": "pending written confirmation; treated as DENY"
+    },
+    "kegg_annotation": {
+      "source": "KEGG (via GDDH13 KEGG assignment files)",
+      "license": "KEGG academic non-commercial",
+      "redistribution": "ALLOW_NONCOMMERCIAL",
+      "acquisition": "KEGG (academic download)",
+      "constraints": ["non-commercial use only", "not redistributed in the public snapshot"],
+      "notes": "deliberately excluded from ontbreed-core-v3.0.0 snapshot"
+    },
+    "refpop_phenotype": {
+      "source": "apple REFPOP case study outputs",
+      "license": "no redistribution permission on record",
+      "redistribution": "DENY",
+      "acquisition": "not distributed",
+      "constraints": [],
+      "notes": "518 rows withheld; author-side only"
+    },
+    "claim_candidates": {
+      "source": "sentence-level claims mined from OA fulltexts",
+      "license": "inherits per-article license",
+      "redistribution": "ALLOW_WITH_PER_RECORD_LICENSE",
+      "acquisition": "derived from literature_fulltext_oa",
+      "constraints": ["carry source PMID/PMCID", "unreviewed claims are not knowledge"],
+      "notes": "7,706 candidates; review queue, not an assertion graph"
+    }
+  }
+}

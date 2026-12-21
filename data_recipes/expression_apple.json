@@ -1,0 +1,34 @@
+{
+  "resource_id": "expression_apple",
+  "version": "expression_local_2026-12-11",
+  "source": {
+    "file_name": "expression",
+    "expected_sha256": "92d3523f5c21ae7119fec2079c96da5c2e644c5e4b6df4638367332c06ef0583",
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain"
+  },
+  "parser": "expression_files",
+  "tables": [
+    "expression"
+  ],
+  "assembly": {
+    "taxon": "Malus domestica"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "expression": 1022781
+    }
+  },
+  "semantic_status": "observed_abundance_not_expression_conclusion",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "TPM and CPM datasets are separate; no cross-protocol comparison; no redistribution."
+}

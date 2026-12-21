@@ -1,0 +1,65 @@
+name: release-validation
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/release-validation.yml
+      - baseline/**
+      - scripts/**
+      - package.json
+
+permissions:
+  contents: read
+
+jobs:
+  release-validation:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Build and extract the release candidate
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $root = Join-Path $env:RUNNER_TEMP 'r28-release-validation'
+          $pkgDir = Join-Path $root 'pkg'
+          $extract = Join-Path $root 'extract'
+          New-Item -ItemType Directory -Force $pkgDir, $extract | Out-Null
+          Get-ChildItem -Path . -Recurse -Directory -Filter '__pycache__' -ErrorAction SilentlyContinue |
+            Remove-Item -Recurse -Force
+          npm pack --pack-destination $pkgDir | Out-Null
+          $tgz = Get-ChildItem (Join-Path $pkgDir '*.tgz') | Select-Object -First 1
+          tar -xzf $tgz.FullName -C $extract
+          $package = Join-Path $extract 'package'
+          "PACKAGE_ROOT=$package" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "HOST_RESULT=$root" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "PACKAGE_SHA256=$((Get-FileHash $tgz.FullName -Algorithm SHA256).Hash)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Validate package identity, baseline and private-path gate
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python "$env:PACKAGE_ROOT/scripts/release_validate.py" --package $env:PACKAGE_ROOT --out (Join-Path $env:HOST_RESULT 'release-validation.json')
+          if ($LASTEXITCODE -ne 0) { throw 'release validation failed' }
+
+      - name: Software-only parity
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python "$env:PACKAGE_ROOT/scripts/parity_compare.py" --env-b $env:PACKAGE_ROOT --baseline "$env:PACKAGE_ROOT/baseline" --out (Join-Path $env:HOST_RESULT 'parity-software.json')
+          if ($LASTEXITCODE -ne 0) { throw 'software parity failed' }
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-validation-result
+          path: ${{ runner.temp }}/r28-release-validation

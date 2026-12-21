@@ -1,0 +1,35 @@
+{
+  "resource_id": "genesys_fruit_trees",
+  "version": "Genesys_passport_2024-06-21",
+  "source": {
+    "file_name": "genesys_passport_fruit_trees.tsv",
+    "expected_sha256": "f666a967ecd121ddd64b9be0d4dac0a8ee1a7af2db2e910c6607e210ad64de06",
+    "bytes": 2406832,
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain"
+  },
+  "parser": "genesys_passport_tsv",
+  "tables": [
+    "genesys_fruit_trees"
+  ],
+  "assembly": {
+    "taxon": "fruit trees"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "genesys_fruit_trees": 9328
+    }
+  },
+  "semantic_status": "accession_passport_not_phenotype",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "No redistribution. User must supply the exact source file and a typed local-research permission record."
+}

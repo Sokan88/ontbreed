@@ -1,0 +1,11 @@
+{
+  "dataset_id": "gdr_genetics",
+  "source": "GDR QTL/marker export",
+  "parser": "bootstrap pack data",
+  "tables": [
+    "gdr_qtl",
+    "gdr_marker"
+  ],
+  "redistribution": "UNVERIFIED",
+  "status": "RECIPE_DRAFT"
+}

@@ -1,0 +1,32 @@
+name: 数据 / 知识错误
+description: 实体缺失、关系错误、语义状态标注不当、口径问题
+title: "[data] "
+labels: ["data"]
+body:
+  - type: input
+    id: entity
+    attributes:
+      label: 实体 ID
+      description: 基因（MD…）/ QTL（qRVI…）/ 标记（AX-…）/ 种质（INSTCODE:ACCENUMB）
+      placeholder: MD01G1181700
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options:
+        - 数据缺失（应为有数据）
+        - 数据错误（ID/坐标/数值不对）
+        - 语义状态不当（如把关联写成因果）
+        - 口径歧义（如记录数 vs 位点数）
+        - 来源/许可问题
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 详情与依据
+      description: 附原始来源链接或文献 DOI，便于核对
+    validations:
+      required: true

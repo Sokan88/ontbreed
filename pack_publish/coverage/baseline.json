@@ -1,0 +1,307 @@
+{
+ "generated_from": "research/breeding_taxonomy.md#附录",
+ "n_level1": 11,
+ "n_entries": 60,
+ "entries": [
+  {
+   "id": "selection-breeding",
+   "level1": "选择育种",
+   "expect": "method"
+  },
+  {
+   "id": "pure-line-selection",
+   "level1": "选择育种",
+   "expect": "method"
+  },
+  {
+   "id": "mass-selection",
+   "level1": "选择育种",
+   "expect": "method"
+  },
+  {
+   "id": "clonal-selection",
+   "level1": "选择育种",
+   "expect": "method"
+  },
+  {
+   "id": "hybridization-breeding",
+   "level1": "杂交育种",
+   "expect": "method"
+  },
+  {
+   "id": "single-cross",
+   "level1": "杂交育种",
+   "expect": "method"
+  },
+  {
+   "id": "multiple-cross",
+   "level1": "杂交育种",
+   "expect": "method"
+  },
+  {
+   "id": "backcross",
+   "level1": "杂交育种",
+   "expect": "method"
+  },
+  {
+   "id": "pedigree-method",
+   "level1": "杂交育种",
+   "expect": "method"
+  },
+  {
+   "id": "bulk-method",
+   "level1": "杂交育种",
+   "expect": "method"
+  },
+  {
+   "id": "derived-line-method",
+   "level1": "杂交育种",
+   "expect": "method"
+  },
+  {
+   "id": "single-seed-descent",
+   "level1": "杂交育种",
+   "expect": "method"
+  },
+  {
+   "id": "doubled-haploid-method",
+   "level1": "杂交育种",
+   "expect": "method"
+  },
+  {
+   "id": "population-cross",
+   "level1": "杂交育种",
+   "expect": "method"
+  },
+  {
+   "id": "convergent-cross",
+   "level1": "杂交育种",
+   "expect": "method"
+  },
+  {
+   "id": "shuttle-breeding",
+   "level1": "杂交育种",
+   "expect": "technique"
+  },
+  {
+   "id": "heterosis-breeding",
+   "level1": "杂种优势利用",
+   "expect": "method"
+  },
+  {
+   "id": "three-line-cms",
+   "level1": "杂种优势利用",
+   "expect": "method"
+  },
+  {
+   "id": "two-line-ptgms",
+   "level1": "杂种优势利用",
+   "expect": "method"
+  },
+  {
+   "id": "genic-male-sterility",
+   "level1": "杂种优势利用",
+   "expect": "method"
+  },
+  {
+   "id": "chemical-emasculation",
+   "level1": "杂种优势利用",
+   "expect": "technique"
+  },
+  {
+   "id": "self-incompatibility",
+   "level1": "杂种优势利用",
+   "expect": "method"
+  },
+  {
+   "id": "manual-emasculation",
+   "level1": "杂种优势利用",
+   "expect": "technique"
+  },
+  {
+   "id": "mutation-breeding",
+   "level1": "诱变育种",
+   "expect": "method"
+  },
+  {
+   "id": "physical-mutagenesis",
+   "level1": "诱变育种",
+   "expect": "method"
+  },
+  {
+   "id": "chemical-mutagenesis",
+   "level1": "诱变育种",
+   "expect": "method"
+  },
+  {
+   "id": "space-mutagenesis",
+   "level1": "诱变育种",
+   "expect": "method"
+  },
+  {
+   "id": "tilling",
+   "level1": "诱变育种",
+   "expect": "technique"
+  },
+  {
+   "id": "mutation-selection-combo",
+   "level1": "诱变育种",
+   "expect": "method"
+  },
+  {
+   "id": "ploidy-breeding",
+   "level1": "倍性育种",
+   "expect": "method"
+  },
+  {
+   "id": "haploid-breeding",
+   "level1": "倍性育种",
+   "expect": "method"
+  },
+  {
+   "id": "polyploid-breeding",
+   "level1": "倍性育种",
+   "expect": "method"
+  },
+  {
+   "id": "wide-hybridization",
+   "level1": "远缘杂交与染色体工程",
+   "expect": "method"
+  },
+  {
+   "id": "embryo-rescue",
+   "level1": "远缘杂交与染色体工程",
+   "expect": "technique"
+  },
+  {
+   "id": "chromosome-engineering",
+   "level1": "远缘杂交与染色体工程",
+   "expect": "method"
+  },
+  {
+   "id": "bridge-parent",
+   "level1": "远缘杂交与染色体工程",
+   "expect": "method"
+  },
+  {
+   "id": "cell-engineering",
+   "level1": "细胞工程育种",
+   "expect": "method"
+  },
+  {
+   "id": "anther-culture",
+   "level1": "细胞工程育种",
+   "expect": "technique"
+  },
+  {
+   "id": "somatic-hybridization",
+   "level1": "细胞工程育种",
+   "expect": "method"
+  },
+  {
+   "id": "somaclonal-variation",
+   "level1": "细胞工程育种",
+   "expect": "method"
+  },
+  {
+   "id": "virus-free-culture",
+   "level1": "细胞工程育种",
+   "expect": "technique"
+  },
+  {
+   "id": "molecular-breeding",
+   "level1": "分子育种",
+   "expect": "method"
+  },
+  {
+   "id": "mas",
+   "level1": "分子育种",
+   "expect": "technique"
+  },
+  {
+   "id": "genomic-selection",
+   "level1": "分子育种",
+   "expect": "technique"
+  },
+  {
+   "id": "gene-editing",
+   "level1": "分子育种",
+   "expect": "technique"
+  },
+  {
+   "id": "transgenic",
+   "level1": "分子育种",
+   "expect": "method"
+  },
+  {
+   "id": "clonal-propagation-breeding",
+   "level1": "无性繁殖与嫁接育种",
+   "expect": "method"
+  },
+  {
+   "id": "cutting",
+   "level1": "无性繁殖与嫁接育种",
+   "expect": "technique"
+  },
+  {
+   "id": "grafting",
+   "level1": "无性繁殖与嫁接育种",
+   "expect": "technique"
+  },
+  {
+   "id": "micropropagation",
+   "level1": "无性繁殖与嫁接育种",
+   "expect": "technique"
+  },
+  {
+   "id": "bud-sport",
+   "level1": "无性繁殖与嫁接育种",
+   "expect": "method"
+  },
+  {
+   "id": "population-improvement",
+   "level1": "群体改良与设计育种",
+   "expect": "method"
+  },
+  {
+   "id": "recurrent-selection",
+   "level1": "群体改良与设计育种",
+   "expect": "method"
+  },
+  {
+   "id": "design-breeding",
+   "level1": "群体改良与设计育种",
+   "expect": "paradigm"
+  },
+  {
+   "id": "intelligent-breeding",
+   "level1": "群体改良与设计育种",
+   "expect": "paradigm"
+  },
+  {
+   "id": "seed-variety-management",
+   "level1": "种子生产与品种管理",
+   "expect": "method"
+  },
+  {
+   "id": "seed-production",
+   "level1": "种子生产与品种管理",
+   "expect": "method"
+  },
+  {
+   "id": "hybrid-seed-production",
+   "level1": "种子生产与品种管理",
+   "expect": "method"
+  },
+  {
+   "id": "variety-release",
+   "level1": "种子生产与品种管理",
+   "expect": "method"
+  },
+  {
+   "id": "dus-test",
+   "level1": "种子生产与品种管理",
+   "expect": "technique"
+  }
+ ]
+}

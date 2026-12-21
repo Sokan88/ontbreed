@@ -1,0 +1,83 @@
+{
+  "resource_id": "gddh13_ensembl_ortholog_bundle",
+  "version": "GDDH13_v1.1+EnsemblPlants jun2026 rel63-6b-rights-3f150495a465",
+  "source": {
+    "file_name": "ortholog_bundle",
+    "expected_sha256": "3f150495a4659d45d4c43f0e5ff6cfad2d992fb664f7e7789067f4dad17bbfa3",
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain_GDR_GFF3_and_Ensembl_BioMart_TSVs",
+    "files": [
+      {
+        "file_name": "ensembl_mdgolden_genes.tsv",
+        "bytes": 1636062,
+        "sha256": "a5abd56684f175c3017bd419dbaa08b7c74d25e1503f9b1386fecfc2a443a29e"
+      },
+      {
+        "file_name": "ensembl_mdgolden_homologs.tsv",
+        "bytes": 5825707,
+        "sha256": "e54af85bd92ba2d6541fc97bc9095628f33963158ada2c4b3191ee5f3ae3d263"
+      },
+      {
+        "file_name": "GDDH13_v1.1_gene_models_20170612.gff3.gz",
+        "bytes": 8449969,
+        "sha256": "d1b77a4e6290d4c1185ac2d0dbec1c9a09efa03ba1eddb5cc0d15512e402044a"
+      },
+      {
+        "file_name": "tair.gaf.gz",
+        "bytes": 7218381,
+        "sha256": "582ea7a8cbbae9427b6f68909681adae82d5cfb028b3189d00986ad918c23b45"
+      }
+    ]
+  },
+  "parser": "ortholog_bundle",
+  "tables": [
+    "ensembl_bridge",
+    "ortholog",
+    "gene_annot_transferred"
+  ],
+  "assembly": {
+    "taxon": "Malus domestica",
+    "genome": "GDDH13 v1.1"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "ensembl_bridge": 23538,
+      "ortholog": 34435,
+      "gene_annot_transferred": 103287
+    }
+  },
+  "semantic_status": "coordinate_overlap_and_orthology_not_identity_or_function",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "Coordinate bridge is a mapping aid, not identity; homology is not functional identity; no annotation transfer.",
+  "rc29_6b_scope": {
+    "kind": "file_bundle",
+    "original_source_sha256": "3f150495a4659d45d4c43f0e5ff6cfad2d992fb664f7e7789067f4dad17bbfa3",
+    "files": [
+      {
+        "file": "ensembl_mdgolden_genes.tsv",
+        "sha256": "a5abd56684f175c3017bd419dbaa08b7c74d25e1503f9b1386fecfc2a443a29e"
+      },
+      {
+        "file": "ensembl_mdgolden_homologs.tsv",
+        "sha256": "e54af85bd92ba2d6541fc97bc9095628f33963158ada2c4b3191ee5f3ae3d263"
+      },
+      {
+        "file": "GDDH13_v1.1_gene_models_20170612.gff3.gz",
+        "sha256": "d1b77a4e6290d4c1185ac2d0dbec1c9a09efa03ba1eddb5cc0d15512e402044a"
+      },
+      {
+        "file": "tair.gaf.gz",
+        "sha256": "582ea7a8cbbae9427b6f68909681adae82d5cfb028b3189d00986ad918c23b45"
+      }
+    ]
+  }
+}

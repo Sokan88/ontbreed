@@ -1,0 +1,11 @@
+{
+  "dataset_id": "kegg_pathway",
+  "source": "KEGG (academic license)",
+  "parser": "etl/load_kegg.py",
+  "tables": [
+    "gene_kegg",
+    "kegg_pathway"
+  ],
+  "redistribution": "ACADEMIC_NONCOMMERCIAL",
+  "status": "LICENSE_CHECK_REQUIRED"
+}

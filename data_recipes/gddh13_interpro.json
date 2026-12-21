@@ -1,0 +1,75 @@
+{
+  "dataset_id": "gddh13_interpro",
+  "resource_id": "gddh13_interpro",
+  "name": "GDDH13 v1.1 InterPro domains and InterPro-to-GO mapping",
+  "version": "gddh13-interpro-2026-12-11",
+  "provides": [
+    "protein_domain",
+    "go_annotation",
+    "ipr_go"
+  ],
+  "requires": [
+    "gddh13_annotation"
+  ],
+  "source": {
+    "official_portal": "GDR / Genome Database for Rosaceae",
+    "file_name": "GDDH13_v1.1_interpro.txt.tar.gz",
+    "expected_sha256": "1d388b088bf862060ed0d165bdd3f8922cff3a2c483f0b212ec8543176adf8da",
+    "bytes": 5376432,
+    "redistribution": "DENY"
+  },
+  "acquisition": {
+    "source": "GDR / Genome Database for Rosaceae",
+    "file_name": "GDDH13_v1.1_interpro.txt.tar.gz",
+    "note": "User obtains the official file; exact SHA256 pins this version."
+  },
+  "assembly": {
+    "assembly_id": "GDDH13_v1.1",
+    "name": "GDDH13 v1.1",
+    "taxon": "Malus x domestica",
+    "coordinate_system": "GDDH13_v1.1",
+    "identity_source": "GDR GDDH13 v1.1 gene models and QTL rows explicitly labelled GDDH13 v1.1",
+    "note": "Exact registry identity is used by scientific actions; a genome string on one record is provenance, not proof of assembly equality."
+  },
+  "license": {
+    "mode": "user_attestation",
+    "record_required": true,
+    "permission": {
+      "acquire": "USER_ACTION",
+      "local_research": "UNVERIFIED",
+      "cache": "UNVERIFIED",
+      "derivative_database": "UNVERIFIED",
+      "redistribute": "DENY",
+      "external_model_transfer": "DENY",
+      "service_provision": "DENY"
+    },
+    "note": "Typed record attests lawful local access only; no redistribution, service or model-transfer right."
+  },
+  "parser": "gddh13_interpro",
+  "tables": [
+    "gene_domain",
+    "ipr_go"
+  ],
+  "validation": {
+    "expected_counts": {
+      "gene_domain": 213479,
+      "ipr_go": 8370
+    },
+    "assembly_id": "GDDH13_v1.1",
+    "annotation_not_function": true,
+    "note": "InterPro/GO annotation is not experimental functional validation."
+  },
+  "status": "EXECUTABLE_TESTED",
+  "note": "InterPro domains and the InterPro2GO mapping from the GDR annotation; no expression or causal claim.",
+  "indexes": [
+    {
+      "name": "idx_gene_domain_gene",
+      "table": "gene_domain",
+      "columns": [
+        "gene_id"
+      ]
+    }
+  ],
+  "tested_at": "2026-12-11",
+  "test_evidence": "release_audit/resource_manager_evidence.json (local read-only evidence)"
+}

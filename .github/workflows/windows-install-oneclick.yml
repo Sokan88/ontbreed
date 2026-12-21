@@ -1,0 +1,94 @@
+name: windows-install-oneclick
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/windows-install-oneclick.yml
+      - install.ps1
+      - doctor.ps1
+      - scripts/**
+      - package.json
+
+permissions:
+  contents: read
+
+jobs:
+  oneclick:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Parse installer and doctor (syntax gate)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          foreach ($f in @('install.ps1','doctor.ps1')) {
+            $errs=$null;$toks=$null
+            [void][System.Management.Automation.Language.Parser]::ParseFile((Join-Path $PWD $f),[ref]$toks,[ref]$errs)
+            if ($errs.Count -gt 0) { throw "$f parse errors: $($errs[0].Message)" }
+            Write-Output "$f PARSE OK"
+          }
+
+      - name: Clean-install structure check (no data)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $p = Start-Process -FilePath python -ArgumentList @('scripts/clean_install_check.py') -Wait -PassThru -NoNewWindow
+          Write-Output "clean_check_exit=$($p.ExitCode)"
+          if ($p.ExitCode -notin @(0,2)) { throw "clean_install_check failed rc=$($p.ExitCode)" }
+          exit 0
+
+      - name: Run install.ps1 -SkipData (no data download; pip may use network) and gate the status
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $stdout = Join-Path $env:RUNNER_TEMP 'ontbreed-install.stdout.log'
+          $stderr = Join-Path $env:RUNNER_TEMP 'ontbreed-install.stderr.log'
+          $repoPath = (Resolve-Path -LiteralPath '.').ProviderPath
+          $installerPath = Join-Path $repoPath 'install.ps1'
+          # Still exercise the installer's default -Repo resolution, even in Windows PowerShell 5.1.
+          $p = Start-Process -FilePath powershell.exe -WorkingDirectory $repoPath -ArgumentList @('-ExecutionPolicy','Bypass','-NoProfile','-File',('"' + $installerPath + '"'),'-SkipData') -Wait -PassThru -NoNewWindow -RedirectStandardOutput $stdout -RedirectStandardError $stderr
+          $code = $p.ExitCode
+          $out = (Get-Content $stdout -Raw) + "`n" + (Get-Content $stderr -Raw)
+          Write-Output $out
+          Write-Output "installer_exit=$code"
+          $m = [regex]::Match($out, 'INSTALL_STATUS=([A-Z_]+)')
+          if (-not $m.Success) { throw 'installer did not print INSTALL_STATUS' }
+          $status = $m.Groups[1].Value
+          Write-Output "resolved_status=$status"
+          # Exit 0 = fully ready; exit 2 = installed but needs data/host. With -SkipData no data is
+          # EXPECTED, so both 0 and 2 are healthy no-data states and must NOT be treated as failure.
+          if ($code -ne 2) { throw "installer -SkipData must return 2, got $code" }
+          if (($code -eq 0 -and $status -ne 'INSTALL_PASS') -or ($code -eq 2 -and $status -notin @('INSTALLED_NEED_DATA','HOST_NOT_REGISTERED'))) {
+            throw "installer reported $status - a critical step failed; -SkipData must not report DATA_BUILD_FAILED/FAIL"
+          }
+          exit 0
+
+      - name: Product-LIVE software regression (not host or scientific acceptance)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $vpy = Join-Path $PWD '.venv/Scripts/python.exe'
+          & $vpy -m unittest discover -s tests -p test_product_live.py -v
+          if ($LASTEXITCODE -ne 0) { throw 'Product-LIVE Python regression failed' }
+          node --test tests/test_product_live_host.mjs
+          if ($LASTEXITCODE -ne 0) { throw 'Product-LIVE Node regression failed' }
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-install-oneclick-result
+          path: |
+            install.log
+            pip.log
+            ${{ runner.temp }}/ontbreed-install.stdout.log
+            ${{ runner.temp }}/ontbreed-install.stderr.log

@@ -1,0 +1,128 @@
+name: Windows DSH host install and browser smoke
+
+# Manual only. This job is intentionally not a package-only "green" check:
+# GitHub-hosted runners do not ship the DSH desktop/runtime. When `dsh` is
+# absent the job writes HOST_NOT_INSTALLED and fails; it never reports a pass.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  host-install:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Build rc package
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          npm pack
+          $tgz = Get-ChildItem -File -Filter 'dsh-ontbreed-v2-*.tgz' | Select-Object -First 1
+          if (-not $tgz) { throw 'package tarball not produced' }
+          $tgz.FullName | Set-Content -Encoding utf8 package-path.txt
+          Get-Item $tgz.FullName | Select-Object FullName, Length | Format-List
+
+      - name: Detect DSH host
+        id: host
+        shell: pwsh
+        run: |
+          $cmd = Get-Command dsh -ErrorAction SilentlyContinue
+          New-Item -ItemType Directory -Force host-evidence | Out-Null
+          if (-not $cmd) {
+            '{"status":"HOST_NOT_INSTALLED","checked":"dsh command on PATH"}' |
+              Set-Content -Encoding utf8 host-evidence/host-status.json
+            Write-Error 'HOST_NOT_INSTALLED: GitHub-hosted runner has no DSH distribution; no host pass claimed'
+            exit 3
+          }
+          $cmd.Source | Set-Content -Encoding utf8 host-evidence/dsh-path.txt
+          'available=true' | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+
+      - name: Install plugin into clean web profile
+        if: steps.host.outputs.available == 'true'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          New-Item -ItemType Directory -Force host-evidence | Out-Null
+          dsh --profile ontbreed-ci-r29 --from-default-profile web --dump-config |
+            Out-File -Encoding utf8 host-evidence/profile-template.txt
+          $tgz = Get-Content package-path.txt
+          dsh plugin --profile ontbreed-ci-r29 add $tgz 2>&1 |
+            Tee-Object -FilePath host-evidence/plugin-install.log
+          dsh plugin --profile ontbreed-ci-r29 list 2>&1 |
+            Out-File -Encoding utf8 host-evidence/plugin-list.txt
+
+      - name: Boot host and check routes
+        if: steps.host.outputs.available == 'true'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:ONTBREED_DB = Join-Path $env:RUNNER_TEMP 'ontbreed-ci-empty.sqlite'
+          $log = Join-Path $env:RUNNER_TEMP 'dsh-host.log'
+          $proc = Start-Process -FilePath 'dsh' -ArgumentList @(
+            '--profile','ontbreed-ci-r29','--port','55800','--no-open'
+          ) -PassThru -RedirectStandardOutput $log -RedirectStandardError ($log + '.err')
+          $proc.Id | Out-File -Encoding utf8 host-evidence/host-pid.txt
+          $url = $null
+          for ($i = 0; $i -lt 60; $i++) {
+            Start-Sleep -Seconds 2
+            if (Test-Path $log) {
+              $m = Select-String -Path $log -Pattern 'http://127\.0\.0\.1:\d+' -ErrorAction SilentlyContinue |
+                Select-Object -First 1
+              if ($m) { $url = $m.Matches[0].Value; break }
+            }
+          }
+          if (-not $url) { throw 'host did not print a web URL' }
+          $url | Set-Content -Encoding utf8 host-evidence/host-url.txt
+          foreach ($path in @('health','meta','network_ui','breeding_ui')) {
+            $r = Invoke-WebRequest -UseBasicParsing "$url/plugin/ontbreed-v2/$path" -TimeoutSec 30
+            "$path $($r.StatusCode) $($r.RawContentLength)" |
+              Tee-Object -FilePath host-evidence/routes.txt -Append
+            if ($path -eq 'network_ui' -and $r.RawContentLength -gt 200000) {
+              throw "network_ui is monolithic-sized: $($r.RawContentLength)"
+            }
+          }
+          $health = Invoke-RestMethod -Uri "$url/plugin/ontbreed-v2/health" -TimeoutSec 30
+          $health | ConvertTo-Json -Depth 6 | Out-File -Encoding utf8 host-evidence/health.json
+          if ($health.tools.registered.Count -lt 20) { throw 'plugin tools not registered' }
+
+      - name: Browser render with headless Chrome
+        if: steps.host.outputs.available == 'true'
+        shell: pwsh
+        run: |
+          $chrome = @(
+            'C:\Program Files\Google\Chrome\Application\chrome.exe',
+            'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe'
+          ) | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $chrome) {
+            '{"status":"BROWSER_NOT_AVAILABLE"}' | Out-File -Encoding utf8 host-evidence/browser-status.json
+            Write-Error 'BROWSER_NOT_AVAILABLE: headless Chrome not found'
+            exit 4
+          }
+          $url = Get-Content host-evidence/host-url.txt
+          & $chrome --headless=new --no-sandbox --disable-gpu `
+            --user-data-dir="$env:RUNNER_TEMP\chrome-ci" --virtual-time-budget=8000 `
+            --dump-dom "$url/plugin/ontbreed-v2/network_ui" 2>$null |
+            Out-File -Encoding utf8 host-evidence/network-dom.html
+          $dom = Get-Content host-evidence/network-dom.html -Raw
+          $data = [ordered]@{
+            status = 'RENDERED'
+            chars = $dom.Length
+            blocked_markers = ([regex]::Matches($dom, 'BLOCKED')).Count
+            data_node_markers = ([regex]::Matches($dom, 'data-node=')).Count
+          }
+          $data | ConvertTo-Json | Out-File -Encoding utf8 host-evidence/browser-status.json
+          if ($dom.Length -lt 1000) { throw 'browser DOM too small' }
+
+      - name: Upload host evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dsh-host-evidence
+          path: host-evidence/
+          if-no-files-found: warn

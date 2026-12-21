@@ -1,0 +1,17 @@
+# Never ship local data, embedded knowledge pages, caches or developer configs.
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/.pytest_cache/
+**/.venv/
+**/node_modules/
+**/*.local.json
+network_runtime/index.html
+breeding_runtime/index.html
+data/*.sqlite
+data/*.db
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/*.bak
+**/*.BAK

@@ -1,0 +1,247 @@
+{
+  "nodes": 733,
+  "links": 1522,
+  "kinds": {
+    "navigation": 360,
+    "database": 564,
+    "reference": 530,
+    "study": 68
+  },
+  "tables": 33,
+  "table_rows": 558,
+  "accessions": 20,
+  "observations": 58,
+  "actions": 10,
+  "topics": {
+    "T1": {
+      "object_id": "T1",
+      "accessions": 20,
+      "observations": 58,
+      "source_tables": 30,
+      "study_edges": 8,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "T2": {
+      "object_id": "T2",
+      "accessions": 0,
+      "observations": 58,
+      "source_tables": 14,
+      "study_edges": 26,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "T3": {
+      "object_id": "T3",
+      "accessions": 0,
+      "observations": 0,
+      "source_tables": 17,
+      "study_edges": 35,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "T4": {
+      "object_id": "T4",
+      "accessions": 0,
+      "observations": 0,
+      "source_tables": 20,
+      "study_edges": 19,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "T5": {
+      "object_id": "T5",
+      "accessions": 0,
+      "observations": 0,
+      "source_tables": 12,
+      "study_edges": 0,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "无已登记研究证据关系",
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "T6": {
+      "object_id": "T6",
+      "accessions": 0,
+      "observations": 0,
+      "source_tables": 2,
+      "study_edges": 0,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "无已登记研究证据关系",
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "T7": {
+      "object_id": "T7",
+      "accessions": 0,
+      "observations": 0,
+      "source_tables": 33,
+      "study_edges": 1,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    }
+  },
+  "crops": {
+    "apple": {
+      "object_id": "cropnav:apple",
+      "accessions": 2,
+      "observations": 0,
+      "source_tables": 11,
+      "study_edges": 20,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "无已收录库存级观测",
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "peach": {
+      "object_id": "cropnav:peach",
+      "accessions": 6,
+      "observations": 36,
+      "source_tables": 4,
+      "study_edges": 17,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "pear": {
+      "object_id": "cropnav:pear",
+      "accessions": 2,
+      "observations": 0,
+      "source_tables": 5,
+      "study_edges": 3,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "无已收录库存级观测",
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "cherry": {
+      "object_id": "cropnav:cherry",
+      "accessions": 2,
+      "observations": 3,
+      "source_tables": 1,
+      "study_edges": 2,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "plum": {
+      "object_id": "cropnav:plum",
+      "accessions": 1,
+      "observations": 0,
+      "source_tables": 4,
+      "study_edges": 2,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "无已收录库存级观测",
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "citrus": {
+      "object_id": "cropnav:citrus",
+      "accessions": 2,
+      "observations": 0,
+      "source_tables": 0,
+      "study_edges": 1,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "无已收录库存级观测",
+        "无已收录相关原始表格",
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "grape": {
+      "object_id": "cropnav:grape",
+      "accessions": 3,
+      "observations": 14,
+      "source_tables": 0,
+      "study_edges": 1,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "无已收录相关原始表格",
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    },
+    "strawberry": {
+      "object_id": "cropnav:strawberry",
+      "accessions": 2,
+      "observations": 5,
+      "source_tables": 5,
+      "study_edges": 1,
+      "scope": "当前参考包；主题计数为检索范围，不是独立实验或全库科学覆盖",
+      "gaps": [
+        "生产SQLite未连接；不代表外部资料不存在"
+      ]
+    }
+  },
+  "tests": [
+    {
+      "name": "all objects and links unique and valid",
+      "result": "PASS"
+    },
+    {
+      "name": "all seven topics have actionable coverage",
+      "result": "PASS"
+    },
+    {
+      "name": "all eight crops return real accession records",
+      "result": "PASS"
+    },
+    {
+      "name": "grape true comparative record scope",
+      "result": "PASS"
+    },
+    {
+      "name": "strawberry and cherry actual observations",
+      "result": "PASS"
+    },
+    {
+      "name": "pear study-specific association and marker link",
+      "result": "PASS"
+    },
+    {
+      "name": "pear breeding populations real parent labels",
+      "result": "PASS"
+    },
+    {
+      "name": "apple S allele record is not identity or compatibility conclusion",
+      "result": "PASS"
+    },
+    {
+      "name": "raw table action returns actual table and data",
+      "result": "PASS"
+    },
+    {
+      "name": "Mg year/treatment links are context only",
+      "result": "PASS"
+    },
+    {
+      "name": "evidence action preserves status",
+      "result": "PASS"
+    },
+    {
+      "name": "no invented taxon to mechanism path",
+      "result": "PASS"
+    },
+    {
+      "name": "reference-only and explicit data gaps",
+      "result": "PASS"
+    }
+  ],
+  "authority": "reference-only; prior scientific claims not independently reaudited"
+}

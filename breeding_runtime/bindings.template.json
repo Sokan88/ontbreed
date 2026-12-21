@@ -1,0 +1,587 @@
+{
+  "snapshot_sha256": null,
+  "mapping_version": "template-2026-12-11",
+  "approved_by": "template; not an approval",
+  "source_basis": {
+    "repository": null,
+    "build_engine.py_blob": "1e62c826e514ea29b1d7147d5665bf3f7015ede9",
+    "data-query.py_blob": "69fbcfd9646fa0cc300c7e88207105e854f738f9",
+    "index.js_blob": "a30d1c0bb2bcb48a775b7b5db1c684e1fa5b182d"
+  },
+  "bindings": {
+    "gene": {
+      "enabled": true,
+      "table": "gddh13_gene",
+      "entity_type": "Gene",
+      "key": [
+        "gene_id"
+      ],
+      "display": [
+        "gene_id",
+        "name"
+      ],
+      "filter_fields": [
+        "chr"
+      ],
+      "attributes": [
+        "start",
+        "end",
+        "strand"
+      ],
+      "source": "GDR GDDH13",
+      "source_version": "GDDH13 v1.1 gene models; ETL bootstrap-p0-p1 v1 (2026-12-07); snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "分子与遗传",
+      "taxon": "Malus domestica",
+      "assembly": "GDDH13 v1.1",
+      "coordinate_system": "GFF3 1-based closed; verify local file",
+      "approved_by": "template; not an approval"
+    },
+    "transcript": {
+      "enabled": true,
+      "table": "gddh13_mrna",
+      "entity_type": "Transcript",
+      "key": [
+        "mrna_id"
+      ],
+      "display": [
+        "mrna_id"
+      ],
+      "filter_fields": [
+        "gene_id"
+      ],
+      "attributes": [],
+      "source": "GDR GDDH13",
+      "source_version": "GDDH13 v1.1 gene models; ETL bootstrap-p0-p1 v1 (2026-12-07); snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "分子与遗传",
+      "taxon": "Malus domestica",
+      "assembly": "GDDH13 v1.1",
+      "approved_by": "template; not an approval"
+    },
+    "genesys_malus": {
+      "enabled": true,
+      "table": "genesys_malus",
+      "entity_type": "Accession",
+      "key": [
+        "INSTCODE",
+        "ACCENUMB"
+      ],
+      "display": [
+        "ACCENAME",
+        "ACCENUMB"
+      ],
+      "filter_fields": [
+        "INSTCODE",
+        "GENUS",
+        "SPECIES"
+      ],
+      "attributes": [
+        "ORIGCTY"
+      ],
+      "source": "Genesys",
+      "source_version": "Genesys-PGR export; ETL loader unrecorded; snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "种质资源",
+      "source_url": null,
+      "approved_by": "template; not an approval"
+    },
+    "genesys_prunus": {
+      "enabled": true,
+      "table": "genesys_prunus",
+      "entity_type": "Accession",
+      "key": [
+        "INSTCODE",
+        "ACCENUMB"
+      ],
+      "display": [
+        "ACCENAME",
+        "ACCENUMB"
+      ],
+      "filter_fields": [
+        "INSTCODE",
+        "GENUS",
+        "SPECIES"
+      ],
+      "attributes": [
+        "ORIGCTY"
+      ],
+      "source": "Genesys",
+      "source_version": "Genesys-PGR export; ETL loader unrecorded; snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "种质资源",
+      "source_url": null,
+      "approved_by": "template; not an approval"
+    },
+    "genesys_pyrus": {
+      "enabled": true,
+      "table": "genesys_pyrus",
+      "entity_type": "Accession",
+      "key": [
+        "INSTCODE",
+        "ACCENUMB"
+      ],
+      "display": [
+        "ACCENAME",
+        "ACCENUMB"
+      ],
+      "filter_fields": [
+        "INSTCODE",
+        "GENUS",
+        "SPECIES"
+      ],
+      "attributes": [
+        "ORIGCTY"
+      ],
+      "source": "Genesys",
+      "source_version": "Genesys-PGR export; ETL loader unrecorded; snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "种质资源",
+      "source_url": null,
+      "approved_by": "template; not an approval"
+    },
+    "genesys_vitis": {
+      "enabled": true,
+      "table": "genesys_vitis",
+      "entity_type": "Accession",
+      "key": [
+        "INSTCODE",
+        "ACCENUMB"
+      ],
+      "display": [
+        "ACCENAME",
+        "ACCENUMB"
+      ],
+      "filter_fields": [
+        "INSTCODE",
+        "GENUS",
+        "SPECIES"
+      ],
+      "attributes": [
+        "ORIGCTY"
+      ],
+      "source": "Genesys",
+      "source_version": "Genesys-PGR export; ETL loader unrecorded; snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "种质资源",
+      "source_url": null,
+      "approved_by": "template; not an approval"
+    },
+    "genesys_fragaria": {
+      "enabled": true,
+      "table": "genesys_fragaria",
+      "entity_type": "Accession",
+      "key": [
+        "INSTCODE",
+        "ACCENUMB"
+      ],
+      "display": [
+        "ACCENAME",
+        "ACCENUMB"
+      ],
+      "filter_fields": [
+        "INSTCODE",
+        "GENUS",
+        "SPECIES"
+      ],
+      "attributes": [
+        "ORIGCTY"
+      ],
+      "source": "Genesys",
+      "source_version": "Genesys-PGR export; ETL loader unrecorded; snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "种质资源",
+      "source_url": null,
+      "approved_by": "template; not an approval"
+    },
+    "genesys_citrus": {
+      "enabled": true,
+      "table": "genesys_citrus",
+      "entity_type": "Accession",
+      "key": [
+        "INSTCODE",
+        "ACCENUMB"
+      ],
+      "display": [
+        "ACCENAME",
+        "ACCENUMB"
+      ],
+      "filter_fields": [
+        "INSTCODE",
+        "GENUS",
+        "SPECIES"
+      ],
+      "attributes": [
+        "ORIGCTY"
+      ],
+      "source": "Genesys",
+      "source_version": "Genesys-PGR export; ETL loader unrecorded; snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "种质资源",
+      "source_url": null,
+      "approved_by": "template; not an approval"
+    },
+    "genesys_musa": {
+      "enabled": true,
+      "table": "genesys_musa",
+      "entity_type": "Accession",
+      "key": [
+        "INSTCODE",
+        "ACCENUMB"
+      ],
+      "display": [
+        "ACCENAME",
+        "ACCENUMB"
+      ],
+      "filter_fields": [
+        "INSTCODE",
+        "GENUS",
+        "SPECIES"
+      ],
+      "attributes": [
+        "ORIGCTY"
+      ],
+      "source": "Genesys",
+      "source_version": "Genesys-PGR export; ETL loader unrecorded; snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "种质资源",
+      "source_url": null,
+      "approved_by": "template; not an approval"
+    },
+    "genesys_rubus": {
+      "enabled": true,
+      "table": "genesys_rubus",
+      "entity_type": "Accession",
+      "key": [
+        "INSTCODE",
+        "ACCENUMB"
+      ],
+      "display": [
+        "ACCENAME",
+        "ACCENUMB"
+      ],
+      "filter_fields": [
+        "INSTCODE",
+        "GENUS",
+        "SPECIES"
+      ],
+      "attributes": [
+        "ORIGCTY"
+      ],
+      "source": "Genesys",
+      "source_version": "Genesys-PGR export; ETL loader unrecorded; snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "种质资源",
+      "source_url": null,
+      "approved_by": "template; not an approval"
+    },
+    "gene_annot": {
+      "enabled": true,
+      "table": "gene_annot",
+      "entity_type": "AnnotationRecord",
+      "key": [
+        "gene_id"
+      ],
+      "display": [
+        "gene_id",
+        "symbol"
+      ],
+      "filter_fields": [
+        "gene_id"
+      ],
+      "attributes": [
+        "description",
+        "evalue",
+        "match_url"
+      ],
+      "source": "GDR GDDH13",
+      "source_version": "GDDH13 v1.1 gene models; ETL bootstrap-p0-p1 v1 (2026-12-07); snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "分子与遗传",
+      "taxon": "Malus domestica",
+      "assembly": "GDDH13 v1.1",
+      "approved_by": "template; not an approval"
+    },
+    "kegg_pathway": {
+      "enabled": true,
+      "table": "kegg_pathway",
+      "entity_type": "Pathway",
+      "key": [
+        "id"
+      ],
+      "display": [
+        "id",
+        "name"
+      ],
+      "filter_fields": [],
+      "attributes": [],
+      "source": "KEGG (local)",
+      "source_version": "local snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "分子与遗传",
+      "approved_by": "template; not an approval"
+    },
+    "ipr_go": {
+      "enabled": true,
+      "table": "ipr_go",
+      "entity_type": "DomainGO",
+      "key": [
+        "ipr",
+        "go_id"
+      ],
+      "display": [
+        "ipr",
+        "go_id"
+      ],
+      "filter_fields": [
+        "ipr"
+      ],
+      "attributes": [],
+      "source": "InterPro2GO (local)",
+      "source_version": "local snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "分子与遗传",
+      "approved_by": "template; not an approval"
+    },
+    "ortholog": {
+      "enabled": true,
+      "table": "ortholog",
+      "entity_type": "OrthologyRecord",
+      "key": [
+        "gene_id",
+        "ortholog_id"
+      ],
+      "display": [
+        "gene_id",
+        "ortholog_id",
+        "species"
+      ],
+      "filter_fields": [
+        "gene_id",
+        "species"
+      ],
+      "attributes": [
+        "type",
+        "score"
+      ],
+      "source": "Ortholog assignments (local)",
+      "source_version": "local snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "分子与遗传",
+      "approved_by": "template; not an approval"
+    },
+    "expression": {
+      "enabled": true,
+      "table": "expression",
+      "entity_type": "ExpressionRecord",
+      "key": [
+        "dataset",
+        "gene_id",
+        "sample"
+      ],
+      "display": [
+        "dataset",
+        "gene_id",
+        "sample"
+      ],
+      "filter_fields": [
+        "gene_id",
+        "dataset",
+        "sample"
+      ],
+      "attributes": [
+        "value"
+      ],
+      "source": "GEO/ArrayExpress expression (local)",
+      "source_version": "local snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "分子与遗传",
+      "approved_by": "template; not an approval"
+    },
+    "pedigree": {
+      "enabled": true,
+      "table": "pedigree",
+      "entity_type": "PedigreeRecord",
+      "key": [
+        "accession",
+        "source"
+      ],
+      "display": [
+        "accession",
+        "maternal_parent",
+        "paternal_parent"
+      ],
+      "filter_fields": [
+        "accession",
+        "species"
+      ],
+      "attributes": [
+        "genus",
+        "species"
+      ],
+      "source": "GDR pedigree (local)",
+      "source_version": "local snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "种质资源",
+      "approved_by": "template; not an approval"
+    },
+    "literature_doc": {
+      "enabled": true,
+      "table": "literature_doc",
+      "entity_type": "Publication",
+      "key": [
+        "pmid"
+      ],
+      "display": [
+        "pmid",
+        "title"
+      ],
+      "filter_fields": [
+        "pmid"
+      ],
+      "attributes": [
+        "doi",
+        "pmcid",
+        "year",
+        "journal"
+      ],
+      "source": "Europe PMC bibliographic (local cache)",
+      "source_version": "local snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "科研应用",
+      "approved_by": "template; not an approval"
+    },
+    "literature_fulltext": {
+      "enabled": true,
+      "table": "literature_fulltext",
+      "entity_type": "FulltextRecord",
+      "key": [
+        "pmcid"
+      ],
+      "display": [
+        "pmcid",
+        "pmid"
+      ],
+      "filter_fields": [
+        "pmcid"
+      ],
+      "attributes": [
+        "sha256",
+        "n_bytes"
+      ],
+      "source": "Europe PMC OA JATS (local)",
+      "source_version": "local snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "科研应用",
+      "approved_by": "template; not an approval"
+    },
+    "trait_term": {
+      "enabled": true,
+      "table": "trait_term",
+      "entity_type": "ObservationVariable",
+      "key": [
+        "term"
+      ],
+      "display": [
+        "term",
+        "variable"
+      ],
+      "filter_fields": [
+        "term"
+      ],
+      "attributes": [
+        "co_id",
+        "unit",
+        "ontology"
+      ],
+      "source": "CO_370 / trait term (local)",
+      "source_version": "local snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "育种目标与表型",
+      "approved_by": "template; not an approval"
+    },
+    "genotype_marker": {
+      "enabled": true,
+      "table": "genotype_marker",
+      "entity_type": "Marker",
+      "key": [
+        "marker_id"
+      ],
+      "display": [
+        "marker_id",
+        "marker_name"
+      ],
+      "filter_fields": [
+        "dataset",
+        "landmark"
+      ],
+      "attributes": [
+        "gdr_name",
+        "pos_start",
+        "pos_stop"
+      ],
+      "source": "Genotype marker (local)",
+      "source_version": "local snapshot ontbreed-v1",
+      "source_manifest_ref": null,
+      "topic": "分子与遗传",
+      "approved_by": "template; not an approval"
+    }
+  },
+  "joins": [
+    {
+      "id": "gddh13_gene_transcript",
+      "enabled": true,
+      "status": "APPROVED",
+      "subject": "gene",
+      "object": "transcript",
+      "predicate": "has_transcript",
+      "pairs": [
+        [
+          "gene_id",
+          "gene_id"
+        ]
+      ],
+      "identity_basis": "SOURCE_FOREIGN_KEY",
+      "approval_ref": "local-review:fk-orphan0-dupe0-2026-12-10",
+      "provenance_ref": null,
+      "cardinality": "1:N"
+    },
+    {
+      "id": "gene_annotation",
+      "enabled": true,
+      "status": "APPROVED",
+      "subject": "gene",
+      "object": "gene_annot",
+      "predicate": "has_annotation_record",
+      "pairs": [
+        [
+          "gene_id",
+          "gene_id"
+        ]
+      ],
+      "identity_basis": "SOURCE_FOREIGN_KEY",
+      "approval_ref": "local-review:gene_annot-gene_id-1to1-2026-12-10",
+      "provenance_ref": null,
+      "cardinality": "1:1",
+      "genomic_identity_ref": "gddh13_gene.gene_id PK; gene_annot.gene_id unique 33928 = 1:1"
+    }
+  ],
+  "unmapped_inventory": [
+    "gdr_germplasm",
+    "gdr_qtl",
+    "gdr_marker",
+    "gene_annot",
+    "gene_domain",
+    "ipr_go",
+    "gene_kegg",
+    "kegg_pathway",
+    "ortholog",
+    "phenotype",
+    "pedigree",
+    "expression",
+    "genotype",
+    "literature",
+    "claims"
+  ],
+  "policy": "Template only. All bindings and joins are disabled until the user verifies local tables, key uniqueness, release and provenance; never join by name. No local manifest or data is included."
+}

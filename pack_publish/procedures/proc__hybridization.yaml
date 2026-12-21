@@ -1,0 +1,210 @@
+id: proc:hybridization
+method: method:hybridization
+goal: 通过有性杂交使不同亲本的基因重组，在分离世代按目标性状选择，育成兼具双亲优良性状的新品种。
+preconditions:
+- 亲本间有性亲和、花期可调
+- 掌握去雄与人工授粉技术（去雄仅对两性花且自交可育类型必要）
+- 有隔离条件与足够的分离群体种植面积
+- 亲本花期相遇，或可用花期调节/花粉贮藏使花期相遇
+- 了解双亲亲和性、育性与结实率；近亲或远缘杂交需准备克服不亲和的方案
+steps:
+- id: h1
+  label: 育种目标与亲本选配
+  action: 明确目标性状，按「优缺点互补、配合力高、地理或生态远缘、农艺性状过关」四条选配亲本。
+  requires:
+  - method:hybridization
+  depends_on: []
+  check: 双亲优缺点互补；目标性状在至少一个亲本中可稳定表达 亲本选择需依据育种目标与性状遗传规律；数量性状上表现低劣的材料不宜单独作亲本。
+  failure: []
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2a
+- id: h2
+  label: 花期调节与杂交实施
+  action: 用分期播种、短日照处理或剪穗冷藏调节花期；按花结构与自交亲和性决定是否去雄（自交不亲和或雄性不育材料无需去雄），套袋隔离，采集父本花粉人工授粉。
+    花期不遇时用花期调节或花粉贮藏；近亲/多倍体类型间杂交可先做正反交，必要时在不同雌蕊年龄授粉。
+  requires:
+  - role:female-parent
+  - role:male-parent
+  depends_on:
+  - h1
+  produces:
+  - generation:F1
+  check: 花期相遇；杂交果坐果正常；隔离距离达标 去雄仅在必要时执行且彻底；花粉有生活力、隔离可靠；正反交与花期处理记录完整。
+  failure: []
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2a
+- id: h3
+  label: F1 种植与真实性鉴定
+  action: 种植 F1，用标记性状或分子标记剔除假杂种，评价组合的杂种优势与整体表现。F1 整齐度取决于亲本基因型（同质结合亲本的 F1 较一致，高度杂合亲本的
+    F1 即发生分离）。
+  depends_on:
+  - h2
+  check: F1 群体真实性可验证；整齐度按亲本基因型解释，不以「整齐」为统一标准
+  failure: []
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2a
+- id: h4f1
+  label: F1/实生群体直接选择（无性系路线）
+  action: 无性繁殖果树在 F1/实生群体中直接按目标性状选择优良个体，不强制经过 F2。
+  applicability:
+    route: r_clonal_f1
+  depends_on:
+  - h3
+  check: 选择强度与群体规模匹配；设对照品种；本步骤从 F1/实生分离群体中选择，不产生新群体
+  failure: []
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2a
+- id: h5clone
+  label: 无性繁殖固定与品系繁殖
+  action: 入选优良杂交基因型通过嫁接等无性繁殖维持与扩繁——无性繁殖维持不等于使其遗传纯合。
+  applicability:
+    route: r_clonal_f1
+  depends_on:
+  - h4f1
+  check: 无性系性状稳定表达；繁殖系数满足试验需求
+  failure: []
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2a
+- id: h4f2
+  label: F2 及以后分离世代选择（有性推进路线）
+  action: 计划继续有性世代时在 F2 及以后分离世代按目标性状选择；先按性状遗传力决定用单株选择还是混合/集团选择。
+  applicability:
+    route: r_sexual_advance
+  depends_on:
+  - h3
+  produces:
+  - population:segregating
+  check: 选择强度与群体规模匹配；设对照品种
+  failure: []
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2a
+- id: h5stab
+  label: 世代推进与性状稳定
+  action: 按系谱法（单株后代成系）、混合法（多代混合后选）或衍生系法推进，直至目标性状稳定。
+  applicability:
+    route: r_sexual_advance
+  depends_on:
+  - h4f2
+  check: 系内整齐；目标性状稳定表达
+  failure: []
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2a
+- id: h6reg
+  label: 品系比较、区域试验与申报审定
+  action: 品系比较试验 → 区域试验 → 生产试验，评价丰产性、适应性、抗性；走登记/审定路径时完成申报。
+  applicability:
+    route: r_registered_release
+  depends_on_any:
+  - h5stab
+  - h5clone
+  note: 登记路径的进入前提依路线而异：有性推进路线经 h5stab（稳定系），无性系路线经 h5clone（无性固定）。F2 稳定系不是无性系发布的必需前置（独立审核
+    2026-11-04 修复的依赖断裂）。
+  produces:
+  - outcome:cultivar
+  check: 多年多点表现稳定；审定按适用法规
+  failure: []
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2a
+- id: h6rel
+  label: 品系比较与繁殖推广（非审定路径）
+  action: 品系比较试验后依适用法规直接繁殖推广（营养系品种可不经自交纯合）；法规要求审定的地区仍走 r_registered_release。
+  applicability:
+    route: r_direct_release
+  depends_on:
+  - h5clone
+  produces:
+  - outcome:cultivar
+  check: 比较试验表现稳定；推广方式合法合规
+  failure: []
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2a
+decisions:
+- id: d1
+  at_step: h4f2
+  when: 目标性状为质量性状或遗传力较高
+  then: 采用系谱法，F2 即开始单株选择
+  rationale: 遗传力高时早代单株选择的准确性高，可缩短年限
+- id: d2
+  at_step: h4f2
+  when: 目标性状为数量性状且遗传力低
+  then: 采用混合法或集团选择，高代再单株选择
+  rationale: 低遗传力性状早代单株选择误差大，混合可保留变异
+- id: d3
+  at_step: h1
+  when: 只需导入单个已知基因且受体品种已优良
+  then: 改用回交育种（method:hybridization-backcross）而非常规杂交
+  rationale: 常规杂交会打散受体背景，回交只转移目标基因
+- id: d4
+  at_step: h5stab
+  when: 需要缩短育种年限且具备组培条件，且物种与基因型经可行性验证
+  then: 在 F1 或 F2 花药培养产生 DH 系，直接纯合
+  rationale: DH 系一代纯合，可省去多代自交/纯合步骤；不是果树通用步骤
+- id: d5
+  at_step: h2
+  when: 双亲花期不一致
+  then: 优先用花期调节（遮荫/延迟修剪/灌溉/温室）或花粉贮藏；仍不遇时用正反交调整父母本
+  rationale: 花期相遇是授粉受精的前提；花粉贮藏与花期调节是可操作的补救手段。
+- id: d6
+  at_step: h2
+  when: 近亲杂交或多倍体类型间受精率低
+  then: 在不同雌蕊年龄授粉、做正反交；仍不亲和则按远缘杂交处理（胚挽救等）
+  rationale: 授粉时期与父母本方向会影响花粉萌发/花粉管伸长；多倍体类型间常有正反交差异。
+routes:
+- id: r_clonal_f1
+  when:
+    propagation: clonal
+  note: 无性繁殖果树 F1/实生群体直选 + 无性固定路线（苹果/梨/桃等实例）；不强制经过 F2 或高代自交。
+- id: r_sexual_advance
+  when:
+    generation_advance: sexual
+  note: 计划继续有性世代的作物与目标（F2 及以后分离选择 + 稳定化）。
+- id: r_registered_release
+  when:
+    release: registered-cultivar
+  note: 需要登记/审定的发布路径；年限与点数按法规与方案。
+- id: r_direct_release
+  when:
+    release: direct-or-clonal-release
+  note: 非审定路径的繁殖推广；法规要求审定的地区不适用。
+source: src:textbook-fruit-breeding-shen-v2a
+state: derived
+status: published
+owner_review:
+  batch: v070-owner-coreview-2026-11-04
+  reviewer: owner
+  decision: HOLD_REVISE_EXECUTED
+  ref: OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）
+  changes: 主干/条件分支拆分（routes+applicability，proc_engine 可执行）；h4 F2 与 h5 高代稳定拆出主干；h2
+    去雄条件化；h6 审定拆为非审定路径；route_selection 旧字段由 routes 取代
+  publish_whole_only_after: 负责人对可执行版本共同确认
+  requires_owner_resign: true
+  approved_at: null
+evidence_refs:
+- src: src:textbook-fruit-breeding-shen-v2a
+  locator: 果树育种学 > （一）提高杂交受精可能性
+  quote: 通过调节花期即延迟开花或促进开花，可以实现杂交的可能性
+  grade: A
+- src: src:textbook-fruit-breeding-shen-v2a
+  locator: 果树育种学 > （三）提高杂交工作效率
+  quote: 用稀释的花粉授粉可以节省花粉用量
+  grade: A
+scope:
+  domain: fruit-tree-breeding
+  crop: any
+  route_type: conditional-routes
+requires_context:
+- crop
+- breeding_goal
+- reproductive_system
+- parental_genotypes
+- propagation_strategy
+- propagation
+- generation_advance
+- release
+route_type: conditional-routes
+crop_instance_examples:
+- crop: crop:apple
+  route: r_clonal_f1
+  note: 苹果杂交后常直接评价 F1 实生后代，选中后嫁接固定；该实例不能替代梨/柑橘/桃/葡萄等其他路线。
+pre_publish_status: draft
+published_under: v070-batch4-subgraph

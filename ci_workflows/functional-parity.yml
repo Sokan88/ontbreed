@@ -1,0 +1,108 @@
+name: functional-parity
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/functional-parity.yml
+      - baseline/**
+      - scripts/**
+      - release_audit/**
+
+permissions:
+  contents: read
+
+jobs:
+  parity:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Python deps (openpyxl)
+        shell: pwsh
+        run: python -m pip install --upgrade openpyxl
+
+      - name: Build and extract the release candidate
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $root = Join-Path $env:RUNNER_TEMP 'r28-parity'
+          $pkgDir = Join-Path $root 'pkg'
+          $extract = Join-Path $root 'extract'
+          New-Item -ItemType Directory -Force $pkgDir, $extract | Out-Null
+          Get-ChildItem -Path . -Recurse -Directory -Filter '__pycache__' -ErrorAction SilentlyContinue |
+            Remove-Item -Recurse -Force
+          npm pack --pack-destination $pkgDir | Out-Null
+          $tgz = Get-ChildItem (Join-Path $pkgDir '*.tgz') | Select-Object -First 1
+          tar -xzf $tgz.FullName -C $extract
+          "PACKAGE_ROOT=$(Join-Path $extract 'package')" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "HOST_RESULT=$root" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "PACKAGE_SHA256=$((Get-FileHash $tgz.FullName -Algorithm SHA256).Hash)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Build two independent literature databases from the same OA XML
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $jats = Join-Path $env:HOST_RESULT 'jats'
+          New-Item -ItemType Directory -Force $jats | Out-Null
+          $jatsUrl = 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10059968/fullTextXML'
+          $ok = $false
+          for ($i=1; $i -le 4; $i++) {
+            try { Invoke-WebRequest -UseBasicParsing -Uri $jatsUrl -OutFile (Join-Path $jats 'PMC10059968.xml') -TimeoutSec 40; if ((Get-Item (Join-Path $jats 'PMC10059968.xml')).Length -gt 1000) { $ok = $true; break } }
+            catch { Write-Output "Europe PMC attempt $i failed: $($_.Exception.Message)"; Start-Sleep -Seconds (5*$i) }
+          }
+          if (-not $ok) { Write-Output 'BLOCKED_NETWORK: Europe PMC fullTextXML unavailable after retries'; throw 'BLOCKED_NETWORK (Europe PMC 503/network) - not faking a pass' }
+          foreach ($n in @('a', 'b')) {
+            $db = Join-Path $env:HOST_RESULT "db-$n/ontbreed.sqlite"
+            New-Item -ItemType Directory -Force (Split-Path $db) | Out-Null
+            python "$env:PACKAGE_ROOT/scripts/ci_oa_resource_install.py" --root $env:PACKAGE_ROOT --jats $jats --db $db --version cleanhost-parity --out (Join-Path $env:HOST_RESULT "resource-$n.json")
+            if ($LASTEXITCODE -ne 0) { throw "OA install $n failed" }
+          }
+
+          python "$env:PACKAGE_ROOT/scripts/parity_compare.py" --env-b $env:PACKAGE_ROOT --baseline "$env:PACKAGE_ROOT/baseline" --db-a (Join-Path $env:HOST_RESULT 'db-a/ontbreed.sqlite') --db-b (Join-Path $env:HOST_RESULT 'db-b/ontbreed.sqlite') --out (Join-Path $env:HOST_RESULT 'parity-literature.json')
+          if ($LASTEXITCODE -ne 0) { throw 'literature data parity failed' }
+
+          python -c "import json,sys; d=json.load(open(sys.argv[1],encoding='utf-8')); assert d['software']['status']=='PASS', d['software']['status']; assert d['data']['status']=='PASS', d['data']['status']; assert d['overall'] in ('PASS','SOFTWARE_DATA_PASS_ACTIONS_NOT_TESTED'), d['overall']; print(d['overall'])" (Join-Path $env:HOST_RESULT 'parity-literature.json')
+          if ($LASTEXITCODE -ne 0) { throw 'parity assertions failed' }
+
+      - name: Compare dynamic literature passages on both databases
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          foreach ($n in @('a', 'b')) {
+            $db = Join-Path $env:HOST_RESULT "db-$n/ontbreed.sqlite"
+            python "$env:PACKAGE_ROOT/network_runtime/dynamic_network.py" --db $db --op passages |
+              Out-File (Join-Path $env:HOST_RESULT "passages-$n.json") -Encoding utf8
+            if ($LASTEXITCODE -ne 0) { throw "passages $n failed" }
+          }
+          python -c "import json,sys; a=json.load(open(sys.argv[1],encoding='utf-8-sig')); b=json.load(open(sys.argv[2],encoding='utf-8-sig')); assert a.get('status')=='OK' and b.get('status')=='OK'; pa=a.get('passages') or []; pb=b.get('passages') or []; assert len(pa)==len(pb) and len(pa)>0, (len(pa),len(pb)); ka=sorted((p.get('pmcid'),p.get('locator')) for p in pa); kb=sorted((p.get('pmcid'),p.get('locator')) for p in pb); assert ka==kb, (ka,kb); print('passages parity PASS', len(ka))" (Join-Path $env:HOST_RESULT 'passages-a.json') (Join-Path $env:HOST_RESULT 'passages-b.json')
+          if ($LASTEXITCODE -ne 0) { throw 'passages parity failed' }
+
+      - name: Write scope note
+        shell: pwsh
+        run: |
+          $scope = @{
+            scope = 'cloud_runner_scope'
+            software_parity = 'PASS'
+            literature_data_parity = 'PASS'
+            qtl_action_parity = 'NOT_TESTED_IN_CLOUD'
+            reason = 'GDR/KEGG data is not uploaded without a licence review; full GDR QTL parity is run locally on independently built databases.'
+          }
+          $scope | ConvertTo-Json | Out-File (Join-Path $env:HOST_RESULT 'scope.json') -Encoding utf8
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: functional-parity-result
+          path: |
+            ${{ runner.temp }}/r28-parity/**/*.json
+            !${{ runner.temp }}/r28-parity/extract/**
+            !${{ runner.temp }}/r28-parity/pkg/**

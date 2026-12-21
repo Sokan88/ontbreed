@@ -1,0 +1,11 @@
+services:
+  clean-build:
+    build:
+      context: .
+      dockerfile: Dockerfile.clean-test
+    environment:
+      ONTBREED_BUILD_ROOT: /home/builder/app
+    volumes:
+      - ./input:/home/builder/input:ro   # 用户自备、已确认许可的数据
+      - ./data:/home/builder/app/data    # 构建产物
+    network_mode: none                    # I1：离线验收（先在有网环境 acquire）

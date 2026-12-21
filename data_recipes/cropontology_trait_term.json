@@ -1,0 +1,33 @@
+{
+  "resource_id": "cropontology_co370",
+  "version": "CO_370_variables_2026-12-11",
+  "source": {
+    "file_name": "CO_370-variables.json",
+    "expected_sha256": "267311e4d373d99bcbba3832264ab1d634cf5ce16f3ce9351aa878725e000d70",
+    "bytes": 81104
+  },
+  "parser": "cropontology_json",
+  "tables": [
+    "trait_term"
+  ],
+  "assembly": {
+    "taxon": "Malus domestica"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "trait_term": 53
+    }
+  },
+  "semantic_status": "classification_not_measurement",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "CO_370 classification catalogue; not measurement evidence; no redistribution."
+}

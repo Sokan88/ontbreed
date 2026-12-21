@@ -1,0 +1,80 @@
+{
+  "dataset_id": "gddh13_marker",
+  "resource_id": "gddh13_marker",
+  "name": "GDDH13 v1.1 GDR marker positions",
+  "version": "gddh13-marker-2026-12-11",
+  "provides": [
+    "marker",
+    "genomic_interval",
+    "marker_position"
+  ],
+  "requires": [
+    "gddh13_annotation"
+  ],
+  "source": {
+    "official_portal": "GDR / Genome Database for Rosaceae",
+    "file_name": "gdr_markers_malus_x_domestica.tsv",
+    "expected_sha256": "48fbe645c3c1b20f98386952e45ef1384def17a1e71dedf6346ad1719496c1ef",
+    "bytes": 479915107,
+    "redistribution": "DENY"
+  },
+  "acquisition": {
+    "source": "GDR / Genome Database for Rosaceae",
+    "file_name": "gdr_markers_malus_x_domestica.tsv",
+    "note": "User obtains the official file; exact SHA256 pins this version."
+  },
+  "assembly": {
+    "assembly_id": "GDDH13_v1.1",
+    "name": "GDDH13 v1.1",
+    "taxon": "Malus x domestica",
+    "coordinate_system": "GDDH13_v1.1",
+    "identity_source": "GDR GDDH13 v1.1 gene models and QTL rows explicitly labelled GDDH13 v1.1",
+    "note": "Exact registry identity is used by scientific actions; a genome string on one record is provenance, not proof of assembly equality."
+  },
+  "license": {
+    "mode": "user_attestation",
+    "record_required": true,
+    "permission": {
+      "acquire": "USER_ACTION",
+      "local_research": "UNVERIFIED",
+      "cache": "UNVERIFIED",
+      "derivative_database": "UNVERIFIED",
+      "redistribute": "DENY",
+      "external_model_transfer": "DENY",
+      "service_provision": "DENY"
+    },
+    "note": "Typed record attests lawful local access only; no redistribution, service or model-transfer right."
+  },
+  "parser": "gdr_marker_tsv",
+  "tables": [
+    "gdr_marker"
+  ],
+  "validation": {
+    "expected_counts": {
+      "gdr_marker": 277626
+    },
+    "assembly_id": "GDDH13_v1.1",
+    "exact_genome_label": "Malus x domestica GDDH13 v1.1 Whole Genome Assembly & Annotation",
+    "positional_overlap_not_causal": true,
+    "excluded_rows": {
+      "other_assembly": 14082,
+      "other_organism": 561,
+      "note": "Exact Malus x domestica + exact GDDH13 v1.1 label only; 10 rows with another organism but the GDDH13 label are excluded rather than crossing taxon."
+    }
+  },
+  "status": "EXECUTABLE_TESTED",
+  "note": "Only exact GDDH13 v1.1 label and ChrNN coordinates are imported; other assemblies are skipped.",
+  "indexes": [
+    {
+      "name": "idx_gdr_marker_chr_pos",
+      "table": "gdr_marker",
+      "columns": [
+        "landmark",
+        "pos_start",
+        "pos_stop"
+      ]
+    }
+  ],
+  "tested_at": "2026-12-11",
+  "test_evidence": "release_audit/resource_manager_evidence.json (local read-only evidence)"
+}

@@ -1,0 +1,3 @@
+# OntBreeding runtime dependencies (ETL / build only; the query engine is stdlib-only)
+# Everything else (data-query, index.js, resource_manager core) uses the Python standard library.
+openpyxl>=3.1

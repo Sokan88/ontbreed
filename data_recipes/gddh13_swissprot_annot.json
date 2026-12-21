@@ -1,0 +1,46 @@
+{
+  "resource_id": "gddh13_swissprot_annot",
+  "version": "GDDH13_v1.1_vs_swissprot_2026-12-11-6b-rights-f01fefb78bbb",
+  "source": {
+    "file_name": "GDDH13_v1.1_vs_swissprot.xlsx",
+    "expected_sha256": "f01fefb78bbb7a529465046ee4dbdaeb0d8c8364f288430c2e5a915cad86181c",
+    "bytes": 4367627,
+    "redistribution": "DENY",
+    "acquisition": "user_must_obtain_GDR_file"
+  },
+  "parser": "swissprot_xlsx",
+  "tables": [
+    "gene_annot"
+  ],
+  "assembly": {
+    "taxon": "Malus domestica",
+    "genome": "GDDH13 v1.1"
+  },
+  "license": {
+    "mode": "user_attestation",
+    "permission": {
+      "local_research": "ALLOW",
+      "redistribute": "DENY",
+      "service_provision": "DENY",
+      "external_model_transfer": "DENY"
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "gene_annot": 33928
+    }
+  },
+  "semantic_status": "homology_annotation_not_apple_functional_validation",
+  "status": "RECIPE_READY_LOCAL_ONLY",
+  "notes": "Best-hit SwissProt names/descriptions; not apple functional validation; no GO/pathway inference; no redistribution.",
+  "rc29_6b_scope": {
+    "kind": "file_bundle",
+    "original_source_sha256": "f01fefb78bbb7a529465046ee4dbdaeb0d8c8364f288430c2e5a915cad86181c",
+    "files": [
+      {
+        "file": "GDDH13_v1.1_vs_swissprot.xlsx",
+        "sha256": "f01fefb78bbb7a529465046ee4dbdaeb0d8c8364f288430c2e5a915cad86181c"
+      }
+    ]
+  }
+}

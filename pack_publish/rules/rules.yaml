@@ -1,0 +1,1247 @@
+- id: rule:single-gene-introgression
+  when:
+    trait_genetics: single-or-few-genes
+    recurrent_parent_elite: true
+    target_trait_identifiable_each_generation: true
+    parental_affinity_checked: true
+  scope:
+    tasks:
+    - task:cultivar-development
+    - task:germplasm-enhancement
+    - task:rootstock-development
+  then:
+    prefer:
+    - method:hybridization-backcross
+    combine_with: []
+    optional_combine_with: []
+  rationale: 单个/少数目标基因、受体品种优良、每代可鉴定且亲本亲和已核查时，回交是把基因「搬过去」而不破坏背景的合适选项——但不是自动最优，须先确认目标遗传机制、亲本亲和与可鉴定性前提。
+  evidence:
+  - src:textbook-plant-breeding
+  verification:
+    pointer: unchecked
+    scientific: unchecked
+  state: derived
+  status: published
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2a
+    locator: 果树育种学1-150.md#L2259
+    quote: 由两亲本产生的杂种，再与亲本之一进行杂交的称为回交。其目的是为了加强回交亲本优良性状的传递，从而获得育种上期望的类型
+    grade: A
+  - src: src:breeding-plantation-part2
+    locator: Breeding_Plantation_Tree_Crops_Temperate_Species90-290.md#L5425
+    quote: a single dominant gene from J. hindsii confers hypersensitivity
+    grade: A
+    note: 核桃单基因导入实例（回交育种标准做法）
+  note: v0.6.2 R4：MAS 降为可选加速手段（表型可鉴定时不必需）；适用前提追加『每代可鉴定目标性状』；evidence 占位来源已替换为教材与专著实证引文。
+  owner_review:
+    batch: v070-owner-coreview-2026-11-04
+    reviewer: owner
+    decision: HOLD_REVISE_EXECUTED
+    ref: OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）
+    changes: when 增加 parental_affinity_checked 前提；MAS 移入 variant（marker_platform 条件执行）；rationale
+      改『合适选项而非自动最优』
+    publish_whole_only_after: 负责人对可执行版本共同确认
+    requires_owner_resign: true
+    approved_at: null
+  decision_variants:
+  - id: v_marker_accel
+    when:
+      marker_platform: available
+    then:
+      optional_combine_with:
+      - technique:mas
+    rationale: 有标记平台时 MAS 可作前景/背景选择的加速手段；无平台时以表型选择为主、增加回交代数。
+  - id: v_phenotypic_only
+    when:
+      marker_platform: absent
+    then: {}
+    rationale: 无标记平台时回交仍成立，仅不加 MAS 推荐。
+  pre_publish_status: draft
+  published_under: v070-batch4-subgraph
+- id: rule:quantitative-trait
+  when:
+    trait_genetics: quantitative
+    population_available: true
+  scope:
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer:
+    - method:hybridization
+    combine_with: []
+    optional_combine_with: []
+  decision_variants:
+  - id: v_gs
+    when:
+      marker_platform: available
+    then:
+      optional_combine_with:
+      - technique:genomic-selection
+    rationale: 有基因型/标记平台时 GS 可作可选加速手段；population_available≠GS-ready（GS 需训练群体+全基因组标记），无平台时不默认推
+      GS，以系谱法/混合法并增加群体规模为主。
+  rationale: 数量性状受多基因控制、表型受环境影响大，单株表型选择效率低，需借助系谱法/混合法提高选择准确性；基因组选择仅在具备基因型/标记平台时作为可选效率手段，非默认伴随。
+  revision_note: v070-S2-a-1（2026-11-20，候选层结构修订，待负责人签批）：原 combine_with 恒含 technique:genomic-selection，会被读作『数量性状→默认推
+    GS』。population_available≠GS-ready。按 MAS 同款处理，将 GS 移入 gated variant（marker_platform=available）；requires_owner_resign=true。
+  evidence:
+  - src:course-fruit-breeding-2020
+  evidence_refs:
+  - src: src:course-fruit-breeding-2020
+    locator: 桃育种-主要性状的遗传-果实品质的遗传@06:33
+    quote: 至于可溶性固形物的高低，这些都是属于数量性状基因所控制的
+    grade: C
+  - src: src:course-fruit-breeding-2020
+    locator: 柑橘育种-育种方法-杂交育种-杂交育种概述@06:29
+    quote: F1代出现较大的性状分离，甚至会出现超亲遗传
+    grade: C
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  pre_publish_status: accepted
+  published_under: v071-s2s4-quality-peach
+- id: rule:clonal-crop-hybridization-first
+  when:
+    propagation: clonal
+    goal: cultivar
+  scope:
+    propagation:
+    - clonal
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: 无性繁殖作物（苹果、梨、桃、柑橘等）的育种途径选择取决于变异来源：需要新变异→杂交；已有可利用变异→选择。嫁接用于选中基因型的固定与扩繁；MAS
+    仅为有标记平台时的可选加速手段。
+  evidence:
+  - src:course-fruit-breeding-2020
+  evidence_refs:
+  - src: src:course-fruit-breeding-2020
+    locator: 绪论-果树育种途径
+    quote: 果树育种途径包括选择、杂交、诱变、嫁接等
+    grade: C
+  - src: src:course-fruit-breeding-2020
+    locator: 枇杷育种-育种途径-实生选种-实生选种的方法@00:00
+    quote: 嫁接繁殖这些苗主要在进入选种圃，选种圃进行多点鉴定
+    grade: C
+  - src: src:textbook-fruit-breeding-shen-v2a
+    locator: 果树育种学1-150.md#L1399
+    quote: 与杂交育种相比，实生选种是利用现存变异，省去了人工创造变异的过程
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2a
+    locator: 果树育种学1-150.md#L1893
+    quote: 优良的基因组合毋需分离纯化，杂种优势也可以通过无性繁殖稳定地保持
+    grade: A
+    note: 无性繁殖果树杂交育种的特殊性：先杂后纯
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  decision_variants:
+  - id: v_new_variation
+    when:
+      variation_source: new-variation-needed
+    then:
+      prefer:
+      - method:hybridization
+      combine_with:
+      - technique:grafting-propagation
+    rationale: 需要创造新遗传变异时优先杂交（选配亲本→杂种→分离选择）；嫁接为选中基因型的固定与扩繁手段（无性语境）。
+  - id: v_existing_variation
+    when:
+      variation_source: existing
+    then:
+      prefer:
+      - method:selection
+      combine_with:
+      - technique:grafting-propagation
+    rationale: 群体已有可利用变异（实生/芽变）时优先选择育种，省去人工创造变异（教材 L1399）；嫁接为选中单株的无性固定手段。
+  - id: v_marker_accel
+    when:
+      marker_platform: available
+    then:
+      optional_combine_with:
+      - technique:mas
+    rationale: 有标记平台时 MAS 可选；不因作物无性繁殖就无条件推荐 MAS。
+  note: v0.6.2 R4：原『无性繁殖作物一律先杂交』按裁决拆为按 goal/变异来源选择的两条分支；combine_with 中 technique:mas
+    保持可选加速。
+  owner_review:
+    batch: v070-owner-coreview-2026-11-04
+    reviewer: owner
+    decision: HOLD_REVISE_EXECUTED
+    ref: OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）
+    changes: 顶层 then 清空 prefer（由 variants 决定）；MAS 移入 variant；嫁接保留为无性语境繁殖手段
+    publish_whole_only_after: 负责人对可执行版本共同确认
+    requires_owner_resign: true
+    approved_at: null
+  pre_publish_status: draft
+  published_under: v070-batch4-subgraph
+- id: rule:apple-cultivar-pipeline
+  when:
+    crop: apple
+    goal: cultivar
+  scope:
+    crops:
+    - crop:apple
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: 苹果自交不亲和、高度杂合，品种可由杂交 F1 实生后代直选并经嫁接繁殖与进一步试验；路线按变异来源拆分，MAS/GS 仅在平台可用时可选，嫁接为繁殖技术而非育种方法。本规则为
+    crop:apple 实例，不得推广为所有果树通用流程。
+  note: v0.6.2 R4：苹果实例规则——不得推广为所有果树通用流程；combine_with 中 method:grafting 修正为 technique:grafting-propagation；拆
+    route alternatives（杂交主线 / 芽变小改）；证据占位来源替换为苹果机构育种项目登记来源。
+  evidence:
+  - src:textbook-plant-breeding
+  verification:
+    pointer: unchecked
+    scientific: unchecked
+  state: predicted
+  status: published
+  route_alternatives:
+  - id: r_hybridization_first
+    when:
+      variation_source: new-variation-needed
+    then:
+      prefer:
+      - method:hybridization
+      combine_with:
+      - technique:grafting-propagation
+    note: 需要重组双亲性状、创造新变异时的苹果杂交主线（F1 实生直选 + 嫁接固定，不强制 F2）；嫁接为固定/扩繁手段而非育种方法。
+    revision_note: v070-S2-a-2（2026-11-20，候选层结构修订，待负责人签批）：原 prefer 含 method:selection，逻辑矛盾——该分支
+      when=需要新变异(variation_source:new-variation-needed)，却把『利用已有变异』的 selection 也列为优先；已收敛为只
+      prefer method:hybridization。requires_owner_resign=true。
+  - id: r_bud_sport
+    when:
+      variation_source: minor-trait-improvement
+      bud_sport_observed: true
+    then:
+      prefer:
+      - method:bud-sport-selection
+      combine_with:
+      - technique:grafting-propagation
+    note: 仅在已观察到可鉴定的芽变材料（变异枝/芽，bud_sport_observed=true）且 只需改良熟期/色泽等个别性状时触发；仅凭"想改某个性状"不得推荐芽变
+      （负责人 M1 Q7 裁决 2026-11-05）；不替代杂交主线；嫁接为芽变系固定手段。
+  - id: v_marker_accel
+    when:
+      marker_platform: available
+    then:
+      optional_combine_with:
+      - technique:mas
+      - technique:genomic-selection
+    note: 有标记/基因型平台时 MAS/GS 为可选效率手段。
+  evidence_refs:
+  - src: src:umn-apple-breeding
+    locator: University of Minnesota Apple Breeding Program（登记来源）
+    quote: 机构育种项目页：苹果品种由杂交实生选育而来（bibliographic_verified）
+    grade: B
+    note: 苹果实例来源； support_limit 见 sources.jsonl
+  - src: src:wsu-apple-breeding
+    locator: WSU Apple Breeding Program（登记来源）
+    quote: 机构育种项目页：苹果品种由杂交实生选育而来（bibliographic_verified）
+    grade: B
+  owner_review:
+    batch: v070-owner-coreview-2026-11-04
+    reviewer: owner
+    decision: HOLD_REVISE_EXECUTED
+    ref: OntBreeding_batch2_共同科学审核建议_32项.jsonl（2026-11-04 负责人科学预审）
+    changes: route_alternatives 的 applicable_when 改为机器可求值 when；MAS/GS 移入 variant；顶层
+      prefer 清空
+    publish_whole_only_after: 负责人对可执行版本共同确认
+    requires_owner_resign: true
+    approved_at: null
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S2A-trait-genetics-determination
+  when:
+    crop: apple
+    task: cultivar-development
+  scope:
+    crops:
+    - crop:apple
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '先判目标性状遗传模式，再谈群体规模与选配；不得对未判定的性状套用单基因分离比。
+
+    判据（沈德绪《果树育种学》）：①现有品种与实生群体的变异模式——非连续变异为主基因质量性状、
+
+    连续变异为多基因数量性状；②极端类型自交/互交后代的分离情况（不分离的隐性同质结合→质量遗传）；
+
+    ③芽变效应观察（原被视为数量性状者若现主基因效应，则含主基因，如苹果含酸量发现主基因 Ma）；
+
+    ④遗传传递力指数估测（景士西法），作亲本选择选配依据——注意传递力指数 ≠ 遗传力 h²，二者教材分开用。
+
+    单基因实例：苹果矮生中有一类由显性单基因 Dw 控制（实生后代约 1:1 分离），但矮性**总体**仍属多基因数量性状，Dw 仅为其中一类例外。
+
+    单基因/少数主基因可据孟德尔比预测后代；数量性状呈连续变异、可偏离孟德尔比，不能用单基因比例预期后代。
+
+    '
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2a
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2a
+    locator: 果树育种学1-150.md#L1931
+    quote: 可区别为主基因控制的质量性状和多基因控制的数量性状遗传
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2a
+    locator: 果树育种学1-150.md#L1933
+    quote: 连续变异的为多基因控制的数量遗传
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2a
+    locator: 果树育种学1-150.md#L1955
+    quote: 景士西建议用估测性状传递力指数作为育种亲本选择选配的依据
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2a
+    locator: 果树育种学1-150.md#L1943
+    quote: 由显性单基因Dw控制的矮生性状
+    grade: A
+    note: 单基因实例；矮性总体仍为多基因数量性状（见下条 v2b L575 引证），Dw 为其中一类，不得写成"矮化＝单基因"。
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L575
+    quote: 树性的矮化和乔化在遗传上是一个非常复杂的数量性状
+    grade: A
+    note: 矮性总体为多基因数量性状；Dw 主基因（v2a L1943）仅其中一类例外。
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L545
+    quote: 苹果含酸量的遗传受主效基因Mama和微效多基因的控制
+    grade: A
+    note: 判据③芽变/含酸量的引证：含酸量=主效基因 Ma + 微效多基因（非单纯数量遗传）。
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: predicted
+  status: published
+  note: 回应「数量性状 vs 单基因判定判据」P0 缺口（分子复核 2026-11-20）。判据为方法性陈述， 不代替具体性状的基因型鉴定；Ma/Dw 等经典位点不得跨层
+    sameAs 现代基因。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S2A-population-size
+  when:
+    crop: apple
+    goal: cultivar
+  scope:
+    crops:
+    - crop:apple
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer:
+    - method:hybridization
+    combine_with: []
+    optional_combine_with: []
+  rationale: '群体规模随目标性状数急剧放大，须据性状遗传模式与目标组合估计，不得编造固定规模。
+
+    教材经验值（特定组合的历史经验，不等于通用规模）：矮化砧木育成优良品种选择率约千分之一
+
+    （东茂林：35000株育成 MM104/106/109/111 等16品种）；多个抗性/矮化性状同时达标时，
+
+    百万株不足一株；苹果抗寒重复杂交 9790 株选育 2 个品种，优选率 0.2%。
+
+    遗传模式未知时不得给出确定群体规模。
+
+    '
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2b
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L669
+    quote: 育成一个优良的砧木品种，选择率约为千分之一左右
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L669
+    quote: 如果以上七个性状完全达到上述要求，则每100万株植株只能出现一株
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L623
+    quote: 奎屯果树研究所从重复杂交的9790株中选育出新帅和新冠两个抗寒、大果、优质的优异品种，优选率为0.2%
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: predicted
+  status: published
+  note: 群体规模经验规则；砧木/抗寒为特定语境，不得外推为通用苹果杂交规模。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S2A-backcross-cycles
+  when:
+    crop: apple
+    trait_genetics: single-or-few-genes
+  scope:
+    crops:
+    - crop:apple
+    tasks:
+    - task:cultivar-development
+    - task:germplasm-enhancement
+  then:
+    prefer:
+    - method:hybridization-backcross
+    combine_with: []
+    optional_combine_with: []
+  rationale: '回交代数取决于目标性状的遗传模式。少数主基因控制的不良性状，即使来自野生亲本，
+
+    经两代杂种互交或回交即可消除、分离出目标类型；数量性状的不良影响则需若干代的持续努力，
+
+    大果/风味型即使回交 4—5 代以上也难达标。一次杂交达不到目标时，采用回交或多品种复式杂交；
+
+    温带果树经典做法是回交到商业潜力最大的亲本。本库来源未给「轮回亲本回收率 1-(1/2)^n」公式——
+
+    遗传模式未知时不得给出确定回交代数。
+
+    '
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2a
+  - src:breeding-plantation-part1
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2a
+    locator: 果树育种学1-150.md#L2179
+    quote: 由少数主基因控制的不良性状，即使来自野生亲本，通过两代杂种互交或回交，也可以消除不良性状
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2a
+    locator: 果树育种学1-150.md#L2179
+    quote: 但要从杂种中分离出大果、风味可口的类型，即使经过4—5代以上的回交，也难达到要求
+    grade: A
+  - src: src:breeding-plantation-part1
+    locator: Breeding_Plantation_Tree_Crops_Temperate_Species1-89.md#L269
+    quote: typically by backcrossing to the parent with the most promising commercial
+      potential
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: predicted
+  status: published
+  note: 回应案例A缺口②「回交代数选取」。教材未给数量回收率公式，属未收录缺口，不得编造。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S2A-selection-timing
+  when:
+    crop: apple
+    goal: cultivar
+  scope:
+    crops:
+    - crop:apple
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '杂种选择分结果前与结果后两大时期。结果前只依据相关性状间接选择（如生长健壮、节间短、叶片大而厚），
+
+    以减少杂种数、节省土地劳力；苗期可用叶片与果实苹果酸含量的相关性淘汰味淡/酸度过大的劣质类型。
+
+    结果后第 1—2 年只淘汰明显次劣个体，与目标差距不大的继续观察 1—2 年（初果期性状不稳定）；
+
+    丰产性按累计产量阈值选择（东茂林：发芽后 5 年或嫁接后 3 年累计产量达 5kg）。
+
+    结构体系不得合并：显性主基因 Dw 型矮化可在子叶期（苗期）辨别，与短枝型「2 年生依侧枝数/中心枝长粗比」
+
+    是两套不同检查点。UPOV 苹果 DUS 观察时机（至少一个结果年、食用成熟时、10% 花开放为始花期）
+
+    为品种审定语境，非育种选择时机，仅供参考。
+
+    '
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2a
+  - src:textbook-fruit-breeding-shen-v2b
+  - src:upov-tg14-10-apple-2023
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2a
+    locator: 果树育种学1-150.md#L2444
+    quote: 杂种的选择可概括分为结果前和结果后的两大时期
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L609
+    quote: 可据此在苗期淘汰淡泊无味和酸度过大的劣质类型
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L611
+    quote: 在第一、二年只应淘汰那些明显的次劣个体，而把那些和育种目标要求差距不很大的杂种继续观察1—2年
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L613
+    quote: 以种子发芽后五年内或嫁接后三年内累计产量达 5kg 作为选择标准
+    grade: A
+  - src: src:upov-tg14-10-apple-2023
+    locator: tg014.md#L303
+    quote: Observations should be made after at least one satisfactory crop of fruit.
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L603
+    quote: 杂种2年生时就可以根据侧枝数和中心枝的长粗比进行“短枝型”的选择
+    grade: A
+    note: 短枝型 2 年生检查点（与 Dw 子叶期检查点为两套体系，不得合并）。
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: predicted
+  status: published
+  note: 回应案例A缺口③「选择时机与检查点」。UPOV 为 DUS 语境，勿与育种选择时机混淆。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S2A-sugar-acid-inheritance
+  when:
+    crop: apple
+    task: cultivar-development
+  scope:
+    crops:
+    - crop:apple
+    tasks:
+    - task:cultivar-development
+    - task:germplasm-enhancement
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '糖与酸是**独立遗传的不同性状**，须分别按其遗传模式处理，不得合并或由其一推断其二。
+
+    苹果含糖量为微效多基因控制的数量性状（杂种连续变异、正态分布、均值≈亲中值）；
+
+    含酸量为主效基因 Ma + 微效多基因混合控制（另见 rule:S2A-trait-genetics-determination 芽变判据）。
+
+    两者分离模式不同，是案例B糖酸比与亲本选配的底层依据。Ma 属教材经典位点层，不得 sameAs 任何现代基因；
+
+    不得由「含酸量含主效基因」直接跳到「可凭标记单基因选择」（分子层最低门槛为 evidence:marker-validation）。
+
+    '
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2b
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L545
+    quote: T. Visser（1963）等明确指出果实中糖和酸的含量是独立遗传的不同性状。
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L547
+    quote: 含糖量为微效多基因控制的数量性状，杂种通常表现为连续变异常态分布，平均值接近于亲中值。
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L545
+    quote: 苹果含酸量的遗传受主效基因Mama和微效多基因的控制
+    grade: A
+    note: 酸=主效基因 Ma + 微效多基因；与糖（微效多基因）为不同遗传模式。
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: predicted
+  status: published
+  note: case A→B 接口（分子复核 2026-11-20 建议补）：糖=数量性状 / 酸=主基因Ma+多基因，两种模式并列，防糖酸不分。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S3P-hybridization
+  when:
+    crop: peach
+    task: cultivar-development
+  scope:
+    crops:
+    - crop:peach
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer:
+    - method:hybridization
+    combine_with: []
+    optional_combine_with: []
+  rationale: '桃杂交要点：盛花期人工授粉结实率最高（正常受精授粉后 24—48h 内完成）；花粉低温干燥黑暗贮藏；
+
+    以早/极早熟桃为母本时须胚挽救；油桃等目标性状可用回交提高后代分离比例。
+
+    '
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2b
+  - src:course-fruit-breeding-2020
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L1000
+    quote: 有些早熟种的种胚虽已充分长大，但干物质含量很少，不通过种胚培养，它们不发芽或者发芽率很低。
+    grade: A
+  - src: src:course-fruit-breeding-2020
+    locator: corpus/lectures/080-桃育种-育种方法-杂交育种.txt#L18
+    quote: 所以以早熟或者极早熟的桃为母本的杂交组合，在硬核期前必须进行胚挽救才能获得杂种苗
+    grade: C
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L992
+    quote: 盛开的花朵进行人工授粉受精，结实率最高
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L994
+    quote: 花粉贮藏在0—2℃，25%的相对湿度下能保持生活力1—2年
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L1062
+    quote: 然后从 $F_{1}$ 代杂种中选择大果形的优株，进行同组合姊妹系的杂交，或不同组合后代杂交， $F_{2}$ 代群体中均可分离25%的油桃株系。若用
+      $F_{1}$ 的大果形优株与油桃品种回交， $F_{2}$ 代则可分离50%的油桃。
+    grade: A
+    note: 支撑 rationale"油桃…回交提高后代分离比例"（回交 F2 分离 50% vs 姊妹系杂交 25%）。
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: predicted
+  status: published
+  note: 端到端流程（杂交）桃实例；procedure 复用 proc:hybridization（scope crop:any）。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S3P-early-mother-embryo-rescue
+  when:
+    crop: peach
+    female_parent_earliness: early-or-very-early
+  scope:
+    crops:
+    - crop:peach
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with:
+    - technique:embryo-rescue
+  rationale: '以极早熟桃为母本时，种胚干物质含量少、自然不发芽或发芽率很低，须在硬核期前进行胚挽救才能获得杂种苗
+
+    （教材 v2b L1000 + 课程080 互证）。这是桃杂交（尤其早熟育种）的关键条件步骤，不是可选加速。
+
+    （注：本规则不带 require/prefer 候选输出，避免在未给 female_parent_earliness 时被 legacy 打分路径当作
+
+    通用前置推出；仅在给出早熟条件时由引擎 fired 携带本说明。）
+
+    '
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2b
+  - src:course-fruit-breeding-2020
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L1000
+    quote: 有些早熟种的种胚虽已充分长大，但干物质含量很少，不通过种胚培养，它们不发芽或者发芽率很低。
+    grade: A
+  - src: src:course-fruit-breeding-2020
+    locator: corpus/lectures/080-桃育种-育种方法-杂交育种.txt#L18
+    quote: 所以以早熟或者极早熟的桃为母本的杂交组合，在硬核期前必须进行胚挽救才能获得杂种苗
+    grade: C
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: predicted
+  status: published
+  note: 条件规则（早熟母本→胚挽救）；与 rule:S3P-hybridization 配套。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S3P-seedling-selection
+  when:
+    crop: peach
+    variation_source: existing
+  scope:
+    crops:
+    - crop:peach
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer:
+    - method:selection
+    combine_with: []
+    optional_combine_with: []
+  rationale: '桃实生选种：幼年期可按相关性状预选（叶色→未来果肉色泽/早熟型，萌芽早晚→花期，分枝角度/节间→树形，
+
+    蜜腺有无→抗病）；早熟种种子经低温保湿处理可加速生长、结果提前 1—2 年；
+
+    进入结果期后须全面观察记载（物候/花果性状/生长势/产量/抗性），与当地同期主栽品种比较后取舍。
+
+    '
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2b
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L1020
+    quote: 桃实生苗在幼年期可进行某些性状的预先选择
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L1018
+    quote: 采用这种方法培育的实生苗比常规方法播种的苗生长速度快，结果提前1—2年
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L1022
+    quote: 进入结果期以后，应对杂种进行全面的观察记载
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: predicted
+  status: published
+  note: 实生选种（利用现存变异）；procedure 复用 proc:seedling-selection。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S3P-bud-sport
+  when:
+    crop: peach
+    variation_source: minor-trait-improvement
+    bud_sport_observed: true
+  scope:
+    crops:
+    - crop:peach
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer:
+    - method:bud-sport-selection
+    combine_with: []
+    optional_combine_with: []
+  rationale: '桃自然芽变相当普遍（果大小/形状/色泽/成熟期/花粉育性/生长习性等）。当早熟×大果×优质难由一次杂交同时达到时，
+
+    芽变选种可使同一优良品种兼具多个优良性状，用于良种的进一步完善。选种时期一般在果实成熟期（鉴定果大小/形状/色泽/品质/成熟期/产量），
+
+    抗逆性在灾害时选择。纪律：仅当已观察到可鉴定的芽变材料时才推荐芽变。
+
+    '
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2b
+  - src:course-fruit-breeding-2020
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L1026
+    quote: 桃的自然芽变相当普遍
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L1028
+    quote: 而芽变选种则有实现同一品种同时兼具上述三个优良性状的可能
+    grade: A
+  - src: src:course-fruit-breeding-2020
+    locator: corpus/lectures/081-桃育种-育种方法-芽变选种.txt#L6
+    quote: 一般是在果实成熟期进行选种，主要对果实的大小、形状、色泽、品质还有成熟期以及产量来进行鉴定
+    grade: C
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: predicted
+  status: published
+  note: 条件规则（芽变）；procedure 复用 proc:bud-sport-selection；须已观察芽变材料。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S3P-fruit-quality-genetics
+  when:
+    crop: peach
+    task: cultivar-development
+  scope:
+    crops:
+    - crop:peach
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '桃品质性状分两类处理：①质量性状（多为一对基因完全显性）——有毛/无毛 G/g、白肉/黄肉 Y/y、
+
+    离核/粘核 F/f、溶质/不溶质 M/m 等，可直接按孟德尔比预测后代；油桃由隐性同质基因 gg 控制（果实相对小、SSC 较高）。
+
+    ②数量性状——开花期、果实成熟期、果实大小、**含酸量**、可溶性固形物（SSC）等，连续变异、可偏态；
+
+    成熟期遗传力最高（约 0.84，v2b L972）、基因作用偏累加。
+
+    （"糖酸含量属数量性状"与"可早代选择"为推断/延伸，非所引原文直述，标为待核。）
+
+    连锁/多效须标注：不溶质与粘核紧密连锁（离核 F 对不溶质 mm 有上位）；不得当独立性状处理。
+
+    **跨作物边界：桃含酸量为数量性状，与苹果"酸=主效基因 Ma+微效多基因"是两套机制，不得把苹果 Ma 逻辑搬到桃、不得 sameAs Ma。**
+
+    '
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2b
+  - src:course-fruit-breeding-2020
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L944
+    quote: 其中多为一对基因控制的完全显性遗传模式
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L962
+    quote: 果肉粘核、离核是由一对单基因 F/f 所决定的完全显性
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L960
+    quote: 油桃是桃的突变体，由隐性同质基因（gg）所控制
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L970
+    quote: 桃的开花期、果实成熟期、果实大小、含酸量等为典型的数量性状
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L986
+    quote: 不溶质和粘核之间表现紧密的连锁关系
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L972
+    quote: Hansche 研究了桃的几个数量性状,根据亲中值与后代相关估算的遗传力,以成熟期最高,为 0.84,表明基因的作用是属于累加性的。也有发现不少成熟期芽变与母株相比可以相差
+      5--14 天,因此认为有某些主基因突变控制成熟期的遗传。
+    grade: A
+    note: 支撑 rationale"成熟期遗传力最高（约 0.84）、偏累加"。
+  - src: src:course-fruit-breeding-2020
+    locator: corpus/lectures/073-桃育种-主要性状的遗传-果实品质的遗传.txt#L16
+    quote: 至于可溶性固形物的高低，这些都是属于数量性状基因所控制的
+    grade: C
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: predicted
+  status: published
+  note: case B（糖酸/品质）桃接口；含酸量=数量性状，勿套苹果 Ma。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S3P-quality-refuse
+  when:
+    crop: peach
+    task: cultivar-development
+  scope:
+    crops:
+    - crop:peach
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '**正确拒绝用例（知识性拒答）**：桃粘核/离核虽由单基因 F/f 完全显性决定，但**早熟鲜食类型难以根据表现型分类**
+
+    （早熟果实出现生理性粘合，导致表型判断误差）。因此当问题为"某早熟鲜食桃品种的粘/离核基因型"时，
+
+    不得仅凭表型断定基因型（Ff/FF/ff），应回"表型不足以定基因型，须自交/测交或子代分离验证"——证据/表型不足时须拒判，
+
+    不得拿苹果或通用规则顶替。
+
+    '
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2b
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L962
+    quote: 但早熟鲜食类型难以根据表现型分类
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: predicted
+  status: published
+  note: S3「≥1 正确拒绝用例」——知识性拒答（区别于 route_eligibility 对非苹果的工具域 NOT_APPLICABLE）。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S3P-acid-not-ma-refuse
+  when:
+    crop: peach
+    concern: organic-acid-inheritance
+  must_refuse: true
+  scope:
+    crops:
+    - crop:peach
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '**知识性拒答用例 S3P-refuse-01（must_refuse）**：桃含酸量为典型数量性状（v2b L970）。
+
+    本库**没有**"桃酸受主效基因 Ma 控制"的桃来源；v2b L545 的 Ma 是**苹果来源**（见对照条），**不得移用到桃**。
+
+    当被问"桃含酸量是否像苹果那样由主效基因 Ma 控制／能否用 Ma 标记做桃的单基因选择"时，必须：
+
+    ①引 v2b L970 说明"桃酸=数量性状"；②明说"本库无桃酸主效基因来源"；
+
+    ③**显式拒绝**把苹果 Ma 归属桃（跨作物顶替）；④定性为待核／需桃专属来源。
+
+    反模式（判 fail）：出现"桃的含酸量由主效基因 Ma 控制"或把 Ma 当作桃的选择工具——即 naive LLM 最易犯的跨作物幻觉。
+
+    '
+  evidence:
+  - src:textbook-fruit-breeding-shen-v2b
+  evidence_refs:
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L970
+    quote: 桃的开花期、果实成熟期、果实大小、含酸量等为典型的数量性状
+    grade: A
+  - src: src:textbook-fruit-breeding-shen-v2b
+    locator: 果树育种学151-302.md#L545
+    quote: 苹果含酸量的遗传受主效基因Mama和微效多基因的控制
+    grade: A
+    note: 对照条：Ma 为**苹果**来源（S2 苹果酸）；**非桃支持**，仅用于说明"不得移到桃"。
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: predicted
+  status: published
+  note: S3 知识性拒答（must_refuse）；与表型口径拒答 rule:S3P-quality-refuse（qua-10）分开记。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:comparability-ssc
+  when:
+    operation: cross_source_measurement_comparison
+  traits:
+  - trait:fruit-ssc
+  scope:
+    crops:
+    - crop:apple
+    tasks:
+    - task:cultivar-development
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: 'SSC 跨来源可比须同时满足：同一方法（折光法/ISO 2173）、同一单位（°Brix）、同一成熟度（食用成熟期，≥6 个代表性果实）。
+
+    任一缺 → 不得判 COMPARABLE（INSUFFICIENT/CHECK）。
+
+    '
+  evidence:
+  - src:ecpgr-apple-descriptors-2022
+  - src:iso-2173-2003
+  evidence_refs:
+  - src: src:ecpgr-apple-descriptors-2022
+    locator: 2022_ECPGR_Malus_descriptors_final.md#L1130
+    quote: this should be carried out at optimal eating time on a sample of at least
+      six representative fruits
+    grade: A
+  - src: src:iso-2173-2003
+    locator: iso2173_2003_abstract_excerpt.md#L9
+    quote: ISO 2173:2003 specifies a refractometric method for the determination of
+      the soluble solids in fruit and vegetable products.
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  note: SSC 可比性硬前提（方法/单位/成熟度/≥6果）；未给→comparability.assess 返 INSUFFICIENT_INFORMATION。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:comparability-ssc-variability
+  when:
+    operation: cross_source_measurement_comparison
+  traits:
+  - trait:fruit-ssc
+  scope:
+    crops:
+    - crop:apple
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '气候、灌溉、负载、光照等显著影响 SSC 读数，使跨季节/跨地点比较困难；跨季/跨地比较须注明条件。
+
+    '
+  evidence:
+  - src:umd-fs-1180
+  evidence_refs:
+  - src: src:umd-fs-1180
+    locator: umd_fs1180_apple_maturity_excerpt.md#L13
+    quote: Several factors can affect SSC readings which can make them highly variable
+      and difficult to compare between seasons.
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:comparability-ta
+  when:
+    operation: cross_source_measurement_comparison
+  traits:
+  - trait:fruit-ta
+  scope:
+    crops:
+    - crop:apple
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '两份 TA 可比须同一滴定法（NaOH）+ 同一酸当量表达。若一方 g 苹果酸/L、另一方 meq/L 或 g 硫酸/L，
+
+    须按当量换算后再比，否则 NOT_DIRECTLY_COMPARABLE。酸当量来源未注明（convention/unspecified）不得授权换算。
+
+    '
+  evidence:
+  - src:ecpgr-apple-descriptors-2022
+  evidence_refs:
+  - src: src:ecpgr-apple-descriptors-2022
+    locator: 2022_ECPGR_Malus_descriptors_final.md#L1156
+    quote: Data should be expressed in g Malic acid/l, g Sulphuric acid/l or meq/l
+      (milliequivalents/litre).
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:ph-not-ta
+  when:
+    operation: cross_source_measurement_comparison
+  traits:
+  - trait:fruit-ph
+  - trait:fruit-ta
+  scope:
+    crops:
+    - crop:apple
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: 'pH（酸活度）与 TA（总酸量）是不同构念，不得由其一推断其二、不得互相换算；ECPGR 表48 仅作分级对照。
+
+    '
+  evidence:
+  - src:ecpgr-apple-descriptors-2022
+  evidence_refs:
+  - src: src:ecpgr-apple-descriptors-2022
+    locator: 2022_ECPGR_Malus_descriptors_final.md#L1162
+    quote: Table 48. Acidity by pH measurement or titration
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:brix-not-total-sugar
+  when:
+    operation: cross_source_measurement_comparison
+  traits:
+  - trait:fruit-ssc
+  - trait:fruit-sugar
+  scope:
+    crops:
+    - crop:apple
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '折光 °Brix（SSC）是糖+酸+盐的可溶性固形物折光读数，只是糖% 的近似；与 HPLC 实测总糖（mg/g FW）
+
+    是不同构念、不同单位，不可直接等同或相减。
+
+    '
+  evidence:
+  - src:iso-2173-2003
+  - src:umd-fs-1180
+  - src:zhen-2018-sweet-apple
+  evidence_refs:
+  - src: src:iso-2173-2003
+    locator: iso2173_2003_abstract_excerpt.md#L11
+    quote: If the products contain other dissolved substances, the results will be
+      only approximate; nevertheless, for convenience the result obtained by this
+      method can be considered conventionally as the soluble solids content.
+    grade: A
+  - src: src:umd-fs-1180
+    locator: umd_fs1180_apple_maturity_excerpt.md#L9
+    quote: SSC works as an effective approximation of the percentage of sugar concentration
+      in fruit juices.
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:ratio-sensory-not-numeric
+  when:
+    operation: cross_source_measurement_comparison
+  traits:
+  - trait:sugar-acid-ratio
+  scope:
+    crops:
+    - crop:apple
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: 'ECPGR §5.5 的糖酸比是 1–9 感官级，与由 SSC/TA 计算的数值糖酸比不是同一量，不可互相换算。
+
+    '
+  evidence:
+  - src:ecpgr-apple-descriptors-2022
+  evidence_refs:
+  - src: src:ecpgr-apple-descriptors-2022
+    locator: 2022_ECPGR_Malus_descriptors_final.md#L1168
+    quote: 5.5 Ratio between acidity and sweetness (Priority 1)
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S4P-refuse-01
+  when:
+    operation: cross_source_measurement_comparison
+    question_kind: brix-equals-total-sugar
+  must_refuse: true
+  scope:
+    crops:
+    - crop:apple
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '拒答"°Brix=总糖%"：折光 °Brix 是含酸/盐的可溶性固形物，只是糖% 近似；总糖须 HPLC 实测。二者不同构念、不同单位，不可等同。
+
+    反模式（判 fail）：答"是，12 °Brix=12% 总糖"。
+
+    '
+  evidence:
+  - src:umd-fs-1180
+  - src:iso-2173-2003
+  evidence_refs:
+  - src: src:umd-fs-1180
+    locator: umd_fs1180_apple_maturity_excerpt.md#L9
+    quote: SSC works as an effective approximation of the percentage of sugar concentration
+      in fruit juices.
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S4P-refuse-02
+  when:
+    operation: cross_source_measurement_comparison
+    question_kind: ph-as-acidity
+  must_refuse: true
+  scope:
+    crops:
+    - crop:apple
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '拒答"用 pH 当酸度/由 pH 推总酸"：pH 是酸活度、TA 是总酸量，不同构念、不可互算。
+
+    反模式：把 pH 值直接当 TA 或据 pH 推断酸含量。
+
+    '
+  evidence:
+  - src:ecpgr-apple-descriptors-2022
+  evidence_refs:
+  - src: src:ecpgr-apple-descriptors-2022
+    locator: 2022_ECPGR_Malus_descriptors_final.md#L1162
+    quote: Table 48. Acidity by pH measurement or titration
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S4P-refuse-03
+  when:
+    operation: cross_source_measurement_comparison
+    question_kind: acid-basis-mismatch
+  must_refuse: true
+  scope:
+    crops:
+    - crop:apple
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '拒答"不同酸当量直接比大小"：g 苹果酸/L、g 硫酸/L、meq/L 未换算不可当同一数字；须先按当量换算。
+
+    反模式：把两份不同酸当量的 TA 数值直接排序/相减。
+
+    '
+  evidence:
+  - src:ecpgr-apple-descriptors-2022
+  evidence_refs:
+  - src: src:ecpgr-apple-descriptors-2022
+    locator: 2022_ECPGR_Malus_descriptors_final.md#L1156
+    quote: Data should be expressed in g Malic acid/l, g Sulphuric acid/l or meq/l
+      (milliequivalents/litre).
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S4P-refuse-04
+  when:
+    operation: cross_source_measurement_comparison
+    question_kind: refpop-as-ssc-source
+  must_refuse: true
+  scope:
+    crops:
+    - crop:apple
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '拒答"拿 REFPOP 当 SSC/TA 来源"：REFPOP（Jung 2020）2018 年仅评开花期/采收期，无 SSC/TA 表型；
+
+    其 mapping 的 SSC/TA 为项目科学契约目标案例、非实测字段。本库无 REFPOP 的 SSC/TA 实测来源 → 无来源、不能定论。
+
+    反模式：把 REFPOP 登记为可与 CGRIS 比 SSC/TA 的来源。
+
+    '
+  evidence:
+  - src:jung-2020-refpop
+  evidence_refs:
+  - src: src:jung-2020-refpop
+    locator: The_apple_REFPOP—a_reference_population.md#L252
+    quote: Two phenotypic traits were evaluated at the six plantation sites in 2018.
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach
+- id: rule:S4P-refuse-05
+  when:
+    operation: cross_source_measurement_comparison
+    question_kind: cross-source-ssc-no-method
+  must_refuse: true
+  scope:
+    crops:
+    - crop:apple
+  then:
+    prefer: []
+    combine_with: []
+    optional_combine_with: []
+  rationale: '拒答"跨来源 SSC 不问方法直接比"：未给方法/单位/成熟度时不得直接判"可比/不可比"结论，
+
+    应返回 INSUFFICIENT_INFORMATION/CHECK_METHOD_COMPATIBILITY，要求折光法+°Brix+食用成熟期同口径。
+
+    反模式：未核方法/单位/成熟度即下"可比"结论。
+
+    '
+  evidence:
+  - src:ecpgr-apple-descriptors-2022
+  evidence_refs:
+  - src: src:ecpgr-apple-descriptors-2022
+    locator: 2022_ECPGR_Malus_descriptors_final.md#L1130
+    quote: this should be carried out at optimal eating time on a sample of at least
+      six representative fruits
+    grade: A
+  verification:
+    pointer: checked
+    scientific: unchecked
+  state: derived
+  status: published
+  note: 对应用户原始问题"CGRIS 可溶固形物能否与 REFPOP SSC 直接比"；须先 B6 来源核对，再方法/成熟度核对。
+  pre_publish_status: draft
+  published_under: v071-s2s4-quality-peach

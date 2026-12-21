@@ -1,0 +1,118 @@
+{
+  "dataset_id": "gddh13_genome",
+  "resource_id": "gddh13_annotation",
+  "name": "GDDH13 v1.1 基因组结构注释",
+  "version": "1.1.20170612-r28",
+  "dataset_version": "GDDH13 v1.1 gene models 20170612 (GDR), Round 28 exact assembly_id schema",
+  "provides": [
+    "gene",
+    "transcript",
+    "exon",
+    "genomic_interval",
+    "gene_structure"
+  ],
+  "requires": [],
+  "source": {
+    "official_portal": "GDR / Genome Database for Rosaceae, GDDH13 v1.1 gene models",
+    "file_name": "GDDH13_v1.1_gene_models_20170612.gff3.gz",
+    "expected_sha256": "d1b77a4e6290d4c1185ac2d0dbec1c9a09efa03ba1eddb5cc0d15512e402044a",
+    "bytes": 8449969,
+    "redistribution": "NOT_CLEARED"
+  },
+  "acquisition": {
+    "source": "GDR / Genome Database for Rosaceae, GDDH13 v1.1 gene models",
+    "official_portal": "GDR GDDH13 download page (user obtains the file directly)",
+    "file_name": "GDDH13_v1.1_gene_models_20170612.gff3.gz",
+    "expected_sha256": "d1b77a4e6290d4c1185ac2d0dbec1c9a09efa03ba1eddb5cc0d15512e402044a",
+    "bytes": 8449969,
+    "note": "The hash pins this version; it does not grant redistribution rights."
+  },
+  "license": {
+    "mode": "user_attestation",
+    "record_required": true,
+    "permission": {
+      "acquire": "USER_ACTION",
+      "local_research": "UNVERIFIED",
+      "cache": "UNVERIFIED",
+      "derivative_database": "UNVERIFIED",
+      "redistribute": "DENY_PENDING_WRITTEN_CONFIRMATION",
+      "external_model_transfer": "UNVERIFIED",
+      "service_provision": "UNVERIFIED"
+    },
+    "note": "Typed record must attest lawful local access. It cannot grant redistribution, service provision or model transfer."
+  },
+  "parser": "gddh13_gff3",
+  "tables": [
+    "gddh13_gene",
+    "gddh13_mrna",
+    "gene_exon",
+    "transcript_structure"
+  ],
+  "indexes": [
+    {
+      "name": "idx_gddh13_gene_chr",
+      "table": "gddh13_gene",
+      "columns": [
+        "chr",
+        "start",
+        "end"
+      ]
+    },
+    {
+      "name": "idx_gddh13_mrna_gene",
+      "table": "gddh13_mrna",
+      "columns": [
+        "gene_id"
+      ]
+    },
+    {
+      "name": "idx_gene_exon_tx",
+      "table": "gene_exon",
+      "columns": [
+        "transcript_id"
+      ]
+    }
+  ],
+  "scientific_objects": [
+    "Gene",
+    "Transcript",
+    "Exon"
+  ],
+  "dependent_actions": [
+    "ont_find_gene",
+    "locate_candidates",
+    "qtl_interval_genes"
+  ],
+  "does_not_import": [
+    "genomic FASTA",
+    "CDS/protein FASTA",
+    "functional annotation"
+  ],
+  "validation": {
+    "expected_counts": {
+      "gddh13_gene": 52741,
+      "gddh13_mrna": 45116,
+      "gene_exon": 234986,
+      "transcript_structure": 52741
+    },
+    "unique_gene_id": true,
+    "unique_transcript_id": true,
+    "parent_gene_required": true,
+    "parent_transcript_required_for_exon": true,
+    "coordinate_and_strand_checked": true,
+    "multi_parent_exon_checked": true,
+    "normalized_and_raw_ids_kept": true,
+    "exon_numbering": "exon_no is transcript order (reverse on minus strand); genomic_rank is ascending genomic order",
+    "assembly_id": "GDDH13_v1.1"
+  },
+  "status": "EXECUTABLE_TESTED",
+  "license_ack_optional": false,
+  "assembly": {
+    "assembly_id": "GDDH13_v1.1",
+    "name": "GDDH13 v1.1",
+    "taxon": "Malus x domestica",
+    "coordinate_system": "GDDH13_v1.1",
+    "identity_source": "GDR GDDH13 v1.1 gene models and QTL rows explicitly labelled GDDH13 v1.1",
+    "note": "Exact registry identity is used by scientific actions; a genome string on one record is provenance, not proof of assembly equality."
+  }
+}

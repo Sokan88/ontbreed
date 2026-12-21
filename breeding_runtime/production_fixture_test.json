@@ -1,0 +1,57 @@
+{
+  "scope": "synthetic fixtures; production DB not tested",
+  "tests": [
+    {
+      "test": "schema/hash valid",
+      "status": "PASS"
+    },
+    {
+      "test": "actual exact key relation",
+      "status": "PASS"
+    },
+    {
+      "test": "same name does not join",
+      "status": "PASS"
+    },
+    {
+      "test": "duplicate stable key is ambiguous",
+      "status": "PASS"
+    },
+    {
+      "test": "missing key no fallback",
+      "status": "PASS"
+    },
+    {
+      "test": "same accession number distinct institutes",
+      "status": "PASS"
+    },
+    {
+      "test": "no relation or authority inferred from search",
+      "status": "PASS"
+    },
+    {
+      "test": "assembly mismatch blocks",
+      "status": "PASS"
+    },
+    {
+      "test": "name join blocked",
+      "status": "PASS"
+    },
+    {
+      "test": "pending mapping blocked",
+      "status": "PASS"
+    },
+    {
+      "test": "wrong snapshot rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "unapproved query blocked",
+      "status": "PASS"
+    },
+    {
+      "test": "database file unchanged",
+      "status": "PASS"
+    }
+  ]
+}

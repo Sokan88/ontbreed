@@ -1,0 +1,14 @@
+{
+  "schema": "ontbreed.product-live.local-display/1",
+  "enabled": false,
+  "local_grant_sha256": "",
+  "destination": "AUTHENTICATED_LOCAL_OPERATOR_UI_ONLY",
+  "local_ui_display_rights_reviewed": false,
+  "service_provision": "DENY",
+  "redistribute": "DENY",
+  "external_model_transfer": "DENY",
+  "approved_by": "",
+  "approval_ref": "",
+  "source_terms_ref": "",
+  "expires_at": ""
+}
