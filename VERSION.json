@@ -1,0 +1,16 @@
+{
+ "release": "RC8",
+ "edition": "Online complete installer (one-YES); single distribution",
+ "online_only": true,
+ "offline_data_pack": false,
+ "plugin_version": "3.1.0-rc.29",
+ "plugin_git_head": "653366bc508329d44a00a005da2c72468b87ad75",
+ "plugin_worktree_dirty_entries": 58,
+ "built_at": "2026-12-22T07:57:13.155655+08:00",
+ "built_on": "LAPTOP-N7LRRSAJ",
+ "ontology_pack_version": "0.7.0-v077-candidate-molecular",
+ "rights_scope": "OWNER_AUTHORIZED_MENTOR_REVIEW_AND_NAMED_MACHINE_INSTALL",
+ "public_release": "BLOCKED",
+ "third_party_rights": "unchanged; no relicense by owner authorization",
+ "python_required": ">=3.10"
+}

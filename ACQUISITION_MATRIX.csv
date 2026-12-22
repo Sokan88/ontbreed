@@ -1,0 +1,31 @@
+﻿handoff_resource_id,local_receipt_id,status,evidence
+arabidopsis_string_ppi_bundle,string_links,VERIFIED_EXACT,STRING v12.0 taxid 3750 direct + exact protein-sequence bridge + score>=400 transfer = 246,495
+cropontology_co370,cropontology_co370,VERIFIED,170 variables fetched
+europepmc_abstract_all,literature_fulltext,VERIFIED,491 sources / 424 docs / 1,734 edges; 298 OA full texts
+expression_apple,expression_gse345841,VERIFIED_WITH_DECLARED_GAP,GEO CPM 977,718 rows; SRR3384922 salmon pilot not re-downloaded
+gddh13_cds,gddh13_cds,VERIFIED,D:\harness\rc8_fp\online_fresh\data\data\raw\gdr\GDDH13_v1.1_mrna.fasta.gz
+gddh13_ensembl_ortholog_bundle,ensembl_genes,VERIFIED,"42,496 genes / 69,741 homolog rows"
+gddh13_annotation,gddh13_annotation,VERIFIED,D:\harness\rc8_fp\online_fresh\data\data\raw\gdr\GDDH13_v1.1_gene_models_20170612.gff3.gz
+gddh13_genome_sequence,gddh13_genome_sequence,VERIFIED,D:\harness\rc8_fp\online_fresh\data\data\raw\gdr\GDDH13_1-1_formatted.fasta.gz
+gddh13_interpro,gddh13_interpro,VERIFIED,D:\harness\rc8_fp\online_fresh\data\data\raw\gdr\GDDH13_v1.1_interpro.txt.tar.gz
+gddh13_kegg,gddh13_kegg_orthologs,VERIFIED,static KEGG archives
+gddh13_marker,gdr_marker,VERIFIED_WITH_VERSION_DRIFT,"975,605 current rows vs 292,269 baseline"
+gddh13_protein,gddh13_protein,VERIFIED,D:\harness\rc8_fp\online_fresh\data\data\raw\gdr\GDDH13_v1.1_prot.fasta.gz
+gddh13_swissprot_annot,gddh13_swissprot,VERIFIED,D:\harness\rc8_fp\online_fresh\data\data\raw\gdr\GDDH13_v1.1_vs_swissprot.xlsx
+gdr_germplasm,gdr_germplasm,VERIFIED_WITH_VERSION_DRIFT,"43,870 current Malus rows"
+gdr_publication_genotype_bundle,gdr_genotype_bundle,VERIFIED,6 files; peach 3,939 SNP_IGA columns restored exactly
+gdr_qtl_apple,gdr_qtl,VERIFIED_WITH_VERSION_DRIFT,"66,819 current rows"
+gdr_qtl_catalog,gdr_qtl,VERIFIED_WITH_VERSION_DRIFT,same export; catalog is not a second dataset
+genesys_apple,genesys_passports,SKIPPED_ACCOUNT_REQUIRED,token/account required; table absent in default clean install
+genesys_citrus,genesys_passports,SKIPPED_ACCOUNT_REQUIRED,token/account required; table absent in default clean install
+genesys_fragaria,genesys_passports,SKIPPED_ACCOUNT_REQUIRED,token/account required; table absent in default clean install
+genesys_fruit_trees,genesys_passports,SKIPPED_ACCOUNT_REQUIRED,token/account required; table absent in default clean install
+genesys_malus,genesys_passports,SKIPPED_ACCOUNT_REQUIRED,token/account required; table absent in default clean install
+genesys_musa,genesys_passports,SKIPPED_ACCOUNT_REQUIRED,token/account required; table absent in default clean install
+genesys_prunus,genesys_passports,SKIPPED_ACCOUNT_REQUIRED,token/account required; table absent in default clean install
+genesys_pyrus,genesys_passports,SKIPPED_ACCOUNT_REQUIRED,token/account required; table absent in default clean install
+genesys_rubus,genesys_passports,SKIPPED_ACCOUNT_REQUIRED,token/account required; table absent in default clean install
+genesys_vitis,genesys_passports,SKIPPED_ACCOUNT_REQUIRED,token/account required; table absent in default clean install
+literature_fulltext,literature_fulltext,VERIFIED_WITH_SNAPSHOT_FALLBACK,424 docs / 491 sources / 1,734 edges; 298 OA full texts
+phenotype_apple_bundle,phenotype_bundle,VERIFIED_WITH_DECLARED_GAP,13,334 peach + 3,019 NIAB restored; 518 REFPOP upstream rows not public
+

@@ -1,0 +1,11 @@
+{
+  "status": "ACQUISITION_COMPLETE_WITH_DECLARED_OPTIONAL_GAP",
+  "required": 22,
+  "failed": [],
+  "missing": [],
+  "skipped": [
+    "genesys_passports"
+  ],
+  "receipts": 24,
+  "at": "2026-12-22T07:32:09+0800"
+}

@@ -1,0 +1,172 @@
+{
+ "schema": "ontbreed.rc8.online-result/1",
+ "status": "ONLINE_READY_WITH_DECLARED_GAPS",
+ "full_parity_claimed": false,
+ "functional_parity": {
+  "tools": "25/26",
+  "tables": "29/39",
+  "ontology_tools": "23/23",
+  "routes": "19/19",
+  "gui": "12/12"
+ },
+ "software": {
+  "file": "OntBreeding_RC8_Online_Software.zip",
+  "bytes": 41762893,
+  "sha256": "0fa5fd714b44f3ecea48dfacbfdc4c3dfc5059d019bc83f0075701c769340a4c",
+  "version": {
+   "release": "RC8",
+   "edition": "Online complete installer (one-YES); single distribution",
+   "online_only": true,
+   "offline_data_pack": false,
+   "plugin_version": "3.1.0-rc.29",
+   "plugin_git_head": "653366bc508329d44a00a005da2c72468b87ad75",
+   "plugin_worktree_dirty_entries": 58,
+   "built_at": "2026-12-22T07:57:13.155655+08:00",
+   "built_on": "LAPTOP-N7LRRSAJ",
+   "ontology_pack_version": "0.7.0-v077-candidate-molecular",
+   "rights_scope": "OWNER_AUTHORIZED_MENTOR_REVIEW_AND_NAMED_MACHINE_INSTALL",
+   "public_release": "BLOCKED",
+   "third_party_rights": "unchanged; no relicense by owner authorization",
+   "python_required": ">=3.10"
+  }
+ },
+ "acquisition": {
+  "status": "ACQUISITION_COMPLETE_WITH_DECLARED_OPTIONAL_GAP",
+  "receipts": 24,
+  "required_verified": true,
+  "genesys_receipt": "SKIPPED_ACCOUNT_REQUIRED"
+ },
+ "db": {
+  "present": true,
+  "table_count": 29,
+  "total_rows": 15485858,
+  "expected_tables": 39,
+  "count_mismatches": [
+   {
+    "table": "gdr_marker",
+    "expected": 292269,
+    "actual": 975605,
+    "class": "VERSION_MISMATCH",
+    "reason": "live GDR export revision; historical baseline is not a mandatory current count"
+   },
+   {
+    "table": "gdr_qtl",
+    "expected": 32656,
+    "actual": 66819,
+    "class": "VERSION_MISMATCH",
+    "reason": "live GDR export revision; historical baseline is not a mandatory current count"
+   },
+   {
+    "table": "gdr_germplasm",
+    "expected": 45974,
+    "actual": 43870,
+    "class": "VERSION_MISMATCH",
+    "reason": "live GDR export revision; historical baseline is not a mandatory current count"
+   },
+   {
+    "table": "genesys_malus",
+    "class": "SKIPPED_ACCOUNT_REQUIRED",
+    "reason": "Genesys credential/account gated; default skip"
+   },
+   {
+    "table": "phenotype",
+    "expected": 41890,
+    "actual": 41372,
+    "class": "SOURCE_SNAPSHOT_PENDING",
+    "reason": "public upstream snapshot not packaged; declared data gap"
+   },
+   {
+    "table": "expression",
+    "expected": 1022781,
+    "actual": 977718,
+    "class": "SOURCE_SNAPSHOT_PENDING",
+    "reason": "public upstream snapshot not packaged; declared data gap"
+   }
+  ]
+ },
+ "acceptance": {
+  "tools": "25/26",
+  "ontology_tools": 23,
+  "gui_all_pass": true,
+  "routes": 19,
+  "dossiers": 19,
+  "blocking": [],
+  "status": "ONLINE_READY_WITH_DECLARED_GAPS"
+ },
+ "genesys": {
+  "api": {
+   "status": "SKIPPED_ACCOUNT_REQUIRED",
+   "http_status": 401,
+   "token_file": "D:\\harness\\ontbreed-v2-data\\genesys_token.txt",
+   "token_sha256": "BEE1D24A06192795F16D53BC56E3DB18AAF4365E34A748478136E5D9961BF2E7",
+   "note": "token auto-discovered from file; 401 default skip; value never logged"
+  },
+  "optional_legacy": {
+   "status": "LEGACY_SNAPSHOT_IMPORTED",
+   "tables": 10,
+   "rows": 206590,
+   "tool_result": "26/26",
+   "table_result": "39/39",
+   "total_rows": 15692503,
+   "explicit_flag": "-GenesysLegacyDb",
+   "evidence": "legacy_acceptance_optional.json; not part of default clean install"
+  }
+ },
+ "known_gaps": [
+  "Genesys ten passport tables absent by default (SKIPPED_ACCOUNT_REQUIRED); ont_get_accession is the only failing data tool (25/26).",
+  "GDR live 2026 exports differ from 2025 baseline: marker 975,605 vs 292,269; QTL 66,819 vs 32,656; germplasm 43,870 vs 45,974.",
+  "Phenotype 41,372 vs 41,890: peach and NIAB restored; 518-row REFPOP upstream prediction snapshot is not public and was not packaged.",
+  "Expression 977,718 vs 1,022,781: GSE345841 restored; SRR3384922 salmon pilot not re-downloaded."
+ ],
+ "optional_legacy_note": "Explicit -GenesysLegacyDb restores 10 Genesys tables and 26/26 tools, 39/39 tables; total rows 15,692,503 still differ from the 15,023,160 baseline; FULL is not claimed.",
+ "not_full_reason": "Fresh default one-YES install is 25/26 tools, 29/39 tables, 15,485,858 rows; only the declared Genesys account gap and live-source row drift remain. FULL_DEMO_READY is not claimed.",
+ "declared_gaps": [
+  {
+   "table": "gdr_marker",
+   "expected": 292269,
+   "actual": 975605,
+   "class": "VERSION_MISMATCH",
+   "reason": "live GDR export revision; historical baseline is not a mandatory current count"
+  },
+  {
+   "table": "gdr_qtl",
+   "expected": 32656,
+   "actual": 66819,
+   "class": "VERSION_MISMATCH",
+   "reason": "live GDR export revision; historical baseline is not a mandatory current count"
+  },
+  {
+   "table": "gdr_germplasm",
+   "expected": 45974,
+   "actual": 43870,
+   "class": "VERSION_MISMATCH",
+   "reason": "live GDR export revision; historical baseline is not a mandatory current count"
+  },
+  {
+   "table": "genesys_malus",
+   "class": "SKIPPED_ACCOUNT_REQUIRED",
+   "reason": "Genesys credential/account gated; default skip"
+  },
+  {
+   "table": "phenotype",
+   "expected": 41890,
+   "actual": 41372,
+   "class": "SOURCE_SNAPSHOT_PENDING",
+   "reason": "public upstream snapshot not packaged; declared data gap"
+  },
+  {
+   "table": "expression",
+   "expected": 1022781,
+   "actual": 977718,
+   "class": "SOURCE_SNAPSHOT_PENDING",
+   "reason": "public upstream snapshot not packaged; declared data gap"
+  }
+ ],
+ "declared_tools": [
+  {
+   "tool": "ont_get_accession",
+   "class": "SKIPPED_ACCOUNT_REQUIRED",
+   "error": "Genesys passport tables are not installed; the one-YES installer skips this credential-gated source and keeps GDR tools available."
+  }
+ ]
+}

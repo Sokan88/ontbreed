@@ -1,0 +1,30 @@
+table,baseline_2025,current_2026,status,reason
+gddh13_gene,52741,52741,MATCH,
+gddh13_mrna,45116,45116,MATCH,
+gdr_marker,292269,975605,DRIFT,live GDR revision exports more GDDH13-located markers
+gdr_qtl,32656,66819,DRIFT,live GDR revision; malformed/duplicate QTL rows not padded
+gdr_germplasm,45974,43870,DRIFT,live GDR Malus x domestica passport export revision
+genesys_malus,45086,0,SKIPPED_ACCOUNT_REQUIRED,default clean install; explicit -GenesysLegacyDb restores legacy 45,086
+genesys_apple,28760,0,SKIPPED_ACCOUNT_REQUIRED,default clean install; explicit legacy restores 28,760
+genesys_prunus,31407,0,SKIPPED_ACCOUNT_REQUIRED,default clean install; explicit legacy restores 31,407
+genesys_pyrus,19544,0,SKIPPED_ACCOUNT_REQUIRED,default clean install; explicit legacy restores 19,544
+genesys_vitis,56420,0,SKIPPED_ACCOUNT_REQUIRED,default clean install; explicit legacy restores 56,420
+genesys_citrus,3789,0,SKIPPED_ACCOUNT_REQUIRED,default clean install; explicit legacy restores 3,789
+genesys_fragaria,5011,0,SKIPPED_ACCOUNT_REQUIRED,default clean install; explicit legacy restores 5,011
+genesys_rubus,3408,0,SKIPPED_ACCOUNT_REQUIRED,default clean install; explicit legacy restores 3,408
+genesys_musa,3837,0,SKIPPED_ACCOUNT_REQUIRED,default clean install; explicit legacy restores 3,837
+genesys_fruit_trees,9328,0,SKIPPED_ACCOUNT_REQUIRED,default clean install; explicit legacy restores 9,328
+phenotype,41890,41372,DRIFT,peach+NIAB restored; 518-row REFPOP upstream prediction snapshot not public
+expression,1022781,977718,DRIFT,GSE345841 restored; SRR3384922 salmon pilot not re-downloaded
+genotype_call,12249048,12249048,MATCH,peach tfGDR1048_FQ 3,939 SNP_IGA columns restored exactly
+pedigree,502,502,MATCH,Howard 502; NIAB BLUP pedigree excluded to match baseline
+gene_domain,213479,213479,MATCH,
+gene_exon,234986,234986,MATCH,
+gene_kegg,49557,49557,MATCH,
+ipr_go,8370,8370,MATCH,
+kegg_pathway,410,410,MATCH,
+protein_interaction,246495,246495,MATCH,STRING v12.0 direct + exact-sequence bridge + score>=400 transfer
+literature_edge,1734,1734,MATCH,first-party literature_edges_v2 + OA sentence cooccurrence
+literature_source,491,491,MATCH,491 unique PMID sources
+literature_doc,424,424,MATCH,22 no-edge abstracts and duplicate 21293908 doc removed
+literature_fulltext,298,298,MATCH,fresh empty install retrieved 298 OA full texts

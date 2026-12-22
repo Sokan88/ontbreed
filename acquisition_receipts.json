@@ -1,0 +1,2216 @@
+{
+  "generated_at": "2026-12-22T07:32:09+0800",
+  "data_dir": "D:\\harness\\rc8_fp\\online_fresh\\data",
+  "resources": [
+    {
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\gdr\\GDDH13_v1.1_gene_models_20170612.gff3.gz",
+      "bytes": 8449969,
+      "sha256": "d1b77a4e6290d4c1185ac2d0dbec1c9a09efa03ba1eddb5cc0d15512e402044a",
+      "url": "https://www.rosaceae.org/rosaceae_downloads/Malus_x_domestica/Malus_x_domestica-genome_GDDH13_v1.1/genes/gene_models_20170612.gff3.gz",
+      "http": 200,
+      "content_type": "application/x-gzip",
+      "at": "2026-12-22T07:14:53+0800",
+      "attempt": 1,
+      "id": "gddh13_annotation"
+    },
+    {
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\gdr\\GDDH13_1-1_formatted.fasta.gz",
+      "bytes": 190633953,
+      "sha256": "c527e64ab98a697d2ae170aec44a914861df59e2a6b015dd470dddde634407e1",
+      "url": "https://www.rosaceae.org/rosaceae_downloads/Malus_x_domestica/Malus_x_domestica-genome_GDDH13_v1.1/assembly/GDDH13_1-1_formatted.fasta.gz",
+      "http": 200,
+      "content_type": "application/x-gzip",
+      "at": "2026-12-22T07:15:29+0800",
+      "attempt": 1,
+      "id": "gddh13_genome_sequence"
+    },
+    {
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\gdr\\GDDH13_v1.1_mrna.fasta.gz",
+      "bytes": 20610759,
+      "sha256": "2113e56ba0b01fc1a0be5866234e428e6e2b2975051e2a0344528d1169b96b3b",
+      "url": "https://www.rosaceae.org/rosaceae_downloads/Malus_x_domestica/Malus_x_domestica-genome_GDDH13_v1.1/genes/GDDH13_1-1_mrna.fasta.gz",
+      "http": 200,
+      "content_type": "application/x-gzip",
+      "at": "2026-12-22T07:15:34+0800",
+      "attempt": 1,
+      "id": "gddh13_cds"
+    },
+    {
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\gdr\\GDDH13_v1.1_prot.fasta.gz",
+      "bytes": 9881612,
+      "sha256": "d91488bbd0a3659ec73d29ce54325a322e141f01bd78acd51e89edd6e9902a90",
+      "url": "https://www.rosaceae.org/rosaceae_downloads/Malus_x_domestica/Malus_x_domestica-genome_GDDH13_v1.1/genes/GDDH13_1-1_prot.fasta.gz",
+      "http": 200,
+      "content_type": "application/x-gzip",
+      "at": "2026-12-22T07:15:37+0800",
+      "attempt": 1,
+      "id": "gddh13_protein"
+    },
+    {
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\gdr\\GDDH13_v1.1_interpro.txt.tar.gz",
+      "bytes": 5376432,
+      "sha256": "1d388b088bf862060ed0d165bdd3f8922cff3a2c483f0b212ec8543176adf8da",
+      "url": "https://www.rosaceae.org/rosaceae_downloads/Malus_x_domestica/Malus_x_domestica-genome_GDDH13_v1.1/functional/Malus_x_domestica_GDDH13_v1.1_interpro.txt.tar.gz",
+      "http": 200,
+      "content_type": "application/x-gzip",
+      "at": "2026-12-22T07:15:39+0800",
+      "attempt": 1,
+      "id": "gddh13_interpro"
+    },
+    {
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\gdr\\GDDH13_v1.1_vs_swissprot.xlsx",
+      "bytes": 4367627,
+      "sha256": "f01fefb78bbb7a529465046ee4dbdaeb0d8c8364f288430c2e5a915cad86181c",
+      "url": "https://www.rosaceae.org/rosaceae_downloads/Malus_x_domestica/Malus_x_domestica-genome_GDDH13_v1.1/homology/Malus_x_domestica_GDDH13_v1.1_vs_swissprot.xlsx",
+      "http": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "at": "2026-12-22T07:15:41+0800",
+      "attempt": 1,
+      "id": "gddh13_swissprot"
+    },
+    {
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\gdr\\GDDH13_v1.1_KEGG-orthologs.txt.gz",
+      "bytes": 173089,
+      "sha256": "259a4d7521d868dcd35dee9b421d16c72391a8b8d56e5fc5f654a06913d8cc02",
+      "url": "https://www.rosaceae.org/rosaceae_downloads/Malus_x_domestica/Malus_x_domestica-genome_GDDH13_v1.1/functional/Malus_x_domestica_GDDH13_v1.1_KEGG-orthologs.txt.gz",
+      "http": 200,
+      "content_type": "application/x-gzip",
+      "at": "2026-12-22T07:15:42+0800",
+      "attempt": 1,
+      "id": "gddh13_kegg_orthologs"
+    },
+    {
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\gdr\\GDDH13_v1.1_KEGG-pathways.txt.gz",
+      "bytes": 228534,
+      "sha256": "5b2337804f993599678edb55bb9089a215616114d9a3972fa05326185edddc07",
+      "url": "https://www.rosaceae.org/rosaceae_downloads/Malus_x_domestica/Malus_x_domestica-genome_GDDH13_v1.1/functional/Malus_x_domestica_GDDH13_v1.1_KEGG-pathways.txt.gz",
+      "http": 200,
+      "content_type": "application/x-gzip",
+      "at": "2026-12-22T07:15:42+0800",
+      "attempt": 1,
+      "id": "gddh13_kegg_pathways"
+    },
+    {
+      "status": "DOWNLOADED_UNPINNED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\string\\3750.protein.links.v12.0.txt.gz",
+      "bytes": 97872132,
+      "sha256": "34c1207a8001778b73967ec7dbd8ef75b45e2d0fd1842dacc16c684fc5fada06",
+      "url": "https://stringdb-downloads.org/download/protein.links.v12.0/3750.protein.links.v12.0.txt.gz",
+      "http": 200,
+      "content_type": "application/octet-stream",
+      "at": "2026-12-22T07:16:02+0800",
+      "attempt": 1,
+      "id": "string_links"
+    },
+    {
+      "status": "DOWNLOADED_UNPINNED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\string\\3750.protein.aliases.v12.0.txt.gz",
+      "bytes": 2202296,
+      "sha256": "257b8cfda46f53f36e9bb1487ace8cf6c704450943bdd6678afac9c980cc3e7d",
+      "url": "https://stringdb-downloads.org/download/protein.aliases.v12.0/3750.protein.aliases.v12.0.txt.gz",
+      "http": 200,
+      "content_type": "application/octet-stream",
+      "at": "2026-12-22T07:16:04+0800",
+      "attempt": 1,
+      "id": "string_aliases"
+    },
+    {
+      "status": "DOWNLOADED_UNPINNED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\string\\3750.protein.sequences.v12.0.fa.gz",
+      "bytes": 10106510,
+      "sha256": "f49037c6151d1ba1be16c3481cc49805f7cb93843cb2139381d4601f726b43c8",
+      "url": "https://stringdb-downloads.org/download/protein.sequences.v12.0/3750.protein.sequences.v12.0.fa.gz",
+      "http": 200,
+      "content_type": "application/octet-stream",
+      "at": "2026-12-22T07:16:10+0800",
+      "attempt": 1,
+      "id": "string_sequences"
+    },
+    {
+      "status": "GENERATED_FROM_OFFICIAL_API",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\orthologs\\ensembl_mdgolden_genes.tsv",
+      "bytes": 1593565,
+      "sha256": "dbbc9638fc23154d4fde185fdf17ee9ca3e2f4064b718582f64756f4c4ba3944",
+      "rows": 42496,
+      "url": "https://plants.ensembl.org/biomart/martservice?query=%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22UTF-8%22%3F%3E%0A%3C%21DOCTYPE%20Query%3E%0A%3CQuery%20virtualSchemaName%3D%22plants_mart%22%20formatter%3D%22TSV%22%20header%3D%221%22%20uniqueRows%3D%221%22%20count%3D%22%22%20datasetConfigVersion%3D%220.6%22%3E%0A%3CDataset%20name%3D%22mdgolden_eg_gene%22%20interface%3D%22default%22%3E%0A%3CAttribute%20name%3D%22ensembl_gene_id%22%20/%3E%0A%3CAttribute%20name%3D%22chromosome_name%22%20/%3E%0A%3CAttribute%20name%3D%22start_position%22%20/%3E%0A%3CAttribute%20name%3D%22end_position%22%20/%3E%0A%3CAttribute%20name%3D%22strand%22%20/%3E%0A%3CAttribute%20name%3D%22external_gene_name%22%20/%3E%0A%3CAttribute%20name%3D%22description%22%20/%3E%0A%3C/Dataset%3E%0A%3C/Query%3E",
+      "dataset": "mdgolden_eg_gene",
+      "attributes": [
+        "ensembl_gene_id",
+        "chromosome_name",
+        "start_position",
+        "end_position",
+        "strand",
+        "external_gene_name",
+        "description"
+      ],
+      "id": "ensembl_genes",
+      "at": "2026-12-22T07:16:15+0800"
+    },
+    {
+      "status": "GENERATED_FROM_OFFICIAL_API",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\orthologs\\ensembl_mdgolden_homologs.tsv",
+      "bytes": 5755965,
+      "sha256": "c035c4b64d59509913e1e9e0bbb872a2703ed146de7572b34c15dc37a4b22ea2",
+      "rows": 69741,
+      "url": "https://plants.ensembl.org/biomart/martservice?query=%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22UTF-8%22%3F%3E%0A%3C%21DOCTYPE%20Query%3E%0A%3CQuery%20virtualSchemaName%3D%22plants_mart%22%20formatter%3D%22TSV%22%20header%3D%221%22%20uniqueRows%3D%221%22%20count%3D%22%22%20datasetConfigVersion%3D%220.6%22%3E%0A%3CDataset%20name%3D%22mdgolden_eg_gene%22%20interface%3D%22default%22%3E%0A%3CAttribute%20name%3D%22ensembl_gene_id%22%20/%3E%0A%3CAttribute%20name%3D%22ppersica_eg_homolog_ensembl_gene%22%20/%3E%0A%3CAttribute%20name%3D%22ppersica_eg_homolog_orthology_type%22%20/%3E%0A%3CAttribute%20name%3D%22ppersica_eg_homolog_perc_id%22%20/%3E%0A%3CAttribute%20name%3D%22ppersica_eg_homolog_associated_gene_name%22%20/%3E%0A%3CAttribute%20name%3D%22ppersica_eg_homolog_orthology_confidence%22%20/%3E%0A%3CAttribute%20name%3D%22athaliana_eg_homolog_ensembl_gene%22%20/%3E%0A%3CAttribute%20name%3D%22athaliana_eg_homolog_orthology_type%22%20/%3E%0A%3CAttribute%20name%3D%22athaliana_eg_homolog_perc_id%22%20/%3E%0A%3CAttribute%20name%3D%22athaliana_eg_homolog_associated_gene_name%22%20/%3E%0A%3CAttribute%20name%3D%22athaliana_eg_homolog_orthology_confidence%22%20/%3E%0A%3C/Dataset%3E%0A%3C/Query%3E",
+      "dataset": "mdgolden_eg_gene",
+      "attributes": [
+        "ensembl_gene_id",
+        "ppersica_eg_homolog_ensembl_gene",
+        "ppersica_eg_homolog_orthology_type",
+        "ppersica_eg_homolog_perc_id",
+        "ppersica_eg_homolog_associated_gene_name",
+        "ppersica_eg_homolog_orthology_confidence",
+        "athaliana_eg_homolog_ensembl_gene",
+        "athaliana_eg_homolog_orthology_type",
+        "athaliana_eg_homolog_perc_id",
+        "athaliana_eg_homolog_associated_gene_name",
+        "athaliana_eg_homolog_orthology_confidence"
+      ],
+      "id": "ensembl_homologs",
+      "at": "2026-12-22T07:16:23+0800"
+    },
+    {
+      "status": "DOWNLOADED_UNPINNED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\orthologs\\tair.gaf.gz",
+      "bytes": 7218381,
+      "sha256": "582ea7a8cbbae9427b6f68909681adae82d5cfb028b3189d00986ad918c23b45",
+      "url": "https://current.geneontology.org/annotations/tair.gaf.gz",
+      "http": 200,
+      "content_type": "application/gzip",
+      "at": "2026-12-22T07:16:27+0800",
+      "attempt": 1,
+      "id": "tair_gaf"
+    },
+    {
+      "status": "GENERATED_FROM_OFFICIAL_FORM",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\gdr\\gdr_qtl_gwas_all_rosaceae.tsv",
+      "bytes": 35210689,
+      "sha256": "e9db85519c11c5086af42d6c134402ee8472e53fe8186f113e4b8d69eee64760",
+      "rows": 66819,
+      "reported_count": null,
+      "url": "https://www.rosaceae.org/sites/default/files/tripal/chado_search/s_hkERaOWlkPfz7x2OSoXmZciAjQqvbQd10mOkjoZm7Qg/tripal_megasearch_download.tsv?1797894997",
+      "id": "gdr_qtl",
+      "at": "2026-12-22T07:16:46+0800"
+    },
+    {
+      "status": "GENERATED_FROM_OFFICIAL_FORM",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\gdr\\gdr_germplasm_malus_x_domestica.tsv",
+      "bytes": 29710831,
+      "sha256": "767f4685f3cab85cb251067f8801dc3a8ee579b09d3df7d276553a75fb068c28",
+      "rows": 108449,
+      "reported_count": null,
+      "url": "https://www.rosaceae.org/sites/default/files/tripal/chado_search/s_vNgKloiZDibQnc1hqY3vxV3HSdA_8vRmo2TzeRXwbO8/tripal_megasearch_download.tsv?1797895017",
+      "malus_rows_after_filter": 43870,
+      "id": "gdr_germplasm",
+      "at": "2026-12-22T07:17:21+0800"
+    },
+    {
+      "status": "GENERATED_FROM_OFFICIAL_FORM",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\gdr\\gdr_markers_malus_x_domestica.tsv",
+      "bytes": 1249474838,
+      "sha256": "0d38d23ca5d19ca7b959a45e4b2622951a43b0a1775d64a859d823e65bb44617",
+      "rows": 975621,
+      "reported_count": null,
+      "url": "https://www.rosaceae.org/sites/default/files/tripal/chado_search/s_xdUe-d-6MT0MUcQZJntPpLM5gLiW-vr2EjXbpOOcM4k/tripal_megasearch_download.tsv?1797895150",
+      "gddh13_rows_after_filter": 975605,
+      "id": "gdr_marker",
+      "at": "2026-12-22T07:29:01+0800"
+    },
+    {
+      "id": "gdr_genotype_bundle",
+      "kind": "PUBLIC_FILE_BUNDLE",
+      "status": "COMPLETE",
+      "files": [
+        {
+          "status": "DOWNLOADED_VERIFIED",
+          "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\publication_datasets\\Howard_2021_Horticulture_Research.xlsx",
+          "bytes": 18724308,
+          "sha256": "c29b94629c1727cc140153df11d59e19cc8f3533dd89e75d331c6db4d3a6b2e4",
+          "url": "https://www.rosaceae.org/sites/default/files/files/Howard_2021%20Horticulture_Research.xlsx",
+          "http": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "at": "2026-12-22T07:29:07+0800",
+          "attempt": 1
+        },
+        {
+          "status": "DOWNLOADED_VERIFIED",
+          "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\publication_datasets\\Phenotypic_and_Genotypic_data_Stijn_Vanderzande.xlsx",
+          "bytes": 1937978,
+          "sha256": "0f651bdc48c61e047e7b1e3ada2fdeccabc4aa085c31d9297877d41a99b2137d",
+          "url": "https://www.rosaceae.org/sites/default/files/files/Phenotypic_and_Genotypic_data_Stijn_Vanderzande.xlsx",
+          "http": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "at": "2026-12-22T07:29:09+0800",
+          "attempt": 1
+        },
+        {
+          "status": "DOWNLOADED_VERIFIED",
+          "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\publication_datasets\\Crump_frontiers_supplementary_phen_gen_data_v2.xlsx",
+          "bytes": 7069477,
+          "sha256": "55b5ab0976eac9e900a630d530730bdfa741750029acaaafaf2ad5985f3a4229",
+          "url": "https://www.rosaceae.org/sites/default/files/files/Crump_frontiers_supplementary_phen_gen_data_v2.xlsx",
+          "http": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "at": "2026-12-22T07:29:12+0800",
+          "attempt": 1
+        },
+        {
+          "status": "DOWNLOADED_VERIFIED",
+          "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\publication_datasets\\mcl_template_genotype NIAB apple pop.xlsx",
+          "bytes": 11177554,
+          "sha256": "f13502fe8ea1a517d7d40996255300f9f84553a9c985432b4c0f049e0fc5d4fe",
+          "url": "https://www.rosaceae.org/sites/default/files/files/mcl_template_genotype%20NIAB%20apple%20pop.xlsx",
+          "http": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "at": "2026-12-22T07:29:15+0800",
+          "attempt": 1
+        },
+        {
+          "status": "DOWNLOADED_VERIFIED",
+          "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\publication_datasets\\tfGDR1048_FQ.xlsx",
+          "bytes": 9098615,
+          "sha256": "e70d5c4570d1a90b0530cf51c2c4a8a314ad6e290049687896f9bd3b6fbb7e34",
+          "url": "https://www.rosaceae.org/sites/default/files/files/tfGDR1048_genotype_phenotype_data_FQ.xlsx",
+          "http": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "at": "2026-12-22T07:29:18+0800",
+          "attempt": 1
+        },
+        {
+          "status": "DOWNLOADED_VERIFIED",
+          "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\publication_datasets\\map(qtl)_data_template NIAB V2.xlsx",
+          "bytes": 495468,
+          "sha256": "62dc46674f1696f2c2bba799ad05371e6fa70a1d636e0f456a8817f27124ba0c",
+          "url": "https://www.rosaceae.org/sites/default/files/files/map(qtl)_data_template%20NIAB%20V2.xlsx",
+          "http": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "at": "2026-12-22T07:29:19+0800",
+          "attempt": 1
+        }
+      ],
+      "at": "2026-12-22T07:29:19+0800"
+    },
+    {
+      "id": "phenotype_bundle",
+      "kind": "PUBLIC_FILE_BUNDLE",
+      "status": "COMPLETE",
+      "files": [
+        {
+          "status": "DOWNLOADED_VERIFIED",
+          "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\phenotype\\Howard_2021_Horticulture_Research.xlsx",
+          "bytes": 18724308,
+          "sha256": "c29b94629c1727cc140153df11d59e19cc8f3533dd89e75d331c6db4d3a6b2e4",
+          "url": "https://www.rosaceae.org/sites/default/files/files/Howard_2021%20Horticulture_Research.xlsx",
+          "http": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "at": "2026-12-22T07:29:23+0800",
+          "attempt": 1
+        },
+        {
+          "status": "DOWNLOADED_VERIFIED",
+          "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\phenotype\\Phenotypic_and_Genotypic_data_Stijn_Vanderzande.xlsx",
+          "bytes": 1937978,
+          "sha256": "0f651bdc48c61e047e7b1e3ada2fdeccabc4aa085c31d9297877d41a99b2137d",
+          "url": "https://www.rosaceae.org/sites/default/files/files/Phenotypic_and_Genotypic_data_Stijn_Vanderzande.xlsx",
+          "http": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "at": "2026-12-22T07:29:23+0800",
+          "attempt": 1
+        },
+        {
+          "status": "DOWNLOADED_VERIFIED",
+          "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\phenotype\\Crump_frontiers_supplementary_phen_gen_data_v2.xlsx",
+          "bytes": 7069477,
+          "sha256": "55b5ab0976eac9e900a630d530730bdfa741750029acaaafaf2ad5985f3a4229",
+          "url": "https://www.rosaceae.org/sites/default/files/files/Crump_frontiers_supplementary_phen_gen_data_v2.xlsx",
+          "http": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "at": "2026-12-22T07:29:26+0800",
+          "attempt": 1
+        }
+      ],
+      "at": "2026-12-22T07:29:26+0800"
+    },
+    {
+      "status": "DOWNLOADED_UNPINNED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\expression\\GSE345841_GDDH13_featureCounts_raw_counts_21libraries.tsv.gz",
+      "bytes": 1417055,
+      "sha256": "32e19ac2d42aebcc0928a01c7a73c1a55f1ec78b755b4e4e3366c96cbd6f7033",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE345nnn/GSE345841/suppl/GSE345841_GDDH13_featureCounts_raw_counts_21libraries.tsv.gz",
+      "http": 200,
+      "content_type": "application/x-gzip",
+      "at": "2026-12-22T07:29:27+0800",
+      "attempt": 1,
+      "id": "expression_gse345841"
+    },
+    {
+      "status": "GENERATED_FROM_OFFICIAL_API_WITH_DECLARED_SNAPSHOT_FALLBACK",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\literature\\fulltext",
+      "rows": 298,
+      "expected": 298,
+      "failed": [
+        {
+          "pmcid": "PMC10933707",
+          "status": "SNAPSHOT_FALLBACK",
+          "error": "TimeoutError: The read operation timed out",
+          "sha256": "ba6351936d0f5078d50ae813d50c12bc8347363184aaea43624fa919e3554ed6"
+        },
+        {
+          "pmcid": "PMC11769211",
+          "status": "SNAPSHOT_FALLBACK",
+          "error": "TimeoutError: The read operation timed out",
+          "sha256": "eed6a2e766605257b3e40ed6b7e50a8b59bc82493874de61d9fcf8132a6e6e82"
+        },
+        {
+          "pmcid": "PMC4870385",
+          "status": "SNAPSHOT_FALLBACK",
+          "error": "TimeoutError: The read operation timed out",
+          "sha256": "93b81717ff15adcb34b30508c6c3716e03f6f5af8cf5ab8a1f21d21e7b4ed98d"
+        },
+        {
+          "pmcid": "PMC7355878",
+          "status": "SNAPSHOT_FALLBACK",
+          "error": "TimeoutError: The read operation timed out",
+          "sha256": "4246d3ecac776f405509756927e0bbee802c77ae19e0b8f7fec7e63e7f48777d"
+        },
+        {
+          "pmcid": "PMC9376600",
+          "status": "SNAPSHOT_FALLBACK",
+          "error": "TimeoutError: The read operation timed out",
+          "sha256": "f4b1ec4cc1588368bbff0f40f85a8a1de201279ab7f39b060191a2b67a6f4e89"
+        },
+        {
+          "pmcid": "PMC9867426",
+          "status": "SNAPSHOT_FALLBACK",
+          "error": "TimeoutError: The read operation timed out",
+          "sha256": "d6c52e9c2b193019362e1e354cc96983f52275cc73571a23b7d43c64463bbecb"
+        }
+      ],
+      "snapshot_fallback": 6,
+      "receipts": [
+        {
+          "pmcid": "PMC10282597",
+          "status": "DOWNLOADED",
+          "bytes": 126620,
+          "sha256": "77890232c12e06eb31e5d747a72929928dc72f0ed2d528d9aa12a657b3325c4c"
+        },
+        {
+          "pmcid": "PMC10299637",
+          "status": "DOWNLOADED",
+          "bytes": 155619,
+          "sha256": "17d193ab58110b016df16ca8af2b27b7226fa8a733ba51f172c0f7018689e301"
+        },
+        {
+          "pmcid": "PMC10243991",
+          "status": "DOWNLOADED",
+          "bytes": 173921,
+          "sha256": "7342e4572ddbc611488631e9b49487387e38d1516efd45c12b6f098c899ece74"
+        },
+        {
+          "pmcid": "PMC10178675",
+          "status": "DOWNLOADED",
+          "bytes": 157100,
+          "sha256": "d25e7ed9fd9a98477f23fdbae99b0001254584dc25c0730bdee36a8f464863ec"
+        },
+        {
+          "pmcid": "PMC10059968",
+          "status": "DOWNLOADED",
+          "bytes": 107805,
+          "sha256": "73f7e4aa78c0453e454720bf8df17723ef5000f446a7e025358e170c6e3df9f6"
+        },
+        {
+          "pmcid": "PMC10096972",
+          "status": "DOWNLOADED",
+          "bytes": 180923,
+          "sha256": "bb7bb746ebfd97bccbdb66815c0427f4616ecfbb4ad963b585c637d30e545e95"
+        },
+        {
+          "pmcid": "PMC10361390",
+          "status": "DOWNLOADED",
+          "bytes": 186213,
+          "sha256": "93845d4ea93eaa472064e067d6dcd7df133039d86a9c3589597c028c2f60877d"
+        },
+        {
+          "pmcid": "PMC10896282",
+          "status": "DOWNLOADED",
+          "bytes": 21087,
+          "sha256": "fc994426475e290d64429c06dac3a0008ca781d65b6203106df2fb491a260489"
+        },
+        {
+          "pmcid": "PMC10421076",
+          "status": "DOWNLOADED",
+          "bytes": 151963,
+          "sha256": "dee4e166a38ec04f8b7dae2c4a13d44cca4334c50e957c90a5111a38c579e88b"
+        },
+        {
+          "pmcid": "PMC10272767",
+          "status": "DOWNLOADED",
+          "bytes": 158313,
+          "sha256": "8b0c4a26dc99b023b7e06e286752b8af62820a9a17a05b155d5f6c4d0cc223dc"
+        },
+        {
+          "pmcid": "PMC10441854",
+          "status": "DOWNLOADED",
+          "bytes": 148861,
+          "sha256": "b407b50cc02580e1b108d81ef0f577845c5972cc7fdd22ccb267ce8fafb913cb"
+        },
+        {
+          "pmcid": "PMC10442018",
+          "status": "DOWNLOADED",
+          "bytes": 110111,
+          "sha256": "68b98e567f0d38440ef0bc207dd4b890cf56ea4d928f3b4eaac5052a81a87abf"
+        },
+        {
+          "pmcid": "PMC10396387",
+          "status": "DOWNLOADED",
+          "bytes": 227156,
+          "sha256": "e84466221e3ccfe44733694a78ec50eeccdd5d48321637112c33dd84d8b66d25"
+        },
+        {
+          "pmcid": "PMC10901474",
+          "status": "DOWNLOADED",
+          "bytes": 133184,
+          "sha256": "edfce6c73010d4be16f9e7d7af5a6369b48c25737d152eb024f73bd930cd1b67"
+        },
+        {
+          "pmcid": "PMC11108120",
+          "status": "DOWNLOADED",
+          "bytes": 122876,
+          "sha256": "cfae713f35b45883cf84c582cca407dbddb25226fbac855193fe7a09306bd14f"
+        },
+        {
+          "pmcid": "PMC11171686",
+          "status": "DOWNLOADED",
+          "bytes": 100017,
+          "sha256": "17ac99b4738bfe34df75673cb924be611c037156d21da0296b9cb4098baee464"
+        },
+        {
+          "pmcid": "PMC11085047",
+          "status": "DOWNLOADED",
+          "bytes": 108668,
+          "sha256": "7f663973362059444f982f5852fd3460045714dca68749938062d94739ce6160"
+        },
+        {
+          "pmcid": "PMC11018250",
+          "status": "DOWNLOADED",
+          "bytes": 154834,
+          "sha256": "aa51f0ebebb87b8f7eeccf16cc2328c5db740c9a0010cdac7b0d6988bb58f0b0"
+        },
+        {
+          "pmcid": "PMC11165477",
+          "status": "DOWNLOADED",
+          "bytes": 208228,
+          "sha256": "899cd4893ffc66d3188e572ad20d367a9c27c09b64a3cf3de2f263efb08fa037"
+        },
+        {
+          "pmcid": "PMC10499497",
+          "status": "DOWNLOADED",
+          "bytes": 116249,
+          "sha256": "0690f41eb708ea22f7e5703803e4f639588af6feb5238eac7f38dd4cd123e64d"
+        },
+        {
+          "pmcid": "PMC11077699",
+          "status": "DOWNLOADED",
+          "bytes": 124723,
+          "sha256": "19f5cd1c37dba5762f28f6e2b07c9453c98a9355cb577bdd483713a1466a8bd3"
+        },
+        {
+          "pmcid": "PMC11321683",
+          "status": "DOWNLOADED",
+          "bytes": 204118,
+          "sha256": "592d163bdd077619253bf03fccee1f1f9df89f62c3975e7bc470b01c41281911"
+        },
+        {
+          "pmcid": "PMC11339025",
+          "status": "DOWNLOADED",
+          "bytes": 81941,
+          "sha256": "b6df84a8c2264457a4b0af596b50dadf8e931528fad8057dc8be3f7a79536b28"
+        },
+        {
+          "pmcid": "PMC11577084",
+          "status": "DOWNLOADED",
+          "bytes": 121057,
+          "sha256": "24ae273c0582a986b3dc581d262e4b39f023a5b27aa648fecaef48a4113ea63b"
+        },
+        {
+          "pmcid": "PMC11258982",
+          "status": "DOWNLOADED",
+          "bytes": 190791,
+          "sha256": "3dea2effd37604d2fea4d0774866a92a7d2dc2fbff346625ad019bbfa72683a6"
+        },
+        {
+          "pmcid": "PMC11630069",
+          "status": "DOWNLOADED",
+          "bytes": 122946,
+          "sha256": "67c3077c737b3dcef109d09683c94d89c5c6d62aae4016cb3bb0ccfd05ccbce7"
+        },
+        {
+          "pmcid": "PMC10707722",
+          "status": "DOWNLOADED",
+          "bytes": 142848,
+          "sha256": "28ab9e877d802d81e7aff6a36d227a842110fdaa0af89aebe94c0a4970d051fc"
+        },
+        {
+          "pmcid": "PMC11412932",
+          "status": "DOWNLOADED",
+          "bytes": 162652,
+          "sha256": "80e5dbe811e50991764b853affff3518f6f5ccb4467894075d0e774e5965274e"
+        },
+        {
+          "pmcid": "PMC11637878",
+          "status": "DOWNLOADED",
+          "bytes": 218056,
+          "sha256": "7d95da6735e2ae39568e726019a56809c949eb059b8d58ada569f2bda1edbc1c"
+        },
+        {
+          "pmcid": "PMC11655239",
+          "status": "DOWNLOADED",
+          "bytes": 127487,
+          "sha256": "033e3790394017ef82e01e93799baefeff2ad31e6e2b27872bd2991c0ffacb5a"
+        },
+        {
+          "pmcid": "PMC11603639",
+          "status": "DOWNLOADED",
+          "bytes": 151990,
+          "sha256": "a44b619a08e39b7226b71c97834d7f3a8d3af7dc84e34db224e08d1f7bb3fc6b"
+        },
+        {
+          "pmcid": "PMC11725099",
+          "status": "DOWNLOADED",
+          "bytes": 140213,
+          "sha256": "cc7e0415949356def4d9ea6620103deac93fac20fb94256b0975a21127e0f652"
+        },
+        {
+          "pmcid": "PMC11284153",
+          "status": "DOWNLOADED",
+          "bytes": 126761,
+          "sha256": "8ae25bc399ed572c2b2fb2da158708c53f9b2ffdb3cde364376c7211991fcf1d"
+        },
+        {
+          "pmcid": "PMC11730206",
+          "status": "DOWNLOADED",
+          "bytes": 97100,
+          "sha256": "dd566f33c9b99b46fca4ada09e12a699f4744a92a5fd8f568047ce3084a5671b"
+        },
+        {
+          "pmcid": "PMC11758708",
+          "status": "DOWNLOADED",
+          "bytes": 169153,
+          "sha256": "1c86522afeec3bae4d7a8e94fbc6d9dd82fbdd2ab4b6dfb63790c441db5461e6"
+        },
+        {
+          "pmcid": "PMC11322524",
+          "status": "DOWNLOADED",
+          "bytes": 143026,
+          "sha256": "1d98b8bc430be27a40e5885cad5ed3a66e4a7cd0b30f2a1c426375129c6b0b9e"
+        },
+        {
+          "pmcid": "PMC11805781",
+          "status": "DOWNLOADED",
+          "bytes": 116542,
+          "sha256": "187426088cf318c62e8849799fd065417b7436f04bc0cdb760149da5c70377b0"
+        },
+        {
+          "pmcid": "PMC11825340",
+          "status": "DOWNLOADED",
+          "bytes": 142061,
+          "sha256": "a8da274f51df45c7bcbe1acd0a7cc2255a502cbf4c69cdf5d37ef5d5861db006"
+        },
+        {
+          "pmcid": "PMC11773815",
+          "status": "DOWNLOADED",
+          "bytes": 300806,
+          "sha256": "888249d9b704facbd186f2ea9d6d157bd1d70925d8fa05bfba2c379a5daf5671"
+        },
+        {
+          "pmcid": "PMC11842843",
+          "status": "DOWNLOADED",
+          "bytes": 231242,
+          "sha256": "f23e7300a338ff5f36d4cbdf69e92706b461268b3dfd32de2093bd3872d1bf03"
+        },
+        {
+          "pmcid": "PMC11857639",
+          "status": "DOWNLOADED",
+          "bytes": 125205,
+          "sha256": "4a3208f269d903934e61a715a7af38dda7e2fc0185886372e6a929a4c195442e"
+        },
+        {
+          "pmcid": "PMC11933844",
+          "status": "DOWNLOADED",
+          "bytes": 153551,
+          "sha256": "60e75f3e7d70301bfb010a0daee8678a7e615c7cd45cdb407deee2930ea93eef"
+        },
+        {
+          "pmcid": "PMC11939634",
+          "status": "DOWNLOADED",
+          "bytes": 262544,
+          "sha256": "e04549e4883b712d3728b71e298476073395d6de1957c895a1d75c51b5b1f184"
+        },
+        {
+          "pmcid": "PMC11967130",
+          "status": "DOWNLOADED",
+          "bytes": 184200,
+          "sha256": "40d37c9d77ec1a53e417452b8e3dfb5d5d1357b3d6f4140e878b6c5c34de77e3"
+        },
+        {
+          "pmcid": "PMC11890028",
+          "status": "DOWNLOADED",
+          "bytes": 150321,
+          "sha256": "48b3b57193049f301d3e4ff4a3f021ad366ccfe8663ebd5e70f8f62709b74b75"
+        },
+        {
+          "pmcid": "PMC12030433",
+          "status": "DOWNLOADED",
+          "bytes": 160197,
+          "sha256": "290f5c8e41c344b499252472fd25c7f4a3321102278c01c38ee6614a6d804872"
+        },
+        {
+          "pmcid": "PMC11770013",
+          "status": "DOWNLOADED",
+          "bytes": 198973,
+          "sha256": "a5ad199c121861da85af678d0772956f597532af9b1d1ad88f42048f12f44a27"
+        },
+        {
+          "pmcid": "PMC11933874",
+          "status": "DOWNLOADED",
+          "bytes": 192775,
+          "sha256": "a65065841360ab741c74cd2f214c4d2d33d3aa70288078fd3b39d55f4e89000c"
+        },
+        {
+          "pmcid": "PMC12038257",
+          "status": "DOWNLOADED",
+          "bytes": 140136,
+          "sha256": "5181da58c27d804e4ccfe1bdd54b4f0ae584193c9e5f7bdd2c11f0b734073928"
+        },
+        {
+          "pmcid": "PMC11901923",
+          "status": "DOWNLOADED",
+          "bytes": 191479,
+          "sha256": "24c8d1039e7fbc230d2d048bb69c9de43f0e62600ef17df982fe02c8f4a6a53a"
+        },
+        {
+          "pmcid": "PMC11992894",
+          "status": "DOWNLOADED",
+          "bytes": 190301,
+          "sha256": "617a60a7e31990ecd0b847ccb99755eab5584ccbc785139d7c80955811e70cb7"
+        },
+        {
+          "pmcid": "PMC12081284",
+          "status": "DOWNLOADED",
+          "bytes": 219956,
+          "sha256": "a20199a19278a264b995e988b11a76bd4e284e86bd7f3841b28bd4a2dd1b41a5"
+        },
+        {
+          "pmcid": "PMC10303899",
+          "status": "DOWNLOADED",
+          "bytes": 147865,
+          "sha256": "2a37099d5a4754b23e6c200b906e861f7d9cfd18be551258ba6c76e68af73924"
+        },
+        {
+          "pmcid": "PMC10721769",
+          "status": "DOWNLOADED",
+          "bytes": 103287,
+          "sha256": "9fe4ea6550532a94a46255c7cb0092630098e386d12ce6398dc791e734245b88"
+        },
+        {
+          "pmcid": "PMC12093711",
+          "status": "DOWNLOADED",
+          "bytes": 190663,
+          "sha256": "957d29d312a3286c569a9a630a4086824f07e191ca52c25b97e3ae827b137fee"
+        },
+        {
+          "pmcid": "PMC10453866",
+          "status": "DOWNLOADED",
+          "bytes": 162854,
+          "sha256": "f5e6999625e4e19e9f03c11d6a5b683566b47281d2363d14781fcf38dea413f5"
+        },
+        {
+          "pmcid": "PMC12111291",
+          "status": "DOWNLOADED",
+          "bytes": 110049,
+          "sha256": "b17949c2bfd18b3d28e7e9071266ce4c115fe8f46fd0e2a182de24dee567606f"
+        },
+        {
+          "pmcid": "PMC12144032",
+          "status": "DOWNLOADED",
+          "bytes": 155911,
+          "sha256": "dabbf557824b265ba7bea0801807b5a7284e5abbc6424c3a499b96ff41c09f9e"
+        },
+        {
+          "pmcid": "PMC10315683",
+          "status": "DOWNLOADED",
+          "bytes": 261757,
+          "sha256": "3b86684b4944dd934440048d38c6c3fde77d2ff61ec005e088736e702818118f"
+        },
+        {
+          "pmcid": "PMC12114224",
+          "status": "DOWNLOADED",
+          "bytes": 263743,
+          "sha256": "c04e7b8ae9ccd9671334413a4f7cbabac5030cd7aaf2a9be261444061d55a3e7"
+        },
+        {
+          "pmcid": "PMC10873579",
+          "status": "DOWNLOADED",
+          "bytes": 127272,
+          "sha256": "487a8142bf3da469913d1a777a2fdfd4e8c73640019d5981815b4c5f4a2cecf1"
+        },
+        {
+          "pmcid": "PMC12165066",
+          "status": "DOWNLOADED",
+          "bytes": 193598,
+          "sha256": "257cffd0d4deb6a4c344d999f28182dda8a60dc86139491322d706967330f489"
+        },
+        {
+          "pmcid": "PMC12203414",
+          "status": "DOWNLOADED",
+          "bytes": 255501,
+          "sha256": "ee95743fd70d5b42cd5a218980f4c20c77a3dc29ab898cddc5861390dc55667c"
+        },
+        {
+          "pmcid": "PMC10315272",
+          "status": "DOWNLOADED",
+          "bytes": 152471,
+          "sha256": "edf342020efdb49a7d4f1864533f398bd771991f1fb112cded2cb250c9c0c3a4"
+        },
+        {
+          "pmcid": "PMC12258036",
+          "status": "DOWNLOADED",
+          "bytes": 123220,
+          "sha256": "fb5fc5f14aff944417a48d6274c66e03929ce1aab76f8469c9ae6065075e8f40"
+        },
+        {
+          "pmcid": "PMC12261083",
+          "status": "DOWNLOADED",
+          "bytes": 128249,
+          "sha256": "3b071dad6791642334b5021b7444e21fbfb56faf79210bd2f52c682db7c61ca7"
+        },
+        {
+          "pmcid": "PMC12288225",
+          "status": "DOWNLOADED",
+          "bytes": 135504,
+          "sha256": "f98bd25d9ab4651f902d13eec847490a366bea753f7989e9932140e2afaf57fa"
+        },
+        {
+          "pmcid": "PMC11069427",
+          "status": "DOWNLOADED",
+          "bytes": 139672,
+          "sha256": "287b755d6a10afacfe04250df64755ed97a5eeffcd57591030132a238dac23a4"
+        },
+        {
+          "pmcid": "PMC12295346",
+          "status": "DOWNLOADED",
+          "bytes": 209526,
+          "sha256": "e9862ce96c630e8baccd2dd327347048a33f5089c71399fa35fe1ff63d90dc32"
+        },
+        {
+          "pmcid": "PMC12303008",
+          "status": "DOWNLOADED",
+          "bytes": 89128,
+          "sha256": "0b3c8accd5000589532e7a7cda5870326ab4c00e04b92fd9f78cbc628e00f24a"
+        },
+        {
+          "pmcid": "PMC12357301",
+          "status": "DOWNLOADED",
+          "bytes": 154387,
+          "sha256": "6f2d85976b35a2b6b88eed96e8bfe8f0edb7dea3ebd6153f3c798ce881e06069"
+        },
+        {
+          "pmcid": "PMC12077169",
+          "status": "DOWNLOADED",
+          "bytes": 393434,
+          "sha256": "88ca72d703dfbcaacdd5163c5803f0a3e80e44bdcba6bc24746f31452c83475b"
+        },
+        {
+          "pmcid": "PMC11258974",
+          "status": "DOWNLOADED",
+          "bytes": 134698,
+          "sha256": "6d08488a2b927bf80a4462c965e11eb4931b15dcc2e8d8ef80519cbbf21a1c2a"
+        },
+        {
+          "pmcid": "PMC12365809",
+          "status": "DOWNLOADED",
+          "bytes": 154441,
+          "sha256": "83230d37b4c66ff4ed1a65263f3bc82453ce5e6e946a2c3e0dc4886e171a1a78"
+        },
+        {
+          "pmcid": "PMC12411216",
+          "status": "DOWNLOADED",
+          "bytes": 251982,
+          "sha256": "4383506f42404044d5d8bcca5b3bd66e8f8342140e2a146a894db8d854543755"
+        },
+        {
+          "pmcid": "PMC12447003",
+          "status": "DOWNLOADED",
+          "bytes": 141811,
+          "sha256": "085ea7e440e78083d2149cea25bf546319b9299688f4d2c8de398f9bc5bbb528"
+        },
+        {
+          "pmcid": "PMC12441796",
+          "status": "DOWNLOADED",
+          "bytes": 169172,
+          "sha256": "b6d1f776998ee237678ffdac9ed3179f2ea3f739096ff0f30c9fee085ea59ddf"
+        },
+        {
+          "pmcid": "PMC12481870",
+          "status": "DOWNLOADED",
+          "bytes": 117418,
+          "sha256": "b222c319a32867a085f3b3dad575fcd2125d0c74cdf6c6dcae32c29472a58f41"
+        },
+        {
+          "pmcid": "PMC12354701",
+          "status": "DOWNLOADED",
+          "bytes": 147843,
+          "sha256": "6f15cc6a27f085ec53935412c06bb41e814f895c2c5ed6b97047525cf70fb2bb"
+        },
+        {
+          "pmcid": "PMC11298625",
+          "status": "DOWNLOADED",
+          "bytes": 149909,
+          "sha256": "088e1ffecbb08b44a2e2d8563578697001b8aef93e1b03f5b0a26c97efd0f840"
+        },
+        {
+          "pmcid": "PMC12488733",
+          "status": "DOWNLOADED",
+          "bytes": 112135,
+          "sha256": "d5f4fd5c0ee9bc9b3d42646d1eba94d7244971f0861032a65077d70c7cf6754f"
+        },
+        {
+          "pmcid": "PMC12493702",
+          "status": "DOWNLOADED",
+          "bytes": 110688,
+          "sha256": "673224e1f9078fe0dff8b96aef2b5f6f032a50cf621528f736c6a269d653d50e"
+        },
+        {
+          "pmcid": "PMC12548192",
+          "status": "DOWNLOADED",
+          "bytes": 224172,
+          "sha256": "7eaee1ae5e40a1e6e8e9977a949a4919d6222452736d272eef4e6a2cecc10e09"
+        },
+        {
+          "pmcid": "PMC12573221",
+          "status": "DOWNLOADED",
+          "bytes": 187702,
+          "sha256": "2481117e75a452435e28e6d4365362fcfbaf557f7465c7b4efa2eab2c4aa83f2"
+        },
+        {
+          "pmcid": "PMC11597949",
+          "status": "DOWNLOADED",
+          "bytes": 113074,
+          "sha256": "d415d7b71b0f423abfd9ef0164359c1b1387c36eeba142b53ffb5dc4d12b436f"
+        },
+        {
+          "pmcid": "PMC11606422",
+          "status": "DOWNLOADED",
+          "bytes": 176148,
+          "sha256": "8f9d97f61f480712a0c41ecd84e3980909a1501d8a1360664179ef91cac698f1"
+        },
+        {
+          "pmcid": "PMC12561500",
+          "status": "DOWNLOADED",
+          "bytes": 250964,
+          "sha256": "bc454467ee90199fc40d775255ddccd0b31e63c989178a5224e42a7eea470013"
+        },
+        {
+          "pmcid": "PMC12766245",
+          "status": "DOWNLOADED",
+          "bytes": 131369,
+          "sha256": "253a7dab3313c144847f5955150ee21f16a8f49f2600d536560ba59de8941f8c"
+        },
+        {
+          "pmcid": "PMC12719456",
+          "status": "DOWNLOADED",
+          "bytes": 110335,
+          "sha256": "501cbf67d70f04a75d312295f770d9ad3e037ec2c42d62407e0135536b66f689"
+        },
+        {
+          "pmcid": "PMC12806965",
+          "status": "DOWNLOADED",
+          "bytes": 200129,
+          "sha256": "97c195cb361c9d9979d423f255e6afb765dd12fcc40b67d8694eaad218fc6818"
+        },
+        {
+          "pmcid": "PMC12810088",
+          "status": "DOWNLOADED",
+          "bytes": 173292,
+          "sha256": "0b6f484f2044f35a487c8bb7b0b9367b9ab93a38418dfeae27e495d8e409f484"
+        },
+        {
+          "pmcid": "PMC12607039",
+          "status": "DOWNLOADED",
+          "bytes": 196785,
+          "sha256": "f7270a03242c3d9f3781d68536617b58c0b64d0c00ba4bc3cc5470a1e7b8b671"
+        },
+        {
+          "pmcid": "PMC12806908",
+          "status": "DOWNLOADED",
+          "bytes": 180777,
+          "sha256": "5288a6b1d6edf1c4b0884ffb76169ce1de6df7ff69811baf91e0a547af3fcb0e"
+        },
+        {
+          "pmcid": "PMC12691744",
+          "status": "DOWNLOADED",
+          "bytes": 106953,
+          "sha256": "4cf293bd6f6204004873a65f81ed85b83f756571865975a43b0d2cced4b5c27e"
+        },
+        {
+          "pmcid": "PMC12853597",
+          "status": "DOWNLOADED",
+          "bytes": 94641,
+          "sha256": "00540ab0a2efbc287d83818fb3bba886c30d205d3787350fddfdda826fd8e1e0"
+        },
+        {
+          "pmcid": "PMC12775039",
+          "status": "DOWNLOADED",
+          "bytes": 186139,
+          "sha256": "a579a3945e6200e4e883d1147ed5eab58d9ff2d544709d1e0e9a366d102c8f4d"
+        },
+        {
+          "pmcid": "PMC12782892",
+          "status": "DOWNLOADED",
+          "bytes": 253233,
+          "sha256": "2c617738fffbe62a06b989be3de8bacb51795ab4373ff884ffc40a052198763d"
+        },
+        {
+          "pmcid": "PMC12652052",
+          "status": "DOWNLOADED",
+          "bytes": 214495,
+          "sha256": "1360184369b1a16337010c4c983affde9f6f0f790741a2923c839ad04e053673"
+        },
+        {
+          "pmcid": "PMC12863216",
+          "status": "DOWNLOADED",
+          "bytes": 168562,
+          "sha256": "acd0163cf7131f842d4a532d30d897b87b6482fa279645802960d9585937e9f8"
+        },
+        {
+          "pmcid": "PMC12906801",
+          "status": "DOWNLOADED",
+          "bytes": 197563,
+          "sha256": "59f44d07c47c28a61c16713707890a534bfec780adf42475517db489548bfb38"
+        },
+        {
+          "pmcid": "PMC12906845",
+          "status": "DOWNLOADED",
+          "bytes": 204236,
+          "sha256": "caf28c7544bdbba73aad5668735ff87489408f957b54dccb3453f1adbe81c268"
+        },
+        {
+          "pmcid": "PMC11789342",
+          "status": "DOWNLOADED",
+          "bytes": 174668,
+          "sha256": "43cda8bb0bf88305a1c67779bf41c6d5a28f02e3503a178e3d4132b841d3eec1"
+        },
+        {
+          "pmcid": "PMC12985094",
+          "status": "DOWNLOADED",
+          "bytes": 110934,
+          "sha256": "67aabdc2a7c45a1324a633f1b759f58295e36ddab0c317a161ce9953fc40e2de"
+        },
+        {
+          "pmcid": "PMC12986548",
+          "status": "DOWNLOADED",
+          "bytes": 136855,
+          "sha256": "4c12074c2059d26773a5c87103a569a1442ffe555a71bd71caf2013d12a7fcf3"
+        },
+        {
+          "pmcid": "PMC12966002",
+          "status": "DOWNLOADED",
+          "bytes": 98694,
+          "sha256": "39638db44026fed13eb2320f80e5ec4ce28a873420b5eb5db3d9ff984a2ef01e"
+        },
+        {
+          "pmcid": "PMC12946679",
+          "status": "DOWNLOADED",
+          "bytes": 115710,
+          "sha256": "cd265b7e70fc83f23a39a99c3b767029bd9241e10b2036ed3ac5a50d4f2477a6"
+        },
+        {
+          "pmcid": "PMC13011386",
+          "status": "DOWNLOADED",
+          "bytes": 175446,
+          "sha256": "98bbdada436531330b99bd0ae6e32be63b3338ad15ff5002933434dd66cb0f95"
+        },
+        {
+          "pmcid": "PMC13140219",
+          "status": "DOWNLOADED",
+          "bytes": 136005,
+          "sha256": "48d5e099ca6353836f1c001a6b3d37d4bf4bb696ec473138d9fe53e6fd01845f"
+        },
+        {
+          "pmcid": "PMC13110186",
+          "status": "DOWNLOADED",
+          "bytes": 193505,
+          "sha256": "7baa00911f8b941d62111cca7faba615aea60c9dfc1c5d5fca3d86029d2d81f9"
+        },
+        {
+          "pmcid": "PMC13197536",
+          "status": "DOWNLOADED",
+          "bytes": 178960,
+          "sha256": "ab55e93c36b2de0f340655e025830b8d087f8a9478aed49efeba87aee5dba51e"
+        },
+        {
+          "pmcid": "PMC11886506",
+          "status": "DOWNLOADED",
+          "bytes": 216136,
+          "sha256": "e7d4ead876d78f6c9e8ad5f54401b9f9d3d55275fe5dc0e05b1122f2d0a71388"
+        },
+        {
+          "pmcid": "PMC13238008",
+          "status": "DOWNLOADED",
+          "bytes": 120960,
+          "sha256": "41219f41533f17e64d80f4a9738767de45c9a3f6f19c9164d0e20687b78e75bc"
+        },
+        {
+          "pmcid": "PMC13239484",
+          "status": "DOWNLOADED",
+          "bytes": 213617,
+          "sha256": "998cb7db31b8f9d71e271fa3d752d696a86583b1acc78f430b17095cd866ed63"
+        },
+        {
+          "pmcid": "PMC13247175",
+          "status": "DOWNLOADED",
+          "bytes": 181765,
+          "sha256": "69e088a873bd1e0c5a4881b727850d9de8d996a680295c2dafc8b79432316ac9"
+        },
+        {
+          "pmcid": "PMC13255517",
+          "status": "DOWNLOADED",
+          "bytes": 128281,
+          "sha256": "de61399de66bd4798be6fdf7160a9cda3200f62ff03ad1c3f4d5894dc7f24a22"
+        },
+        {
+          "pmcid": "PMC13156035",
+          "status": "DOWNLOADED",
+          "bytes": 161400,
+          "sha256": "9d9fe2b4744d5576599489fa8e1be33d3236cd4d0c74e7652c4c888a278982af"
+        },
+        {
+          "pmcid": "PMC11975395",
+          "status": "DOWNLOADED",
+          "bytes": 131328,
+          "sha256": "c40701f1ff1a6437f658d744fc07d1580d2bb11e9716460d0ad2facc9af6ccf2"
+        },
+        {
+          "pmcid": "PMC13273584",
+          "status": "DOWNLOADED",
+          "bytes": 190817,
+          "sha256": "5340c28e342eb8b73b0f018858bb1a60c4b944df0db0f57b1adfd641b1305107"
+        },
+        {
+          "pmcid": "PMC13373313",
+          "status": "DOWNLOADED",
+          "bytes": 112563,
+          "sha256": "c2c16bfea91222c98bea948439817fa241c72afcb1af3abe156b142682aca478"
+        },
+        {
+          "pmcid": "PMC13306251",
+          "status": "DOWNLOADED",
+          "bytes": 144244,
+          "sha256": "384147e490d0503da9eee3545a569e884d4f952ea1cc544c8133b825dfa526bf"
+        },
+        {
+          "pmcid": "PMC13395784",
+          "status": "DOWNLOADED",
+          "bytes": 134361,
+          "sha256": "d0ad825d86ad0986bcb44e6f0c629c75f0300671eb7845faa5b86fd5d736e9c0"
+        },
+        {
+          "pmcid": "PMC13444136",
+          "status": "DOWNLOADED",
+          "bytes": 138035,
+          "sha256": "20242e3cbc3d9639c712faccdec34ce13cd739a922856f729a419e96fb85e5e3"
+        },
+        {
+          "pmcid": "PMC13465051",
+          "status": "DOWNLOADED",
+          "bytes": 135860,
+          "sha256": "61e96097eea47285df2b019c24222901367563b5b1c96069a8bb09c37d533d96"
+        },
+        {
+          "pmcid": "PMC13026273",
+          "status": "DOWNLOADED",
+          "bytes": 211327,
+          "sha256": "235daed13c1afda1c6337b04874ad0e44ced3e70e6762ae1ca6355ef34b53d02"
+        },
+        {
+          "pmcid": "PMC13565918",
+          "status": "DOWNLOADED",
+          "bytes": 161647,
+          "sha256": "e3b40762ef10306af525b3a5d3c11144557c62a125b2fc35473d7631c835c45b"
+        },
+        {
+          "pmcid": "PMC13555937",
+          "status": "DOWNLOADED",
+          "bytes": 48735,
+          "sha256": "19b5f3364f17ccb1550d46611d7289cd5ae74d3a144fabdcd22fddece903b5c4"
+        },
+        {
+          "pmcid": "PMC13567189",
+          "status": "DOWNLOADED",
+          "bytes": 160461,
+          "sha256": "5f3e0a62232186c442bb339dca375910c3dc54a3dbc3caae1ddf777d83e26d3e"
+        },
+        {
+          "pmcid": "PMC13564135",
+          "status": "DOWNLOADED",
+          "bytes": 136252,
+          "sha256": "a026cbd423e740eb4d85e139995c55902e29900a05c36e3ceed1566543477ca0"
+        },
+        {
+          "pmcid": "PMC13418357",
+          "status": "DOWNLOADED",
+          "bytes": 164882,
+          "sha256": "868d72ead56c470ea09c5c4a4eddb197113ce61550cf1de9b21ccfb6f8e5822c"
+        },
+        {
+          "pmcid": "PMC13681392",
+          "status": "DOWNLOADED",
+          "bytes": 142182,
+          "sha256": "ae33e869cdeac4b6bed4db91a4ee3da3b56c99dc2a5ca2b434c534e90eea9636"
+        },
+        {
+          "pmcid": "PMC13407427",
+          "status": "DOWNLOADED",
+          "bytes": 116595,
+          "sha256": "1802936d5c775fd9c42d32cc0a90e10f8b4b3cb8b949bce4c12f8980d4974374"
+        },
+        {
+          "pmcid": "PMC13634675",
+          "status": "DOWNLOADED",
+          "bytes": 206412,
+          "sha256": "219f65f4e3ebf3d935a788370b62ea538fed316cfc0b6e465ac988a351509fa1"
+        },
+        {
+          "pmcid": "PMC13691614",
+          "status": "DOWNLOADED",
+          "bytes": 208857,
+          "sha256": "572b563183e6c862420fa79cc7225c2a7c2cf432b896f0ce9fb11625ce2be693"
+        },
+        {
+          "pmcid": "PMC10933707",
+          "status": "SNAPSHOT_FALLBACK",
+          "error": "TimeoutError: The read operation timed out",
+          "sha256": "ba6351936d0f5078d50ae813d50c12bc8347363184aaea43624fa919e3554ed6"
+        },
+        {
+          "pmcid": "PMC13664455",
+          "status": "DOWNLOADED",
+          "bytes": 160670,
+          "sha256": "5958d73973e8460994206ee533a2d7cd85b2457d69eb8edf281b8241ac3a15fe"
+        },
+        {
+          "pmcid": "PMC13701312",
+          "status": "DOWNLOADED",
+          "bytes": 208580,
+          "sha256": "c709c91742d8ffbd0cbfb88a2014e130ff730bce0012689899d1125e970696d5"
+        },
+        {
+          "pmcid": "PMC13701644",
+          "status": "DOWNLOADED",
+          "bytes": 152776,
+          "sha256": "3f0b8904fc5c9475beb8d4b6620c05aecc16a94f88674f6e38ebcbef12b9f006"
+        },
+        {
+          "pmcid": "PMC13691617",
+          "status": "DOWNLOADED",
+          "bytes": 213716,
+          "sha256": "ebef2b8d878369362779e8b48b4e18546bc108c444ecf6a4f454f58039363361"
+        },
+        {
+          "pmcid": "PMC13717247",
+          "status": "DOWNLOADED",
+          "bytes": 188435,
+          "sha256": "67ac42ee591822d4c0cfcef3a073f7381b61b3551e986a31cf325cd0d47c61f7"
+        },
+        {
+          "pmcid": "PMC13567614",
+          "status": "DOWNLOADED",
+          "bytes": 172977,
+          "sha256": "0b5a6135c18b794841a3ce8c4737bb58a7d25e30a202380b63550abb1bdad02a"
+        },
+        {
+          "pmcid": "PMC13766200",
+          "status": "DOWNLOADED",
+          "bytes": 119883,
+          "sha256": "4789fbb0d8e3acf1b68a7630d681db917fbee5c14555532b80674afd501af768"
+        },
+        {
+          "pmcid": "PMC13757155",
+          "status": "DOWNLOADED",
+          "bytes": 185867,
+          "sha256": "3c462024db11521c1010d9398a9f9dced547efd2a34fec3092873fa233654b42"
+        },
+        {
+          "pmcid": "PMC13718307",
+          "status": "DOWNLOADED",
+          "bytes": 176788,
+          "sha256": "b1a3a5c31e64a78d43a81e2ad684fb8a7f8525c61227d41afdd44a345bcbd029"
+        },
+        {
+          "pmcid": "PMC13764401",
+          "status": "DOWNLOADED",
+          "bytes": 134374,
+          "sha256": "43d2f5121bff4850ad22a49a5bd8a69b741588869522a2065144ae287471ff82"
+        },
+        {
+          "pmcid": "PMC13807506",
+          "status": "DOWNLOADED",
+          "bytes": 319460,
+          "sha256": "6066e9e5d370c0d828c8b0cb7d0c4591183972e0bf9cc943760eaaafc96fdda9"
+        },
+        {
+          "pmcid": "PMC3057008",
+          "status": "DOWNLOADED",
+          "bytes": 135042,
+          "sha256": "97c49b84cb0e7269eee276f5074ba53af472273831913d940edab9f04bd6bffb"
+        },
+        {
+          "pmcid": "PMC3408378",
+          "status": "DOWNLOADED",
+          "bytes": 137114,
+          "sha256": "3460d530f9e499c41a78f37252b89e679dff04e13bda961ae061d3fa6b601357"
+        },
+        {
+          "pmcid": "PMC3373131",
+          "status": "DOWNLOADED",
+          "bytes": 109128,
+          "sha256": "8e7f9ffcb488cc37c124bd85ecca79b2b8c1a58bd785de1196e551995a97a5aa"
+        },
+        {
+          "pmcid": "PMC3444262",
+          "status": "DOWNLOADED",
+          "bytes": 113903,
+          "sha256": "34fbb7294c0b9d950ee4901061967b9ff2c7424820c19b0e9da5dcd9c65d3061"
+        },
+        {
+          "pmcid": "PMC3421989",
+          "status": "DOWNLOADED",
+          "bytes": 159226,
+          "sha256": "9c3ffc44c652650777c85074dc47a2a251cf92b496229a6645c1f4f14279c5a3"
+        },
+        {
+          "pmcid": "PMC13771236",
+          "status": "DOWNLOADED",
+          "bytes": 202319,
+          "sha256": "b22738190f67e3f040c1d85485ac63f10ebe4e37691c5ca36731665f54e36c1f"
+        },
+        {
+          "pmcid": "PMC3509026",
+          "status": "DOWNLOADED",
+          "bytes": 118556,
+          "sha256": "743a45922eb4a9baeffc0eeb228f598f24172613f9a87682a90a37681cb4fd45"
+        },
+        {
+          "pmcid": "PMC3747199",
+          "status": "DOWNLOADED",
+          "bytes": 135535,
+          "sha256": "ccef72af4d64877d2920acf47a796952feb300e16977d79ff27576dbda1e4057"
+        },
+        {
+          "pmcid": "PMC2809502",
+          "status": "DOWNLOADED",
+          "bytes": 183967,
+          "sha256": "4c7220530f01e86f9fc53128c6b90f29637dfb8b076e5cb25fce2e03a315481b"
+        },
+        {
+          "pmcid": "PMC3799748",
+          "status": "DOWNLOADED",
+          "bytes": 154813,
+          "sha256": "b15e2d6952bf87401356b70e6093314d443671f632e932dffd854ce0a476d61c"
+        },
+        {
+          "pmcid": "PMC4110548",
+          "status": "DOWNLOADED",
+          "bytes": 141645,
+          "sha256": "dad7eb24e5218a6c2e2952123250a3f5707a7f8b094f9b61fef4f897bf966660"
+        },
+        {
+          "pmcid": "PMC4154613",
+          "status": "DOWNLOADED",
+          "bytes": 158225,
+          "sha256": "2fc449f4619a16c6a000c08aa96d0f8494a898828b0eacc8df01c033c08d154d"
+        },
+        {
+          "pmcid": "PMC4323746",
+          "status": "DOWNLOADED",
+          "bytes": 105759,
+          "sha256": "cdc07cc9512c09cd8180b8d49bf9d891317d8b5d8ff1ee11160a2ae5ad07590e"
+        },
+        {
+          "pmcid": "PMC4388522",
+          "status": "DOWNLOADED",
+          "bytes": 191989,
+          "sha256": "e7f72795a617248f7734f02bebbbb452b7ca1c6fc5c85d44eba2f93ace305057"
+        },
+        {
+          "pmcid": "PMC4392590",
+          "status": "DOWNLOADED",
+          "bytes": 117521,
+          "sha256": "dfee6584099ce93acc471128e01d062a4f657a8279d64fb06d7b636ed46771ab"
+        },
+        {
+          "pmcid": "PMC4591674",
+          "status": "DOWNLOADED",
+          "bytes": 129566,
+          "sha256": "bd6cd6dcf76e7d5b01516764ae89b12474a854ed818bf5a897b626cbea3e5cad"
+        },
+        {
+          "pmcid": "PMC4169499",
+          "status": "DOWNLOADED",
+          "bytes": 156943,
+          "sha256": "d604231d484512e7089ff0b44c11578cd9eca4e91351bacb22a7cbb42a2fa933"
+        },
+        {
+          "pmcid": "PMC12514148",
+          "status": "DOWNLOADED",
+          "bytes": 99090,
+          "sha256": "89bfebe456b33bec7433eb7bc87e7b241f2b0abfffce68e6caaabaa4051d1d12"
+        },
+        {
+          "pmcid": "PMC12581608",
+          "status": "DOWNLOADED",
+          "bytes": 92985,
+          "sha256": "a90a6d80d76b12abd9770504c561f61af190ae9f2d2754cbc1708ad4a2410c33"
+        },
+        {
+          "pmcid": "PMC4877651",
+          "status": "DOWNLOADED",
+          "bytes": 138596,
+          "sha256": "3b6e8f550d4f0d7a54dbb2300d91909fde86c38347511d9f619a2a4bb24084d7"
+        },
+        {
+          "pmcid": "PMC4999241",
+          "status": "DOWNLOADED",
+          "bytes": 192960,
+          "sha256": "d069bbbda9a2a2720af5dc3264aff489cd718bdf6e75b3f0b564a5b9c82d00df"
+        },
+        {
+          "pmcid": "PMC5043475",
+          "status": "DOWNLOADED",
+          "bytes": 134344,
+          "sha256": "edeb6ae94717852e4bb18b1b76ba8d8172813882a6ea77911d6707ea43c8b15f"
+        },
+        {
+          "pmcid": "PMC5330498",
+          "status": "DOWNLOADED",
+          "bytes": 113926,
+          "sha256": "b67bff53294b8cc67fca3e84f763e56260ab8d46ab89957d9e15c83114270d53"
+        },
+        {
+          "pmcid": "PMC4861029",
+          "status": "DOWNLOADED",
+          "bytes": 176482,
+          "sha256": "b08f26e38ba5501979d5fd8942ba726039f950e0b32667fed0bbd267b46976a1"
+        },
+        {
+          "pmcid": "PMC5043462",
+          "status": "DOWNLOADED",
+          "bytes": 149970,
+          "sha256": "9b11ec20ae484586e56f1979d99212fa6e186969aca3f428917ff47c5733360c"
+        },
+        {
+          "pmcid": "PMC5378812",
+          "status": "DOWNLOADED",
+          "bytes": 113160,
+          "sha256": "c34393ca5ec5b7d48ae3d40a29af3bbeb61da4f48f4a45c4d50526a32259223a"
+        },
+        {
+          "pmcid": "PMC4976969",
+          "status": "DOWNLOADED",
+          "bytes": 116109,
+          "sha256": "1711d53abe58cc5ccce66eaac5a956cc06d8ad95c58e997d77bcfa2130525da5"
+        },
+        {
+          "pmcid": "PMC5395615",
+          "status": "DOWNLOADED",
+          "bytes": 113511,
+          "sha256": "c6257d1e612c0db96047e829e88e04108ccebfa8a9e65168c9941320b11f74df"
+        },
+        {
+          "pmcid": "PMC5381684",
+          "status": "DOWNLOADED",
+          "bytes": 158308,
+          "sha256": "0845011ffd8c93579a0a032bfdd0e0675c06a269d2e72755b78bc56c81219fbb"
+        },
+        {
+          "pmcid": "PMC12694359",
+          "status": "DOWNLOADED",
+          "bytes": 124871,
+          "sha256": "93c2fa371f6f491d6723a58f4b08d20f439c95193343e156e28085319c832250"
+        },
+        {
+          "pmcid": "PMC5928070",
+          "status": "DOWNLOADED",
+          "bytes": 128740,
+          "sha256": "b003c60f5e701deb5c2e3f9fc3b909b1cf7b400277bcf93dd05531d54011e8bc"
+        },
+        {
+          "pmcid": "PMC11769211",
+          "status": "SNAPSHOT_FALLBACK",
+          "error": "TimeoutError: The read operation timed out",
+          "sha256": "eed6a2e766605257b3e40ed6b7e50a8b59bc82493874de61d9fcf8132a6e6e82"
+        },
+        {
+          "pmcid": "PMC5913623",
+          "status": "DOWNLOADED",
+          "bytes": 150066,
+          "sha256": "88ed71ec7c75111b01ce744aed4299f26b66db1fcaf219f8a848b68754bccc71"
+        },
+        {
+          "pmcid": "PMC6120046",
+          "status": "DOWNLOADED",
+          "bytes": 102866,
+          "sha256": "2775541d3d0249975a46c72ecf37d0022b1e0e79e2c0615030079d65200c6f80"
+        },
+        {
+          "pmcid": "PMC12933665",
+          "status": "DOWNLOADED",
+          "bytes": 99349,
+          "sha256": "80d6ab06c25dc8cb3a69dc5033e669cfbf4761b3a7b17e4040263b410ae390b2"
+        },
+        {
+          "pmcid": "PMC6269491",
+          "status": "DOWNLOADED",
+          "bytes": 107923,
+          "sha256": "5164dbe0ea8288cd81f1ed89bb8cdba373cf2f47c60fd806d5e09b8f0d3c07de"
+        },
+        {
+          "pmcid": "PMC5977169",
+          "status": "DOWNLOADED",
+          "bytes": 130344,
+          "sha256": "bc1f0c6e205be553bbf99d60c8a27a99b00c4ceb1099803025fe58838ae52695"
+        },
+        {
+          "pmcid": "PMC5474533",
+          "status": "DOWNLOADED",
+          "bytes": 159776,
+          "sha256": "f35178fb52c6c91a945f1a9727d2c55ac530753e71880c93c2c8f596263123c1"
+        },
+        {
+          "pmcid": "PMC6349313",
+          "status": "DOWNLOADED",
+          "bytes": 121953,
+          "sha256": "876f5113ef1da4ff412267db6b1c2c6d8982096c5291eecbc4d1bab493cbb559"
+        },
+        {
+          "pmcid": "PMC6310881",
+          "status": "DOWNLOADED",
+          "bytes": 124857,
+          "sha256": "c360f348ad0c38553fc9c7cb29a785298a67ce5bcd2876b1cf091c0cca48511b"
+        },
+        {
+          "pmcid": "PMC6350969",
+          "status": "DOWNLOADED",
+          "bytes": 146560,
+          "sha256": "27e651ac773cf80f5a9ee2f37631e43de2732443c215b4711155741263011f1e"
+        },
+        {
+          "pmcid": "PMC6335348",
+          "status": "DOWNLOADED",
+          "bytes": 283604,
+          "sha256": "ec774cb05e5308f6c3211c35bb86585177de241428382f3a2239ae89956e9065"
+        },
+        {
+          "pmcid": "PMC6269864",
+          "status": "DOWNLOADED",
+          "bytes": 83792,
+          "sha256": "8d8061fc6b7c3689b0860de455a6b89bc5312a890ddf09186e143a4bb2414087"
+        },
+        {
+          "pmcid": "PMC6405202",
+          "status": "DOWNLOADED",
+          "bytes": 12614,
+          "sha256": "2883672efc3ec3d709fa6e139d161c52347f09b8a0883f74646b973370b86208"
+        },
+        {
+          "pmcid": "PMC12946501",
+          "status": "DOWNLOADED",
+          "bytes": 250068,
+          "sha256": "ac7d7b8769ccca9ce4a08f0b9f50416e82a58f27a2bc305869b3e0aa0c26c9c7"
+        },
+        {
+          "pmcid": "PMC6507055",
+          "status": "DOWNLOADED",
+          "bytes": 168219,
+          "sha256": "c965c800b5c74495a2a20ae1c5fa1a2a411d2d4b12ff62efd9beab1ed3160158"
+        },
+        {
+          "pmcid": "PMC6684775",
+          "status": "DOWNLOADED",
+          "bytes": 156855,
+          "sha256": "8736001556028661a386767fb5d8d1ca10b37255f11201f57c6178c19b9f4a8b"
+        },
+        {
+          "pmcid": "PMC6700842",
+          "status": "DOWNLOADED",
+          "bytes": 134588,
+          "sha256": "a20265f0dc0eab3d53d7e8b0bfb4ce8ca9f23fa244203669e090e316ce2cd101"
+        },
+        {
+          "pmcid": "PMC6600427",
+          "status": "DOWNLOADED",
+          "bytes": 119238,
+          "sha256": "61f413385a18cd93353508254cc52e4748b59135f854563ae02f6845256c2f39"
+        },
+        {
+          "pmcid": "PMC6539105",
+          "status": "DOWNLOADED",
+          "bytes": 150420,
+          "sha256": "0e918e263817d7f115a1c037eecbc80e6f2f4a7dedfd7101745d3c4175636443"
+        },
+        {
+          "pmcid": "PMC6770932",
+          "status": "DOWNLOADED",
+          "bytes": 130168,
+          "sha256": "5a3a8e5b03d007d2a123821b844587df0ead0d6a38a91dd9a92e20d80a29cb1f"
+        },
+        {
+          "pmcid": "PMC6770772",
+          "status": "DOWNLOADED",
+          "bytes": 138129,
+          "sha256": "f6bba69294b1c6739ac8dd643647bf3d8ac5c63c3906709c5365def8e74e7892"
+        },
+        {
+          "pmcid": "PMC6331841",
+          "status": "DOWNLOADED",
+          "bytes": 152761,
+          "sha256": "383a2a45fee8cd13dd3f3ab0226b9e81c0f3a67c0bdceb1a4177492dbd539e10"
+        },
+        {
+          "pmcid": "PMC6825743",
+          "status": "DOWNLOADED",
+          "bytes": 149194,
+          "sha256": "78db0de6d7b86a4839156a135179ec892f7a7d900f56689cd86a98c84fd6b3a7"
+        },
+        {
+          "pmcid": "PMC6794385",
+          "status": "DOWNLOADED",
+          "bytes": 145328,
+          "sha256": "1f442f9a03d573f56020d0f4f66a3ecd0d3084514215f3fffa1668ab31ffea6f"
+        },
+        {
+          "pmcid": "PMC6790362",
+          "status": "DOWNLOADED",
+          "bytes": 210169,
+          "sha256": "3b7acc88ac3c17737b34313fab7eecbd01101656842d6116070f97b33a18b9e4"
+        },
+        {
+          "pmcid": "PMC6848846",
+          "status": "DOWNLOADED",
+          "bytes": 95925,
+          "sha256": "cf58aee14db7786b3fa13b2c39c0cde41b119c823130a117215f750f7b30b1f6"
+        },
+        {
+          "pmcid": "PMC6929320",
+          "status": "DOWNLOADED",
+          "bytes": 162398,
+          "sha256": "408e98fa42c1c0ab8d90a704e75b9b5ab4bf63130d7b0dcfa32b763bbe6ec7ba"
+        },
+        {
+          "pmcid": "PMC6928686",
+          "status": "DOWNLOADED",
+          "bytes": 159352,
+          "sha256": "7b3f517c10621001a3201e18656186c5662e4b397317dbb380f37c393633d7e5"
+        },
+        {
+          "pmcid": "PMC13452420",
+          "status": "DOWNLOADED",
+          "bytes": 178163,
+          "sha256": "0c0838e1065229d4013f55e105a431e5039cb421b09fc8803b981887797972ac"
+        },
+        {
+          "pmcid": "PMC6882830",
+          "status": "DOWNLOADED",
+          "bytes": 145915,
+          "sha256": "b4cbec82653bc0377308eaecf0ecdcd5a13464c9a6d60ab1e6fbed07298d5a5e"
+        },
+        {
+          "pmcid": "PMC7037435",
+          "status": "DOWNLOADED",
+          "bytes": 110404,
+          "sha256": "c6c34c1856464e699de2372e1add51b5ad01c41b162bcafbf4dcf755c2065c4c"
+        },
+        {
+          "pmcid": "PMC7049307",
+          "status": "DOWNLOADED",
+          "bytes": 122370,
+          "sha256": "3aa1218ad488511973e9703155dc03c6939c7f2d09c3184f20b7b48e44263c85"
+        },
+        {
+          "pmcid": "PMC6994661",
+          "status": "DOWNLOADED",
+          "bytes": 105612,
+          "sha256": "b9fe33190e6db426a0d914985eb0f3e0d1654e737406bee2f9392b446bc092bc"
+        },
+        {
+          "pmcid": "PMC7382128",
+          "status": "DOWNLOADED",
+          "bytes": 105819,
+          "sha256": "49803fc2be655b1928d5ff12c94f829e5fbc47ce1731c52d310a316b904bf200"
+        },
+        {
+          "pmcid": "PMC7492718",
+          "status": "DOWNLOADED",
+          "bytes": 100770,
+          "sha256": "7aa54e2786229d3019f6dcaca6e3f247df24af9963efe7ef8731d1ab887c7f29"
+        },
+        {
+          "pmcid": "PMC7549834",
+          "status": "DOWNLOADED",
+          "bytes": 110028,
+          "sha256": "7e24e9b20372b37197f64b7cc59712898f8bed1aefff7c2501fc5f512e47e15b"
+        },
+        {
+          "pmcid": "PMC7510285",
+          "status": "DOWNLOADED",
+          "bytes": 161822,
+          "sha256": "4660989312e065e80c307d2e4d61f9865e613aecb11937f0a7be430b80eb0ffd"
+        },
+        {
+          "pmcid": "PMC7593273",
+          "status": "DOWNLOADED",
+          "bytes": 139731,
+          "sha256": "e203cc6b700dbe44bd31d6922e559234509b100b212326449745d1bd39a59df5"
+        },
+        {
+          "pmcid": "PMC7468283",
+          "status": "DOWNLOADED",
+          "bytes": 109745,
+          "sha256": "1176520cd3018ea0004f00a02a69bcfe8a9c7041e5ce16cc8759653f9984508d"
+        },
+        {
+          "pmcid": "PMC7603508",
+          "status": "DOWNLOADED",
+          "bytes": 175426,
+          "sha256": "efc8de6f4e8849c0d90bc42b171c330cdce49287fb8378939910de9c2ce6c3af"
+        },
+        {
+          "pmcid": "PMC7690037",
+          "status": "DOWNLOADED",
+          "bytes": 94202,
+          "sha256": "b375ba58a9fb9df069830aca8ec77461717d8866cb82441fdc1ec8e934149d32"
+        },
+        {
+          "pmcid": "PMC7840594",
+          "status": "DOWNLOADED",
+          "bytes": 96125,
+          "sha256": "ba0f67cc63692e2035799933436cd0aa0865d67b36e11d26011f56257eab0b43"
+        },
+        {
+          "pmcid": "PMC7816448",
+          "status": "DOWNLOADED",
+          "bytes": 140185,
+          "sha256": "a9b05d6076cd88e5df808dc12821374377e974bd9c7618232c9373358e46d58b"
+        },
+        {
+          "pmcid": "PMC2692014",
+          "status": "DOWNLOADED",
+          "bytes": 72803,
+          "sha256": "32bfc476f53086810066bd5b2e09c5caeaa4bf8425bf97bea1f0c7d0c8ccc266"
+        },
+        {
+          "pmcid": "PMC13832654",
+          "status": "DOWNLOADED",
+          "bytes": 234187,
+          "sha256": "ea17ded60c14bc36e149fb21fd5aa20c68a9316da35a0203c572ea93fcb86205"
+        },
+        {
+          "pmcid": "PMC7844920",
+          "status": "DOWNLOADED",
+          "bytes": 170048,
+          "sha256": "a0885b7196c356700615014b028d280dcdc08fcac36684e3a525522a448f7891"
+        },
+        {
+          "pmcid": "PMC13817207",
+          "status": "DOWNLOADED",
+          "bytes": 117608,
+          "sha256": "df956c9a0db1492803bca87878cc9e91ec12d997919d1a885f5eac1bd87cc2d0"
+        },
+        {
+          "pmcid": "PMC7676694",
+          "status": "DOWNLOADED",
+          "bytes": 218334,
+          "sha256": "86173e634b4623477dfbb505204adae9266a2b26f856bafe0498474f26cb44b5"
+        },
+        {
+          "pmcid": "PMC7868983",
+          "status": "DOWNLOADED",
+          "bytes": 130494,
+          "sha256": "b333d7b7c7c8a602bdbe0a5f1568b566e2465394c628b1d3da08ff8864e79696"
+        },
+        {
+          "pmcid": "PMC7869505",
+          "status": "DOWNLOADED",
+          "bytes": 180129,
+          "sha256": "263653d80bb7d9d4efe0b54cac8ea308c9d7d0fabe0dbb77ab9f287d67adb376"
+        },
+        {
+          "pmcid": "PMC8014037",
+          "status": "DOWNLOADED",
+          "bytes": 189919,
+          "sha256": "690a92ed150b3322d9948e94ee6a9ea03184b563c15e6f55c7d19ce3de813276"
+        },
+        {
+          "pmcid": "PMC8033201",
+          "status": "DOWNLOADED",
+          "bytes": 185586,
+          "sha256": "9b563566c5aa56fe01fe21fc0252140943ab66758ba912bf1b732c4fe98394cc"
+        },
+        {
+          "pmcid": "PMC8035788",
+          "status": "DOWNLOADED",
+          "bytes": 146275,
+          "sha256": "88020a763149049f272ceb8c88f2e58d90b47de10c1a72f9b57ad5702c908ad4"
+        },
+        {
+          "pmcid": "PMC8165415",
+          "status": "DOWNLOADED",
+          "bytes": 100530,
+          "sha256": "bf5dfc4366e790566be64fb480b33194ba4f87a1bffef89cac0c6c93f6791e17"
+        },
+        {
+          "pmcid": "PMC8258254",
+          "status": "DOWNLOADED",
+          "bytes": 173387,
+          "sha256": "fed1dc648457e9dd4453a487319920a23408e927ee62b482979c1d3de71ae42f"
+        },
+        {
+          "pmcid": "PMC4367326",
+          "status": "DOWNLOADED",
+          "bytes": 109046,
+          "sha256": "9c1bed004285670891d7fba1ec0c911508460b234a1a3e40a8f7ee791d18bf87"
+        },
+        {
+          "pmcid": "PMC8305653",
+          "status": "DOWNLOADED",
+          "bytes": 92044,
+          "sha256": "0d3eeabbedf3135c0aab666d54bd14d3c4fe93f0ae0618875deaec8e5e65ce14"
+        },
+        {
+          "pmcid": "PMC8308803",
+          "status": "DOWNLOADED",
+          "bytes": 134534,
+          "sha256": "896c5ba7d5ad06b7b28198d4c49c2d7d081c59d5437b5c111a7c233f345f616e"
+        },
+        {
+          "pmcid": "PMC8325679",
+          "status": "DOWNLOADED",
+          "bytes": 108062,
+          "sha256": "329eba5db72651f28f27c496e9651ae78430afdbb29079464b9a9b80d8b4490f"
+        },
+        {
+          "pmcid": "PMC8365379",
+          "status": "DOWNLOADED",
+          "bytes": 119648,
+          "sha256": "cff9185d155f9453f3d5fc1846d1488607b8d9ba24f4286938ed9f5e5856f260"
+        },
+        {
+          "pmcid": "PMC8369641",
+          "status": "DOWNLOADED",
+          "bytes": 193423,
+          "sha256": "cea218a07d5bbecf603dbb7753c2de04b2d929096e1a4a3d7350038a8396b9d8"
+        },
+        {
+          "pmcid": "PMC8197995",
+          "status": "DOWNLOADED",
+          "bytes": 121645,
+          "sha256": "d3c6af82dd4e82b82f35e1cf8f50e315178d6dbb02e16ed8b1ce2694bfd8d5c9"
+        },
+        {
+          "pmcid": "PMC8245648",
+          "status": "DOWNLOADED",
+          "bytes": 142931,
+          "sha256": "ad3efb3b4593bfdcaa8205da04148d2f9b209efa19bc309ae0c722336967b547"
+        },
+        {
+          "pmcid": "PMC8502781",
+          "status": "DOWNLOADED",
+          "bytes": 173516,
+          "sha256": "ecb5263138806c8a72446694e91bf40b2efe3f126d50e293a938c87f04ae0705"
+        },
+        {
+          "pmcid": "PMC8492665",
+          "status": "DOWNLOADED",
+          "bytes": 121741,
+          "sha256": "2768c45a28ad226465f68d326f007432cc0291fc304ce332e52af4467e1a7db8"
+        },
+        {
+          "pmcid": "PMC8620888",
+          "status": "DOWNLOADED",
+          "bytes": 87997,
+          "sha256": "c587db2b5b9e3dbdcef7735f50d453096ebfaf81b47cbc64af5eb55b6fe2da31"
+        },
+        {
+          "pmcid": "PMC8558332",
+          "status": "DOWNLOADED",
+          "bytes": 106174,
+          "sha256": "b8c16cdf76b35de2995d9edcf093b7c69c95050bd74b630c938c9161273f514c"
+        },
+        {
+          "pmcid": "PMC8396267",
+          "status": "DOWNLOADED",
+          "bytes": 142601,
+          "sha256": "ea0a9e26c998dd2689d816d9e2bca2411c5577e7c724e0c4e08fc6e43a4a7ce5"
+        },
+        {
+          "pmcid": "PMC8456659",
+          "status": "DOWNLOADED",
+          "bytes": 187392,
+          "sha256": "f09a65f626bfce4b9e5eb8c8e1c3a6c15a0f0e8ed93bca3862c4b208c79dcd07"
+        },
+        {
+          "pmcid": "PMC8700813",
+          "status": "DOWNLOADED",
+          "bytes": 137600,
+          "sha256": "da3e5801c9555d31c79d0e9ab10505764a10a78e1d9c4df8254cfeb75bdfc15c"
+        },
+        {
+          "pmcid": "PMC8482014",
+          "status": "DOWNLOADED",
+          "bytes": 336017,
+          "sha256": "1efa329e5c766ebe555f32a9c598a8821e8c2a8c25e17c15743745e78e1cbba2"
+        },
+        {
+          "pmcid": "PMC6222687",
+          "status": "DOWNLOADED",
+          "bytes": 172598,
+          "sha256": "a792094a565e1a5c15dad300052b53367e3ea2253088cf0e68c931bc5d79fc2b"
+        },
+        {
+          "pmcid": "PMC8776233",
+          "status": "DOWNLOADED",
+          "bytes": 127828,
+          "sha256": "e582dfef67a7ee0d90c9d15642d627900d1c410e80b0bed51f88f854e1020e4f"
+        },
+        {
+          "pmcid": "PMC8772863",
+          "status": "DOWNLOADED",
+          "bytes": 152306,
+          "sha256": "9b85d9fd03ccf3fa34d3d16ab9198a3dcc7370b6e612fbce8aed5158048ab3c8"
+        },
+        {
+          "pmcid": "PMC8828459",
+          "status": "DOWNLOADED",
+          "bytes": 185405,
+          "sha256": "c48d89d6fe397ebe9603bc9a4bfbdc7647b22c856f2d6bd72c7f024959b4fc26"
+        },
+        {
+          "pmcid": "PMC6387203",
+          "status": "DOWNLOADED",
+          "bytes": 98848,
+          "sha256": "ba771b449ae123b910ce002f337682e90278acd0b8c79e5a5e7b691f4be9f7c4"
+        },
+        {
+          "pmcid": "PMC6073165",
+          "status": "DOWNLOADED",
+          "bytes": 117719,
+          "sha256": "70cbb15ce25022c5499597bfced48b4f2963edbe8504d90df36602e54d1dcd02"
+        },
+        {
+          "pmcid": "PMC8836888",
+          "status": "DOWNLOADED",
+          "bytes": 121229,
+          "sha256": "e5aeb68c0aca01ad0b7951b26fa5dea4e9dc04784c87e7ecfd5e33183e66c6c3"
+        },
+        {
+          "pmcid": "PMC8795818",
+          "status": "DOWNLOADED",
+          "bytes": 127308,
+          "sha256": "33fa73b95d0f00808bbeca5317b96fa437bcf5bc54638940141d328d17b57177"
+        },
+        {
+          "pmcid": "PMC6402183",
+          "status": "DOWNLOADED",
+          "bytes": 158672,
+          "sha256": "035659cd841b81f7a4887133b7d2db3acf4540eda8e949aee4d7e754a6b51464"
+        },
+        {
+          "pmcid": "PMC8851858",
+          "status": "DOWNLOADED",
+          "bytes": 101553,
+          "sha256": "c669c91b4df6f2c05082636890f81e6b041ffb73379c6ff0282ea1b5b46f68c1"
+        },
+        {
+          "pmcid": "PMC8924504",
+          "status": "DOWNLOADED",
+          "bytes": 97413,
+          "sha256": "409762526bee97dc2a657ec78e637ef522180d1dc085e7cc92909f420ef4b33a"
+        },
+        {
+          "pmcid": "PMC8815370",
+          "status": "DOWNLOADED",
+          "bytes": 146997,
+          "sha256": "6cff5956d4b4cc50556aa8be8a8b98f96ae38b409b7e203389057bb05b13dd72"
+        },
+        {
+          "pmcid": "PMC9105917",
+          "status": "DOWNLOADED",
+          "bytes": 159660,
+          "sha256": "eb67a548a42c93572d1c72c1b4f533e06d00d55a2740e27b190db162eb6c9ef1"
+        },
+        {
+          "pmcid": "PMC8977067",
+          "status": "DOWNLOADED",
+          "bytes": 118807,
+          "sha256": "76dbf79b8481e0f270f72c48df0e1317bd5c47fdaa75a9d812f1cdd0418c693e"
+        },
+        {
+          "pmcid": "PMC9222991",
+          "status": "DOWNLOADED",
+          "bytes": 100289,
+          "sha256": "246abf70e8e8ba9f5be63b0cc9afdde6a1c56bfd78ce9718420c232b0f3685e7"
+        },
+        {
+          "pmcid": "PMC6797102",
+          "status": "DOWNLOADED",
+          "bytes": 495429,
+          "sha256": "b6ac1a131d84fbd9be0cc7adb7420c13bd082259607d16b42cce34ba1b67e8c0"
+        },
+        {
+          "pmcid": "PMC9280364",
+          "status": "DOWNLOADED",
+          "bytes": 126808,
+          "sha256": "eaab3907d538cfd6a7eb019936a8e7e2a06be2c6fdec6d14778d27f90b1a6a21"
+        },
+        {
+          "pmcid": "PMC9292984",
+          "status": "DOWNLOADED",
+          "bytes": 197388,
+          "sha256": "eb4ff805f55a4227c17b5f9183b1d06e9b9f0c4e632c8b61d6b4666fbcf7523d"
+        },
+        {
+          "pmcid": "PMC9302884",
+          "status": "DOWNLOADED",
+          "bytes": 170155,
+          "sha256": "978a2225a2578a60b599b893ab783f52712b6a074802c22f09f0c463983dbe6f"
+        },
+        {
+          "pmcid": "PMC8838389",
+          "status": "DOWNLOADED",
+          "bytes": 429478,
+          "sha256": "767871df4041a3047353bb0c2310dcf436f4617487323a79c4c2e326dab882e1"
+        },
+        {
+          "pmcid": "PMC9456617",
+          "status": "DOWNLOADED",
+          "bytes": 120086,
+          "sha256": "8e02345754911a1cbbcddc05b99c8c893e727a90cd491c91ddc1213762d7f6f9"
+        },
+        {
+          "pmcid": "PMC9398380",
+          "status": "DOWNLOADED",
+          "bytes": 231112,
+          "sha256": "c23c567d45647d9e181354e01a4852a9382191b47c2a21363a8097f2bb5b5555"
+        },
+        {
+          "pmcid": "PMC7331580",
+          "status": "DOWNLOADED",
+          "bytes": 107148,
+          "sha256": "395bd7fa64428af68d01a3fcd8bc01fa8c2693aabfd65eb416e9cbdebc6b38af"
+        },
+        {
+          "pmcid": "PMC9630971",
+          "status": "DOWNLOADED",
+          "bytes": 110268,
+          "sha256": "e5976b3b58e75bb5ebca54cbba39b7da90fa809a91ca8600344f76d40247e885"
+        },
+        {
+          "pmcid": "PMC9654845",
+          "status": "DOWNLOADED",
+          "bytes": 130751,
+          "sha256": "b667948dfe13fb3c024870117c2b08a88c04fbed990faf665f4a7377ae4f4e1a"
+        },
+        {
+          "pmcid": "PMC9678910",
+          "status": "DOWNLOADED",
+          "bytes": 108781,
+          "sha256": "13cb438d24c09188ac1120747fe5fcd4cd884b2f59ea9e5863518149fe30ab0b"
+        },
+        {
+          "pmcid": "PMC8875840",
+          "status": "DOWNLOADED",
+          "bytes": 139577,
+          "sha256": "d1b50ef95be035e02f09720bb947a24589d130f4c3f8c2d6106098fe5eefadf0"
+        },
+        {
+          "pmcid": "PMC9664629",
+          "status": "DOWNLOADED",
+          "bytes": 124021,
+          "sha256": "a109b9df06305eb23f31613c535d981c38d1fa12bae63bbdde5c86ef37b19222"
+        },
+        {
+          "pmcid": "PMC9712955",
+          "status": "DOWNLOADED",
+          "bytes": 170565,
+          "sha256": "7f765abf0c1cca8d9cce430d1dc4ba674902e266ca0291b441b887112b2a5a27"
+        },
+        {
+          "pmcid": "PMC9754288",
+          "status": "DOWNLOADED",
+          "bytes": 184207,
+          "sha256": "656a7fd4a0cf2ba7d935a63879ce3bd7d3edbf064679aab38aa0b68d05181d34"
+        },
+        {
+          "pmcid": "PMC7680757",
+          "status": "DOWNLOADED",
+          "bytes": 104385,
+          "sha256": "ade88479160c0edcbfaec38e4a4ab2cc72a3d9bfabd137dc2ad40a096c242350"
+        },
+        {
+          "pmcid": "PMC9771998",
+          "status": "DOWNLOADED",
+          "bytes": 121622,
+          "sha256": "74eea1b1e1ddd2932c52ac36627ffc3e70a01cf053d3a3783b3a151c16bf88a5"
+        },
+        {
+          "pmcid": "PMC9783919",
+          "status": "DOWNLOADED",
+          "bytes": 182003,
+          "sha256": "3b74df7bf0a1a4ad475136088ebbd9be80a193ac62ac93a6c6dd7f93549dfb77"
+        },
+        {
+          "pmcid": "PMC7734187",
+          "status": "DOWNLOADED",
+          "bytes": 156250,
+          "sha256": "4c9f46d3c7eb85d4319d6f0d5aa195f8aa90463ba4fd2315f7fd338ef6beeec2"
+        },
+        {
+          "pmcid": "PMC9288012",
+          "status": "DOWNLOADED",
+          "bytes": 136107,
+          "sha256": "6ef09116f947f5d5d9b562aed1fe7f89cd6f9b382bd407c7748230ac1b0b2c02"
+        },
+        {
+          "pmcid": "PMC9995890",
+          "status": "DOWNLOADED",
+          "bytes": 185878,
+          "sha256": "3fe5e44ab22116be75fcc5bb22a189ae617fe78a33879dc5b228c1e34a029547"
+        },
+        {
+          "pmcid": "PMC9898550",
+          "status": "DOWNLOADED",
+          "bytes": 123845,
+          "sha256": "c7bff9ccd1c3001b433fa81c8a2c2fa0b84e86e68ccafbed42ae314e9f5e07fa"
+        },
+        {
+          "pmcid": "PMC9598233",
+          "status": "DOWNLOADED",
+          "bytes": 143393,
+          "sha256": "3561bfa79c3fadc940a40d21613aefc35f2774e3d96155028b0b0493b2267c78"
+        },
+        {
+          "pmcid": "PMC4870385",
+          "status": "SNAPSHOT_FALLBACK",
+          "error": "TimeoutError: The read operation timed out",
+          "sha256": "93b81717ff15adcb34b30508c6c3716e03f6f5af8cf5ab8a1f21d21e7b4ed98d"
+        },
+        {
+          "pmcid": "PMC9782777",
+          "status": "DOWNLOADED",
+          "bytes": 140407,
+          "sha256": "e417c7fa8e424dfc98bfc697dc7d81e3422cf7f06f237049c8a004a66729e6e3"
+        },
+        {
+          "pmcid": "PMC9695701",
+          "status": "DOWNLOADED",
+          "bytes": 155891,
+          "sha256": "c218a8930e129e8789062031d30a03bd7cd5d633b03da34e00a2d58de055f255"
+        },
+        {
+          "pmcid": "PMC8529802",
+          "status": "DOWNLOADED",
+          "bytes": 307997,
+          "sha256": "dcec4763efec869ef06089ed8f46385b7513dfea484102a41babb0013eef6576"
+        },
+        {
+          "pmcid": "PMC8541786",
+          "status": "DOWNLOADED",
+          "bytes": 225689,
+          "sha256": "c01cfd053a74eaf8fa39e616cf3020b95fa92168b87f30fd1f5cd986fc8a5d59"
+        },
+        {
+          "pmcid": "PMC8131039",
+          "status": "DOWNLOADED",
+          "bytes": 203979,
+          "sha256": "c23ce0f182bf29265819d01d1b78d021ea6fe779416761851a2b8e7cbf072b9e"
+        },
+        {
+          "pmcid": "PMC8802299",
+          "status": "DOWNLOADED",
+          "bytes": 135598,
+          "sha256": "fee59a7d78ff31f3ca92c122b7bebea2d0015e7c5f8dc403c63514e4221f7229"
+        },
+        {
+          "pmcid": "PMC8835075",
+          "status": "DOWNLOADED",
+          "bytes": 119250,
+          "sha256": "c26cfb66f0d0b898378bf1c4cfb6b62fe1d5e32ba87741247d8228314c243fda"
+        },
+        {
+          "pmcid": "PMC9181507",
+          "status": "DOWNLOADED",
+          "bytes": 121761,
+          "sha256": "d9a7c32ed538572f0d50dd6d7f4c21f2a36fcbe9247738045fad3b37e282eb5c"
+        },
+        {
+          "pmcid": "PMC7355878",
+          "status": "SNAPSHOT_FALLBACK",
+          "error": "TimeoutError: The read operation timed out",
+          "sha256": "4246d3ecac776f405509756927e0bbee802c77ae19e0b8f7fec7e63e7f48777d"
+        },
+        {
+          "pmcid": "PMC9998556",
+          "status": "DOWNLOADED",
+          "bytes": 95087,
+          "sha256": "139a36d3acee8cd74066a9c39f0a64a3e47a555d8ddb97ba1d53cd92442ffd07"
+        },
+        {
+          "pmcid": "PMC9376600",
+          "status": "SNAPSHOT_FALLBACK",
+          "error": "TimeoutError: The read operation timed out",
+          "sha256": "f4b1ec4cc1588368bbff0f40f85a8a1de201279ab7f39b060191a2b67a6f4e89"
+        },
+        {
+          "pmcid": "PMC9867426",
+          "status": "SNAPSHOT_FALLBACK",
+          "error": "TimeoutError: The read operation timed out",
+          "sha256": "d6c52e9c2b193019362e1e354cc96983f52275cc73571a23b7d43c64463bbecb"
+        }
+      ],
+      "id": "literature_fulltext",
+      "at": "2026-12-22T07:30:37+0800"
+    },
+    {
+      "status": "GENERATED_FROM_OFFICIAL_API",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\raw\\cropontology\\CO_370-variables.json",
+      "bytes": 88832,
+      "sha256": "aac3404cfb42b1def356956f4c9b932af4c1787b4b510df99f0e682a4dcee656",
+      "rows": 170,
+      "id": "cropontology_co370",
+      "at": "2026-12-22T07:32:09+0800"
+    },
+    {
+      "id": "genesys_passports",
+      "kind": "OPTIONAL",
+      "status": "SKIPPED_ACCOUNT_REQUIRED",
+      "reason": "no credential supplied; credential-gated source is a declared gap, not a pass",
+      "at": "2026-12-22T07:32:09+0800"
+    },
+    {
+      "id": "p7r_dossiers",
+      "status": "PACKAGED_ASSET_INSTALLED",
+      "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\assets\\p7r",
+      "files": 10,
+      "at": "2026-12-22T07:32:09+0800"
+    }
+  ]
+}

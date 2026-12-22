@@ -1,0 +1,949 @@
+{
+ "schema": "ontbreed.rc8.acceptance/1",
+ "at": "2026-12-22T08:17:43+0800",
+ "machine": "LAPTOP-N7LRRSAJ",
+ "paths": {
+  "plugin": "D:\\harness\\rc8_fp\\build\\software\\OntBreeding_RC8_Online_Software\\plugin",
+  "db": "D:\\harness\\rc8_fp\\online_fresh\\data\\data\\ontbreed.sqlite",
+  "data": "D:\\harness\\rc8_fp\\online_fresh\\data"
+ },
+ "db": {
+  "present": true,
+  "table_count": 29,
+  "total_rows": 15485858,
+  "count_mismatches": [
+   {
+    "table": "gdr_marker",
+    "expected": 292269,
+    "actual": 975605,
+    "class": "VERSION_MISMATCH",
+    "reason": "live GDR export revision; historical baseline is not a mandatory current count"
+   },
+   {
+    "table": "gdr_qtl",
+    "expected": 32656,
+    "actual": 66819,
+    "class": "VERSION_MISMATCH",
+    "reason": "live GDR export revision; historical baseline is not a mandatory current count"
+   },
+   {
+    "table": "gdr_germplasm",
+    "expected": 45974,
+    "actual": 43870,
+    "class": "VERSION_MISMATCH",
+    "reason": "live GDR export revision; historical baseline is not a mandatory current count"
+   },
+   {
+    "table": "genesys_malus",
+    "class": "SKIPPED_ACCOUNT_REQUIRED",
+    "reason": "Genesys credential/account gated; default skip"
+   },
+   {
+    "table": "phenotype",
+    "expected": 41890,
+    "actual": 41372,
+    "class": "SOURCE_SNAPSHOT_PENDING",
+    "reason": "public upstream snapshot not packaged; declared data gap"
+   },
+   {
+    "table": "expression",
+    "expected": 1022781,
+    "actual": 977718,
+    "class": "SOURCE_SNAPSHOT_PENDING",
+    "reason": "public upstream snapshot not packaged; declared data gap"
+   }
+  ],
+  "expected_tables": 19
+ },
+ "tools": [
+  {
+   "status": "OK",
+   "total": 2085,
+   "rows_len": 5,
+   "error": null,
+   "tool": "ont_find_germplasm",
+   "payload": {
+    "op": "germplasm",
+    "q": "Fuji",
+    "limit": 5
+   },
+   "ms": 2194,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "UNAVAILABLE",
+   "total": 0,
+   "rows_len": 0,
+   "error": "Genesys passport tables are not installed; the one-YES installer skips this credential-gated source and keeps GDR tools available.",
+   "tool": "ont_get_accession",
+   "payload": {
+    "op": "accession",
+    "q": "Malus",
+    "source": "genesys_malus",
+    "limit": 5
+   },
+   "ms": 1740,
+   "required_nonempty": true,
+   "pass": false
+  },
+  {
+   "status": "OK",
+   "total": 3,
+   "rows_len": 3,
+   "error": null,
+   "tool": "ont_find_gene",
+   "payload": {
+    "op": "gene",
+    "name": "ALMT9",
+    "limit": 3
+   },
+   "ms": 2144,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 38566,
+   "rows_len": 5,
+   "error": null,
+   "tool": "ont_find_marker",
+   "payload": {
+    "op": "marker",
+    "chr": "Chr16",
+    "start": 1,
+    "end": 20000000,
+    "limit": 5
+   },
+   "ms": 15149,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 1096,
+   "rows_len": 5,
+   "error": null,
+   "tool": "ont_find_qtl",
+   "payload": {
+    "op": "qtl",
+    "concept": "fruit_acidity",
+    "limit": 5
+   },
+   "ms": 1551,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 18,
+   "rows_len": 18,
+   "error": null,
+   "tool": "ont_aggregate_records",
+   "payload": {
+    "op": "aggregate",
+    "dataset": "gdr_marker",
+    "group_by": "Landmark"
+   },
+   "ms": 6566,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 10,
+   "rows_len": 5,
+   "error": null,
+   "tool": "ont_related_records",
+   "payload": {
+    "op": "nearby",
+    "chr": "Chr16",
+    "start": 1,
+    "end": 20000000,
+    "limit": 5
+   },
+   "ms": 4788,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 17,
+   "rows_len": 17,
+   "error": null,
+   "tool": "ont_inspect_mapping",
+   "payload": {
+    "op": "mappings",
+    "concept": "fruit_acidity"
+   },
+   "ms": 517,
+   "required_nonempty": false,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 0,
+   "rows_len": 0,
+   "error": null,
+   "tool": "ont_resolve",
+   "payload": {
+    "op": "resolve",
+    "q": "ALMT9",
+    "limit": 5
+   },
+   "ms": 1059,
+   "required_nonempty": false,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 1,
+   "rows_len": 1,
+   "error": null,
+   "tool": "ont_get_sequence",
+   "payload": {
+    "op": "sequence",
+    "id": "MD06G1214800",
+    "kind": "mrna"
+   },
+   "ms": 853,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 76,
+   "rows_len": null,
+   "error": null,
+   "tool": "ont_entity",
+   "payload": {
+    "op": "entity",
+    "type": "gene",
+    "id": "MD06G1214800"
+   },
+   "ms": 5641,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 9,
+   "rows_len": null,
+   "error": null,
+   "tool": "ont_relations",
+   "payload": {
+    "op": "relations",
+    "type": "breeding_method",
+    "id": "method:hybridization-backcross"
+   },
+   "ms": 759,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 76,
+   "rows_len": null,
+   "error": null,
+   "tool": "ont_entity_graph",
+   "payload": {
+    "op": "entity_graph",
+    "type": "gene",
+    "id": "MD06G1214800"
+   },
+   "ms": 4942,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 10,
+   "rows_len": 10,
+   "error": null,
+   "tool": "ont_region_candidates",
+   "payload": {
+    "op": "region_candidates",
+    "chr": "Chr06",
+    "start": 34000000,
+    "end": 35500000,
+    "keywords": "malate",
+    "limit": 10
+   },
+   "ms": 2707,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 1,
+   "rows_len": null,
+   "error": null,
+   "tool": "ont_paths",
+   "payload": {
+    "op": "paths",
+    "type": "gene",
+    "id": "MD06G1185200",
+    "limit": 10
+   },
+   "ms": 1117,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 5,
+   "rows_len": 5,
+   "error": null,
+   "tool": "ont_fulltext_search",
+   "payload": {
+    "op": "fulltext_search",
+    "q": "malate",
+    "limit": 5
+   },
+   "ms": 703,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 5,
+   "rows_len": 5,
+   "error": null,
+   "tool": "ont_claims",
+   "payload": {
+    "op": "claims",
+    "q": "ALMT9",
+    "limit": 5
+   },
+   "ms": 791,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 3,
+   "rows_len": 3,
+   "error": null,
+   "tool": "ont_annotations",
+   "payload": {
+    "op": "annotations",
+    "id": "MD06G1214800"
+   },
+   "ms": 6812,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 1,
+   "rows_len": 1,
+   "error": null,
+   "tool": "ont_pathways",
+   "payload": {
+    "op": "pathways",
+    "q": "ko00710",
+    "limit": 10
+   },
+   "ms": 828,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 5,
+   "rows_len": 5,
+   "error": null,
+   "tool": "ont_literature",
+   "payload": {
+    "op": "literature",
+    "q": "malate",
+    "limit": 5
+   },
+   "ms": 987,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": 63,
+   "rows_len": null,
+   "error": null,
+   "tool": "ont_gene_network",
+   "payload": {
+    "op": "gene_network",
+    "id": "MD06G1214800",
+    "keywords": "acidity"
+   },
+   "ms": 11326,
+   "required_nonempty": true,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": null,
+   "rows_len": null,
+   "error": null,
+   "tool": "ont_genotype",
+   "payload": {
+    "op": "genotype"
+   },
+   "ms": 73034,
+   "required_nonempty": false,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": null,
+   "rows_len": null,
+   "error": null,
+   "tool": "ont_assoc_scan",
+   "payload": {
+    "op": "assoc_scan"
+   },
+   "ms": 8633,
+   "required_nonempty": false,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": null,
+   "rows_len": null,
+   "error": null,
+   "tool": "ont_enrich",
+   "payload": {
+    "op": "enrich",
+    "genes": [
+     "MD06G1214800",
+     "MD01G1181700"
+    ]
+   },
+   "ms": 7338,
+   "required_nonempty": false,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": null,
+   "rows_len": null,
+   "error": null,
+   "tool": "ont_expression",
+   "payload": {
+    "op": "expression"
+   },
+   "ms": 8239,
+   "required_nonempty": false,
+   "pass": true
+  },
+  {
+   "status": "OK",
+   "total": null,
+   "rows_len": null,
+   "error": null,
+   "tool": "ont_workspace",
+   "payload": {
+    "op": "workspace",
+    "genes": [
+     "MD06G1214800",
+     "MD01G1181700"
+    ]
+   },
+   "ms": 3342,
+   "required_nonempty": false,
+   "pass": true
+  }
+ ],
+ "ontology": {
+  "mcp_ok": true,
+  "tool_count": 23,
+  "tools": [
+   "ont_stats",
+   "ont_task",
+   "ont_check_answer",
+   "ont_search_papers",
+   "ont_read_paper",
+   "ont_search",
+   "ont_get",
+   "ont_neighbors",
+   "ont_path",
+   "ont_plan",
+   "ont_advise",
+   "ont_gate",
+   "ont_coverage",
+   "ont_trait_map",
+   "ont_compare",
+   "ont_assess_comparability",
+   "ont_ground",
+   "ont_route_eligible",
+   "ont_execute_procedure",
+   "ont_breed_plan",
+   "ont_context",
+   "ont_evidence",
+   "ont_validate"
+  ],
+  "calls": {
+   "ont_stats": {
+    "ok": true,
+    "keys": [
+     "provenance",
+     "stats"
+    ],
+    "error": null
+   },
+   "ont_search": {
+    "ok": true,
+    "keys": [
+     "provenance",
+     "query",
+     "results"
+    ],
+    "error": null
+   },
+   "ont_get": {
+    "ok": true,
+    "keys": [
+     "certification",
+     "node",
+     "provenance"
+    ],
+    "error": null
+   },
+   "ont_advise": {
+    "ok": true,
+    "keys": [
+     "advice",
+     "provenance"
+    ],
+    "error": null
+   },
+   "ont_plan": {
+    "ok": true,
+    "keys": [
+     "execution",
+     "plan",
+     "provenance"
+    ],
+    "error": null
+   },
+   "ont_coverage": {
+    "ok": true,
+    "keys": [
+     "coverage",
+     "provenance"
+    ],
+    "error": null
+   },
+   "ont_gate": {
+    "ok": true,
+    "keys": [
+     "gate",
+     "provenance"
+    ],
+    "error": null
+   },
+   "ont_route_eligible": {
+    "ok": true,
+    "keys": [
+     "provenance",
+     "route_eligibility"
+    ],
+    "error": null
+   }
+  },
+  "error": "[ontbreed-mcp] mode=prod pack=pack_publish(fail-closed)\n"
+ },
+ "p7r": {
+  "path": "D:\\harness\\rc8_fp\\online_fresh\\data\\assets\\p7r",
+  "files": {
+   "graph.json": {
+    "exists": true,
+    "bytes": 3252313,
+    "sha256_ok": true,
+    "nodes": 733,
+    "links": 1522,
+    "routes": 0,
+    "dossiers": 0
+   },
+   "breeding_graph.json": {
+    "exists": true,
+    "bytes": 1022379,
+    "sha256_ok": true,
+    "nodes": 280,
+    "links": 378,
+    "routes": 19,
+    "dossiers": 19
+   },
+   "passages.json": {
+    "exists": true,
+    "bytes": 13470463,
+    "sha256_ok": true
+   }
+  },
+  "authorization": {
+   "schema": "ontbreed.p7r.local-display/1",
+   "approved_by": "会话本人（owner，交互直接授权）",
+   "approval_ref": "interactive-owner-direct:2026-12-16T21:49:52+08:00",
+   "local_display_only": true,
+   "external_model_transfer": false,
+   "redistribution": false,
+   "assets": {
+    "tree": {
+     "sha256": "a3db1bd4cdc1082ad259d1c254f6c74bbcfcc561743542ea44e2efb5e9986695",
+     "local_display": true,
+     "basis": "owner direct authorization in this interactive session; local display only; exact asset hash pinned; no external transfer or redistribution"
+    },
+    "graph": {
+     "sha256": "1d6689da3947e10ee474b34e6ba8eb184c6a5acfb6d9118a572ebe4a5edd9d14",
+     "local_display": true,
+     "basis": "owner direct authorization in this interactive session; local display only; exact asset hash pinned; no external transfer or redistribution"
+    },
+    "passages": {
+     "sha256": "61afe67cd85b3502f7e1a777a99b2c39448a7b22c16f8558403580b7649f8ccd",
+     "local_display": true,
+     "basis": "owner direct full authorization in this interactive session; local display only; exact asset hash pinned; no external transfer or redistribution"
+    }
+   }
+  }
+ },
+ "routes": {
+  "routes": 19,
+  "dossiers": 19,
+  "expected": 19
+ },
+ "http": [
+  {
+   "url": "http://127.0.0.1:62966/plugin/ontbreed-v2/health",
+   "status": 200,
+   "len": 2122,
+   "json": "{\"ok\":true,\"plugin\":\"dsh-ontbreed-v2\",\"packPath\":\"D:\\\\harness\\\\rc8_fp\\\\online_fresh\\\\app\\\\plugin\\\\pack_publish\",\"packExists\":true,\"assetsDir\":\"D:/harness/rc8_fp/online_fresh/data\",\"assetsExist\":true,\"graphSource\":\"D:\\\\harness\\\\rc8_fp\\\\online_fresh\\\\app\\\\plugin\\\\pack_publish\\\\graph-data.js\",\"graphKind\":\"served\",\"counts\":{\"nodes\":260,\"edges\":452},\"dataEngine\":{\"db\":\"D:/harness/rc8_fp/online_fresh/data/data/ontbreed.sqlite\",\"built\":true,\"python\":true},\"tools\":{\"registered\":[\"ont_find_germplasm\",\"ont_get_accession\",\"ont_find_gene\",\"ont_find_marker\",\"ont_find_qtl\",\"ont_get_sequence\",\"ont_aggregate_records\",\"ont_related_records\",\"ont_inspect_mapping\",\"ont_resolve\",\"ont_entity\",\"ont_relations\",\"ont_entity_graph\",\"ont_region_candidates\",\"ont_paths\",\"ont_fulltext_search\",\"ont_claims\",\"ont_annotations\",\"ont_pathways\",\"ont_literature\",\"ont_gene_network\",\"ont_genotype\",\"ont_assoc_scan\",\"ont_enrich\",\"ont_expression\",\"ont_workspace\"],\"errors\":[]},\"ontbreedTools\":[\"mcp__ontbreed__ont_stats\",\"mcp__ontbreed__ont_task\",\"mcp__ontbreed__ont_check_answer\",\"mcp__ontbreed__ont_search_papers\",\"mcp__ontbreed__ont_read_paper\",\"mcp__ontbreed__ont_search\",\"mcp__ontbreed__ont_get\",\"mcp__ontbreed__ont_neighbors\",\"mcp__ontbreed__ont_path\",\"mcp__ontbreed__ont_plan\",\"mcp__ontbreed__ont_advise\",\"mcp__ontbreed__ont_gate\",\"mcp__ontbreed__ont_coverage\",\"mcp__ontbreed__ont_trait_map\",\"mcp__ontbreed__ont_compare\",\"mcp__ontbreed__ont_assess_comparability\",\"mcp__ontbreed__ont_ground\",\"mcp__ontbreed__ont_route_eligible\",\"mcp__ontbreed__ont_execute_procedure\",\"mcp__ontbreed__ont_breed_plan\",\"mcp__ontbreed__ont_context\",\"mcp__ontbreed__ont_evidence\",\"mcp__ontbreed__ont_validate\",\"ont_find_germplasm\",\"ont_get_accession\",\"ont_find_gene\",\"ont_find_marker\",\"ont_find_qtl\",\"ont_get_sequence\",\"ont_aggregate_records\",\"ont_related_records\",\"ont_inspect_mapping\",\"ont_resolve\",\"ont_entity\",\"ont_relations\",\"ont_entity_graph\",\"ont_region_candidates\",\"ont_paths\",\"ont_fulltext_search\",\"ont_claims\",\"ont_annotations\",\"ont_pat"
+  },
+  {
+   "url": "http://127.0.0.1:62966/plugin/ontbreed-v2/meta",
+   "status": 200,
+   "len": 3099,
+   "json": "{\"pack\":{\"id\":\"ontbreed-core\",\"version\":\"0.7.0-v077-candidate-molecular\",\"schema_version\":\"2\",\"title_zh\":\"果树育种本体知识包（核心 · v0.6.1）\",\"title_en\":\"Fruit Tree Breeding Ontology Pack (core, v0.6.1)\",\"license\":\"CC-BY-4.0\",\"namespace\":\"breed\",\"owners\":[\"kentnf\"],\"updated_at\":\"2026-11-01\",\"description\":\"面向果树育种的知识图谱包：概念层（类/关系/作物上下文）+ 程序层（途径 DAG）+ 规则层（带作用域）+ 证据层（分级与可发布门禁）+ 语义映射层（性状↔数据字段↔CO_370/TO）。真源为人类可读的 YAML/JSONL，索引层可重建，语料不随包分发。 v0.6 增加教材覆盖树（10 部/1298 节）、graph/curriculum/human 三入口边界与杂交育种示范。 v0.6.1：82 项预审修正、杂交路线条件化、AI 证据预审与审核门禁修复。\"},\"counts\":{\"nodes\":260,\"edges\":452,\"publishable\":65,\"concepts\":14,\"methods\":12,\"traits\":4,\"mappings\":5,\"routeEligibility\":5,\"sources\":26,\"rules\":27,\"procedures\":3,\"datasets\":6,\"ontologyTerms\":0,\"coverageEntries\":60},\"graph\":{\"source\":\"D:\\\\harness\\\\rc8_fp\\\\online_fresh\\\\app\\\\plugin\\\\pack_publish\\\\graph-data.js\",\"kind\":\"served\",\"generated_at\":\"2026-12-05T07:17:02+08:00\",\"kinds\":[\"class\",\"concept\",\"constraint\",\"crop\",\"crop_group\",\"dataset\",\"decision\",\"generation\",\"io_slot\",\"mapping\",\"method\",\"molecular\",\"outcome\",\"population\",\"procedure\",\"role\",\"source\",\"standard\",\"standard_term\",\"step\",\"task\",\"technique\",\"trait\"]},\"kindColors\":{\"method\":\"#2f7d32\",\"technique\":\"#43a047\",\"procedure\":\"#1b5e20\",\"step\":\"#66bb6a\",\"decision\":\"#8d6e63\",\"role\":\"#5c6bc0\",\"generation\":\"#7e57c2\",\"population\":\"#9575cd\",\"outcome\":\"#26a69a\",\"trait\":\"#00897b\",\"constraint\":\"#e53935\",\"class\":\"#78909c\",\"concept\":\"#90a4ae\",\"crop\":\"#f9a825\",\"crop_group\":\"#fbc02d\",\"task\":\"#ef6c00\",\"source\":\"#607d8b\",\"standard\":\"#546e7a\",\"standard_term\":\"#78909c\",\"dataset\":\"#00acc1\",\"mapping\":\"#ff7043\",\"io_slot\":\"#b0bec5\"},\"coreKinds\":[\"method\",\"technique\",\"procedure\",\"role\",\"generation\",\"population\",\"outcome\",\"trait\",\"constraint\",\"class\"],\"dataSources\":[{\"id\":\"GDR\",\"name\":\"GDR (Rosaceae)\",\"priority\":\"P1\",\"status\":\"not_connected\",\"detail\":\"未接入\",\"present\":{\"gene_models\":false,\"snps_480k\":false,\"markers\":false,\"qtl_gwas\":false,\"germplasm\":false,\"mrna\":false,\"prot\":false},\"files\":[]},{\"id\":\"Genesys\",\"name\":\"G"
+  },
+  {
+   "url": "http://127.0.0.1:62966/plugin/ontbreed-v2/coverage",
+   "status": 200,
+   "len": 7135,
+   "json": "{\"baseline\":{\"generated_from\":\"research/breeding_taxonomy.md#附录\",\"n_level1\":11,\"n_entries\":60,\"entries\":[{\"id\":\"selection-breeding\",\"level1\":\"选择育种\",\"expect\":\"method\"},{\"id\":\"pure-line-selection\",\"level1\":\"选择育种\",\"expect\":\"method\"},{\"id\":\"mass-selection\",\"level1\":\"选择育种\",\"expect\":\"method\"},{\"id\":\"clonal-selection\",\"level1\":\"选择育种\",\"expect\":\"method\"},{\"id\":\"hybridization-breeding\",\"level1\":\"杂交育种\",\"expect\":\"method\"},{\"id\":\"single-cross\",\"level1\":\"杂交育种\",\"expect\":\"method\"},{\"id\":\"multiple-cross\",\"level1\":\"杂交育种\",\"expect\":\"method\"},{\"id\":\"backcross\",\"level1\":\"杂交育种\",\"expect\":\"method\"},{\"id\":\"pedigree-method\",\"level1\":\"杂交育种\",\"expect\":\"method\"},{\"id\":\"bulk-method\",\"level1\":\"杂交育种\",\"expect\":\"method\"},{\"id\":\"derived-line-method\",\"level1\":\"杂交育种\",\"expect\":\"method\"},{\"id\":\"single-seed-descent\",\"level1\":\"杂交育种\",\"expect\":\"method\"},{\"id\":\"doubled-haploid-method\",\"level1\":\"杂交育种\",\"expect\":\"method\"},{\"id\":\"population-cross\",\"level1\":\"杂交育种\",\"expect\":\"method\"},{\"id\":\"convergent-cross\",\"level1\":\"杂交育种\",\"expect\":\"method\"},{\"id\":\"shuttle-breeding\",\"level1\":\"杂交育种\",\"expect\":\"technique\"},{\"id\":\"heterosis-breeding\",\"level1\":\"杂种优势利用\",\"expect\":\"method\"},{\"id\":\"three-line-cms\",\"level1\":\"杂种优势利用\",\"expect\":\"method\"},{\"id\":\"two-line-ptgms\",\"level1\":\"杂种优势利用\",\"expect\":\"method\"},{\"id\":\"genic-male-sterility\",\"level1\":\"杂种优势利用\",\"expect\":\"method\"},{\"id\":\"chemical-emasculation\",\"level1\":\"杂种优势利用\",\"expect\":\"technique\"},{\"id\":\"self-incompatibility\",\"level1\":\"杂种优势利用\",\"expect\":\"method\"},{\"id\":\"manual-emasculation\",\"level1\":\"杂种优势利用\",\"expect\":\"technique\"},{\"id\":\"mutation-breeding\",\"level1\":\"诱变育种\",\"expect\":\"method\"},{\"id\":\"physical-mutagenesis\",\"level1\":\"诱变育种\",\"expect\":\"method\"},{\"id\":\"chemical-mutagenesis\",\"level1\":\"诱变育种\",\"expect\":\"method\"},{\"id\":\"space-mutagenesis\",\"level1\":\"诱变育种\",\"expect\":\"method\"},{\"id\":\"tilling\",\"level1\":\"诱变育种\",\"expect\":\"technique\"},{\"id\":\"mutation-selection-combo\",\"level1\":\"诱变育种\",\"expect\":\"method\"},{\"id\":\"ploidy-breeding\",\"level1\":\"倍性育种\",\"expect\":\"method\"},{\"id\":\"haploid-breeding\",\"level1\":\"倍性育种\",\"exp"
+  },
+  {
+   "url": "http://127.0.0.1:62966/plugin/ontbreed-v2/network_ui",
+   "status": 200,
+   "len": 50674,
+   "json": null
+  },
+  {
+   "url": "http://127.0.0.1:62966/plugin/ontbreed-v2/breeding_ui",
+   "status": 200,
+   "len": 33017,
+   "json": null
+  }
+ ],
+ "gui": {
+  "schema": "ontbreed.rc8.gui-acceptance/1",
+  "at": "2026-12-21T18:00:00.289Z",
+  "url": "http://127.0.0.1:62961/?token=<redacted>",
+  "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "checks": [
+   {
+    "name": "sidebar_entry_visible",
+    "pass": true,
+    "detail": {
+     "body_head": "新会话\nCtrl\n+\nAlt\n+\nN\n插件\n自动化任务\n育种本体\nOntBreeding v2\n更多\n工作区\n暂无会话\n更多\n探索未至之境\n预览版\n选择工作区\n标准模式\n选择一个工作区开始\n预览版说明\n\nDeepSeek Harness 目前的 0.2 版本仍处于预览阶段，还有许多地方需要持续改进和打磨，希望听取广大开发者和用户的反馈建议。现在，新的桌面端面向广泛用户，开发者相关的进阶功能可在配置中开启使用。预计 DeepSeek Harness 的产品功能以及插件 API 都会继续快速迭代、持续演化，并逐渐趋于稳定。\n\n我们期待与全球用户和开发者一起，在开源、可复用、可组合的基础设施之上，共同探索智能上限。欢迎大家用 DeepSeek Harness 将想法变成现实，与社区一起丰富插件生态。\n\n继续"
+    }
+   },
+   {
+    "name": "panel_mounted",
+    "pass": true,
+    "detail": {
+     "title": "OntBreeding · 科研工作台",
+     "badge": "连接中…",
+     "counts": [
+      "模型：由 Harness 提供"
+     ]
+    }
+   },
+   {
+    "name": "data_api_badge_ok",
+    "pass": true,
+    "detail": {
+     "badge": "数据 API ✓",
+     "health": {
+      "db": "D:/harness/rc8_fp/online_test2/data/data/ontbreed.sqlite",
+      "built": true,
+      "python": true
+     }
+    }
+   },
+   {
+    "name": "all_nav_pages_render",
+    "pass": true,
+    "detail": [
+     {
+      "i": 0,
+      "label": "🔬 / 科学研究 / Research",
+      "clicked": true,
+      "text_len": 170,
+      "iframes": [],
+      "inputs": 1
+     },
+     {
+      "i": 1,
+      "label": "🧬 / 科研数据 / Scientific Data",
+      "clicked": true,
+      "text_len": 211,
+      "iframes": [],
+      "inputs": 1
+     },
+     {
+      "i": 2,
+      "label": "📋 / 列表分析 / Workspace",
+      "clicked": true,
+      "text_len": 166,
+      "iframes": [],
+      "inputs": 2
+     },
+     {
+      "i": 3,
+      "label": "🌳 / 知识分类树 / Knowledge Classification Tree",
+      "clicked": true,
+      "text_len": 0,
+      "iframes": [
+       "http://127.0.0.1:62961/plugin/ontbreed-v2/network_ui"
+      ],
+      "inputs": 0
+     },
+     {
+      "i": 4,
+      "label": "🧬 / 育种机制知识网络 / Breeding Mechanism Network",
+      "clicked": true,
+      "text_len": 0,
+      "iframes": [
+       "http://127.0.0.1:62961/plugin/ontbreed-v2/breeding_ui"
+      ],
+      "inputs": 0
+     },
+     {
+      "i": 5,
+      "label": "⚙ 设置",
+      "clicked": true,
+      "text_len": 957,
+      "iframes": [],
+      "inputs": 0
+     }
+    ]
+   },
+   {
+    "name": "search_input_accepts_text",
+    "pass": true,
+    "detail": {
+     "value": "Fuji"
+    }
+   },
+   {
+    "name": "search_returns_fuji",
+    "pass": true,
+    "detail": {
+     "head": "科研数据\n按科研对象查询本地真实数据；字段显式、来源可溯；缺失如实为空，不造表型/基因型。\n模板工作流：\nW01 性状遗传基础\nW02 区间候选基因\nW03 基因功能证据\nW04 种质资源调查\n种质资源\n种质护照 (Genesys)\n基因与功能\n遗传标记\nQTL / GWAS\n表型数据\n序列资源\n查询\n按来源国统计\n护照记录≠表型；记录数≠独立品种数。\n\t名称\t登记号\t品种\t来源国\t数据集\n\tWSU12\t\tFuji (Autumn Rose)\t\tApple_KE_phenotyping_2010\n\tWSU12\t\tFuji (Autumn Rose)\t\tApple_KE_phenotyping_2005\n\tWSU41\t\tFuji (Autumn Rose)\t\tApple_KE_phenotyping_2013\n\tWSU93\t\tFuji (Aztec)\t\tApple_KE_phenotyping_2010\n\tFuji\tPI 255901\tFuji\t\tRosBREED_Apple_CRS_SNP_Genotype_2020\n\tFuji Red Sport Type 2\tPI 588844\t\t\tAPPLE.SPRING.95-96\n\tWSU12\t\tFuji (Autumn Rose)\t\tApple-canker-Karlstrom-Haplotype-2020\n\tFuji\tPI 255901\tFuji\t\tApple_CRS_phenotyping_2010\n\tWSU12\t\tFuji (Autumn Rose)\t\tRosBREED_Apple_CRS_Haplotype_2020\n\tWSU73\t\tFuji (Aztec)\t\tApple_KE_phenotyping_2012\n\tWSU41\t\tFuji (Autumn Rose)\t\tApple_KE_phenotyping_2008\n\tWSU73\t\tFuji (Aztec)\t\tApple_KE_phenotyping_2009\n\tWSU93\t\tFuji (Aztec)\t\tApple_Haplotype_Rymenants_2020\n",
+     "clicked": {
+      "ok": true,
+      "rect": {
+       "x": 778,
+       "y": 247.140625,
+       "w": 56,
+       "h": 37.5,
+       "text": "查询",
+       "tag": "BUTTON"
+      }
+     }
+    }
+   },
+   {
+    "name": "tree_iframe_loaded",
+    "pass": true,
+    "detail": {
+     "src": "http://127.0.0.1:62961/plugin/ontbreed-v2/network_ui",
+     "nodes": 15,
+     "text": "↗\nOntBreeding · 果树育种知识网络\n育种科学主图\n知识分类与资料库\n主题导航\n适配画布\n导出当前子图\n搜索\n科学网络（隐藏分类）\n全部关系\n仅有来源关系\n实验研究\n数据库关系\n主题导航\n科学总网\n显示 Action\n＋\n－\n科学主题\n种质资源\n育种目标与表型\n生理生化\n分子与遗传\n育种方法\n数据与标准\n科研应用\n真实数据实例（8 作物种质 · 观测 · 实验关系）\n检索结果\n选择主题或输入关键词。\n连线语义\n灰色虚线：导航（非事实）\n蓝色：数据库目录与标准\n紫色：参考资料\n绿色：论文报告（待审）\n金色方块：可执行 Action（非科学事实）\n导航主题\n导航主题\n导航主题\n导航主题"
+    }
+   },
+   {
+    "name": "tree_node_opens_detail",
+    "pass": true,
+    "detail": {
+     "detail_len": 275
+    }
+   },
+   {
+    "name": "breeding_iframe_loaded",
+    "pass": true,
+    "detail": {
+     "src": "http://127.0.0.1:62961/plugin/ontbreed-v2/breeding_ui",
+     "nodes": 26,
+     "text": "↗\nOntBreeding · 果树育种知识网络\n育种问题 · 多尺度机制 · 证据与应用\n育种科学主图\n知识分类与资料库\n导出科研上下文\n育种科研路径\n\n选择育种目标，或直接点击图中对象。共享对象会列出多条相关链。\n\n育种目标\n全部\n品质\n抗病\n抗逆\n物候\n树体\n繁殖\n综合\n科研路径\n苹果酸度：遗传基础与Ma1剪接\n苹果硬度：PG1与果实软化\n苹果糖：山梨醇运输与代谢\n果皮着色：苹果与李独立证据\n苹果营养处理与品质\n桃香气：PpAAT1与γ-癸内酯\n梨石细胞：木质化调控\n裂果：水分过程与处理\n苹果果形：REFPOP遗传定位\n桃Red Haven：种质与品质观测\n清除高亮\n显示同组网络\n生产数"
+    }
+   },
+   {
+    "name": "breeding_node_opens_detail",
+    "pass": true,
+    "detail": {
+     "detail_len": 448
+    }
+   },
+   {
+    "name": "dark_theme_readable",
+    "pass": true,
+    "detail": {
+     "panel": "rgb(21, 21, 23)",
+     "min_contrast": 9.252469072738661,
+     "worst": {
+      "color": "rgb(207, 211, 214)",
+      "bg": "rgb(44, 44, 46)",
+      "text": "连接中…"
+     },
+     "samples": [
+      {
+       "color": "rgb(207, 211, 214)",
+       "bg": "rgb(44, 44, 46)",
+       "text": "连接中…"
+      },
+      {
+       "color": "rgb(249, 250, 251)",
+       "bg": "rgb(44, 44, 46)",
+       "text": "🔬\n科学研究\nResearch"
+      },
+      {
+       "color": "rgb(249, 250, 251)",
+       "bg": "rgba(0, 0, 0, 0)",
+       "text": "🧬\n科研数据\nScientific Data"
+      },
+      {
+       "color": "rgb(249, 250, 251)",
+       "bg": "rgba(0, 0, 0, 0)",
+       "text": "📋\n列表分析\nWorkspace"
+      },
+      {
+       "color": "rgb(249, 250, 251)",
+       "bg": "rgba(0, 0, 0, 0)",
+       "text": "🌳\n知识分类树\nKnowledge Classificat"
+      },
+      {
+       "color": "rgb(249, 250, 251)",
+       "bg": "rgba(0, 0, 0, 0)",
+       "text": "🧬\n育种机制知识网络\nBreeding Mechanism"
+      },
+      {
+       "color": "rgb(249, 250, 251)",
+       "bg": "rgba(0, 0, 0, 0)",
+       "text": "⚙ 设置"
+      }
+     ]
+    }
+   },
+   {
+    "name": "panel_reopens_after_reload",
+    "pass": true,
+    "detail": {
+     "title": "OntBreeding · 科研工作台"
+    }
+   }
+  ],
+  "all_pass": true,
+  "notes": [],
+  "screenshots": [
+   "D:\\harness\\rc8_fp\\online_test2\\gui_shots\\01_shell.png",
+   "D:\\harness\\rc8_fp\\online_test2\\gui_shots\\02_panel.png",
+   "D:\\harness\\rc8_fp\\online_test2\\gui_shots\\03_search.png",
+   "D:\\harness\\rc8_fp\\online_test2\\gui_shots\\04_tree.png",
+   "D:\\harness\\rc8_fp\\online_test2\\gui_shots\\05_breeding.png",
+   "D:\\harness\\rc8_fp\\online_test2\\gui_shots\\06_dark.png",
+   "D:\\harness\\rc8_fp\\online_test2\\gui_shots\\07_reload.png"
+  ],
+  "console": [],
+  "exceptions": [],
+  "logs": [],
+  "failed": [
+   {
+    "error": "net::ERR_ABORTED"
+   }
+  ],
+  "onboarding": {
+   "ok": true,
+   "rect": {
+    "x": 921,
+    "y": 549,
+    "w": 120,
+    "h": 36,
+    "text": "继续",
+    "tag": "BUTTON"
+   }
+  },
+  "workspace_click": null,
+  "sidebar_click": {
+   "tag": "BUTTON",
+   "text": "OntBreeding v2"
+  }
+ },
+ "status": "ONLINE_READY_WITH_DECLARED_GAPS",
+ "blocking": [],
+ "software": {
+  "index.js": true,
+  "data-query.py": true,
+  "pack_publish/manifest.json": true,
+  "ontology/mcp/ontbreed_mcp.py": true,
+  "vendor/pylibs/yaml": true
+ },
+ "declared_gaps": [
+  {
+   "table": "gdr_marker",
+   "expected": 292269,
+   "actual": 975605,
+   "class": "VERSION_MISMATCH",
+   "reason": "live GDR export revision; historical baseline is not a mandatory current count"
+  },
+  {
+   "table": "gdr_qtl",
+   "expected": 32656,
+   "actual": 66819,
+   "class": "VERSION_MISMATCH",
+   "reason": "live GDR export revision; historical baseline is not a mandatory current count"
+  },
+  {
+   "table": "gdr_germplasm",
+   "expected": 45974,
+   "actual": 43870,
+   "class": "VERSION_MISMATCH",
+   "reason": "live GDR export revision; historical baseline is not a mandatory current count"
+  },
+  {
+   "table": "genesys_malus",
+   "class": "SKIPPED_ACCOUNT_REQUIRED",
+   "reason": "Genesys credential/account gated; default skip"
+  },
+  {
+   "table": "phenotype",
+   "expected": 41890,
+   "actual": 41372,
+   "class": "SOURCE_SNAPSHOT_PENDING",
+   "reason": "public upstream snapshot not packaged; declared data gap"
+  },
+  {
+   "table": "expression",
+   "expected": 1022781,
+   "actual": 977718,
+   "class": "SOURCE_SNAPSHOT_PENDING",
+   "reason": "public upstream snapshot not packaged; declared data gap"
+  }
+ ],
+ "tools_pass": 25,
+ "tools_total": 26,
+ "declared_tools": [
+  {
+   "tool": "ont_get_accession",
+   "class": "SKIPPED_ACCOUNT_REQUIRED",
+   "error": "Genesys passport tables are not installed; the one-YES installer skips this credential-gated source and keeps GDR tools available."
+  }
+ ]
+}

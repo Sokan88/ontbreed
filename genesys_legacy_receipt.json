@@ -1,0 +1,22 @@
+{
+ "schema": "ontbreed.rc8.genesys-legacy/1",
+ "status": "LEGACY_SNAPSHOT_IMPORTED",
+ "source_db": "D:\\harness\\ontbreed-v2-data\\ontbreed.sqlite",
+ "source_sha256": "5898e83bf120f01d561b9c37e8e6ed2bb48553c843d9592241a341ef86f430f6",
+ "tables": {
+  "genesys_malus": 45086,
+  "genesys_apple": 28760,
+  "genesys_prunus": 31407,
+  "genesys_pyrus": 19544,
+  "genesys_vitis": 56420,
+  "genesys_citrus": 3789,
+  "genesys_fragaria": 5011,
+  "genesys_rubus": 3408,
+  "genesys_musa": 3837,
+  "genesys_fruit_trees": 9328
+ },
+ "rows": 206590,
+ "authority": "original RC8 local snapshot; not a live Genesys API response",
+ "redistribution": "do not redistribute; local research use only",
+ "reason": "Genesys API credential was not accepted; owner requested the old local-snapshot method"
+}
